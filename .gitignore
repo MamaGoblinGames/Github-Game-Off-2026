@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Exported builds (upload these to itch.io instead of committing them)
+/builds/
+*.yyz
+*.exe
+*.zip
+*.apk
+*.aab
+*.ipa
+*.dmg
+
+# Backups and tool leftovers
+*.bak
+*.old
+___yyp_maker_trash/
