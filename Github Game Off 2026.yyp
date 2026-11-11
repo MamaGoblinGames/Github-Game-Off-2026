@@ -46,7 +46,6 @@
     {"id":{"name":"spr_particle_sand","path":"sprites/spr_particle_sand/spr_particle_sand.yy",},},
     {"id":{"name":"spr_pot","path":"sprites/spr_pot/spr_pot.yy",},},
     {"id":{"name":"spr_til_generic","path":"sprites/spr_til_generic/spr_til_generic.yy",},},
-    {"id":{"name":"spr_til_shiftingWall","path":"sprites/spr_til_shiftingWall/spr_til_shiftingWall.yy",},},
     {"id":{"name":"spr_til_template","path":"sprites/spr_til_template/spr_til_template.yy",},},
     {"id":{"name":"til_generic","path":"tilesets/til_generic/til_generic.yy",},},
     {"id":{"name":"spr_til_wall_side","path":"sprites/spr_til_wall_side/spr_til_wall_side.yy",},},
