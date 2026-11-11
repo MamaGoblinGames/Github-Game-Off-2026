@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Github Game Off 2026",
-    "path":"Github Game Off 2026.yyp",
+    "name":"Particles",
+    "path":"folders/Particles.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

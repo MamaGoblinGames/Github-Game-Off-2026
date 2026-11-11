@@ -10,6 +10,8 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"Particles","folderPath":"folders/Particles.yy","name":"Particles","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Other Textures","folderPath":"folders/Other Textures.yy","name":"Other Textures","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Tiles","folderPath":"folders/Tiles.yy","name":"Tiles","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Util","folderPath":"folders/Util.yy","name":"Util","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
@@ -32,7 +34,7 @@
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
     {"id":{"name":"spr_particle_sand_small","path":"sprites/spr_particle_sand_small/spr_particle_sand_small.yy",},},
     {"id":{"name":"spr_particle_sand","path":"sprites/spr_particle_sand/spr_particle_sand.yy",},},
-    {"id":{"name":"spr_til_floor","path":"sprites/spr_til_floor/spr_til_floor.yy",},},
+    {"id":{"name":"spr_til_shiftingWall","path":"sprites/spr_til_shiftingWall/spr_til_shiftingWall.yy",},},
     {"id":{"name":"spr_til_template","path":"sprites/spr_til_template/spr_til_template.yy",},},
     {"id":{"name":"til_template","path":"tilesets/til_template/til_template.yy",},},
   ],

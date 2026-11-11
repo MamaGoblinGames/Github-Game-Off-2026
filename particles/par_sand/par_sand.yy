@@ -13,8 +13,8 @@
   ],
   "name":"par_sand",
   "parent":{
-    "name":"Github Game Off 2026",
-    "path":"Github Game Off 2026.yyp",
+    "name":"Particles",
+    "path":"folders/Particles.yy",
   },
   "resourceType":"GMParticleSystem",
   "resourceVersion":"2.0",

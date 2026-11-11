@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Tiles",
-    "path":"folders/Tiles.yy",
+    "name":"Other Textures",
+    "path":"folders/Other Textures.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
