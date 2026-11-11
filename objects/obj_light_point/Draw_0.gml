@@ -22,8 +22,9 @@ var bottom = floor((y+r)/tile_size)
 
 // Debug rectangle :P
 if debug_mode {
-    draw_set_color(c_yellow)
-    draw_rectangle(left*tile_size, top*tile_size, right*tile_size, bottom*tile_size, true)
+    draw_set_color(image_blend)
+    draw_rectangle(left*tile_size, top*tile_size, right*tile_size + tile_size, bottom*tile_size + tile_size, true)
+    draw_rectangle(left*tile_size+1, top*tile_size+1, right*tile_size + tile_size-1, bottom*tile_size + tile_size-1, true)
 }
 
 // Setup target surface
