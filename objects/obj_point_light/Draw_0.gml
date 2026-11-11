@@ -9,7 +9,7 @@ var r = radius + waver_noise * random_range(-1, 1)
 var sub_amplitude = waver_amplitude
 var sub_frequency = waver_frequency / 1000
 for (var i = 0; i < subdivision; i++) {
-    r += sub_amplitude * sin(sub_frequency * current_time)
+    r += sub_amplitude * sin(sub_frequency * current_time + flicker_offsets[i])
     sub_frequency *= 3.3
 }
 r = max(0, r)
