@@ -29,7 +29,7 @@ if debug_mode {
 // Setup target surface
 if !surface_exists(target_surface) target_surface = surface_create(room_width, room_height)
 surface_set_target(target_surface)
-draw_clear_alpha(0, 0)
+//surface_set_target(global.lighting_surface)
 
 // Scan for filled tiles
 vertex_begin(VBuffer, VertexFormat)
@@ -58,5 +58,9 @@ surface_reset_target()
 // Put to screen
 shader_set(shd_light)
 shader_set_uniform_f(LightPosRadius, x, y, r, 0)
+surface_set_target(global.lighting_surface)
+gpu_set_blendmode(bm_add)
 draw_surface_ext(target_surface, 0, 0, 1, 1, 0, image_blend, 1.0)
+gpu_set_blendmode(bm_normal)
+surface_reset_target()
 shader_reset()

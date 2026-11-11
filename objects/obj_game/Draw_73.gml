@@ -1,0 +1,1 @@
+draw_surface_ext(global.lighting_surface, 0, 0, 1, 1, 0, image_blend, 0.8)

@@ -13,10 +13,10 @@ void main()
     
     if (dist < u_fLightPositionRadius.z) {
         gl_FragColor = texture2D(gm_BaseTexture, v_vTexcoord);
-        if (gl_FragColor.a <= 0.1) gl_FragColor = mix(gl_FragColor, v_vColour, 0.6);
+        if (gl_FragColor.a <= 0.1) gl_FragColor = mix(gl_FragColor, v_vColour, 0.5);
         gl_FragColor = mix(gl_FragColor, vec4(0.0, 0.0, 0.0, 1.0), dist/u_fLightPositionRadius.z);
     }
     else gl_FragColor = vec4(0.0, 0.0, 0.0, 1.0);
     
-    gl_FragColor.a *= 0.8;
+    gl_FragColor.a *= 1.0;
 }
