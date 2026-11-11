@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_lighting",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_lighting",
+  "parent":{
+    "name":"Lighting",
+    "path":"folders/Lighting.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
