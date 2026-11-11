@@ -1,3 +1,5 @@
+event_inherited()
+
 // Update tilemap_id if not set
 if tilemap_id == 0 tilemap_id = layer_tilemap_get_id(tilemap_name)
 
@@ -16,3 +18,4 @@ VertexFormat = vertex_format_end()
 VBuffer = vertex_create_buffer()
 
 LightPosRadius = shader_get_uniform(shd_light, "u_fLightPositionRadius")
+ShadowColour = shader_get_uniform(shd_light, "u_fShadowColour")

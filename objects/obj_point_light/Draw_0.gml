@@ -1,3 +1,5 @@
+if not paused {
+
 // Burnout effect
 if do_burnout {
     radius -= burnout_rate / game_get_speed(gamespeed_fps)
@@ -31,7 +33,6 @@ if debug_mode {
 if !surface_exists(target_surface) target_surface = surface_create(room_width, room_height)
 surface_set_target(target_surface)
 draw_clear_alpha(0, 0)
-//surface_set_target(global.lighting_surface)
 
 // Scan for filled tiles
 vertex_begin(VBuffer, VertexFormat)
@@ -57,12 +58,15 @@ vertex_end(VBuffer)
 vertex_submit(VBuffer, pr_trianglelist, -1)
 surface_reset_target()
 
-// Put to screen
+// Put to global lighting surface, which will eventually get put to screen
 shader_set(shd_light)
 shader_set_uniform_f(LightPosRadius, x, y, r, 0)
+shader_set_uniform_f(ShadowColour, global.shadow_color.r, global.shadow_color.g, global.shadow_color.b, global.shadow_color.a)
 surface_set_target(global.lighting_surface)
 gpu_set_blendmode(bm_add)
 draw_surface_ext(target_surface, 0, 0, 1, 1, 0, image_blend, 1.0)
 gpu_set_blendmode(bm_normal)
 surface_reset_target()
 shader_reset()
+
+}

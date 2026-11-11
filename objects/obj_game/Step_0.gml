@@ -6,6 +6,4 @@ var cam_y = camera_get_view_y(cam) + cam_dy
 cam_x = clamp(cam_x, 0, room_width - camera_get_view_width(cam))
 cam_y = clamp(cam_y, 0, room_width - camera_get_view_height(cam))
 
-show_debug_message(string_concat("Camera position: ", cam_x, cam_y))
-
 camera_set_view_pos(cam, cam_x, cam_y)

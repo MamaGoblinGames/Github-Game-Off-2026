@@ -1,4 +1,6 @@
-x = mouse_x
-y = mouse_y
-light.x = x
-light.y = y
+if not paused {
+    x = mouse_x
+    y = mouse_y
+    light.x = x
+    light.y = y
+}

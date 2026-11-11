@@ -1,4 +1,5 @@
 function pause() {
+    paused = true
     pause_cache = {
         vspeed: vspeed,
         hspeed: hspeed,
@@ -11,6 +12,7 @@ function pause() {
 }
 
 function unpause() {
+    paused = false
     vspeed = pause_cache.vspeed
     hspeed = pause_cache.hspeed
     image_speed = pause_cache.image_speed
