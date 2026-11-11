@@ -41,6 +41,7 @@
     {"id":{"name":"scr_lighting","path":"scripts/scr_lighting/scr_lighting.yy",},},
     {"id":{"name":"shd_light","path":"shaders/shd_light/shd_light.yy",},},
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
+    {"id":{"name":"spr_gem","path":"sprites/spr_gem/spr_gem.yy",},},
     {"id":{"name":"spr_mouse_light","path":"sprites/spr_mouse_light/spr_mouse_light.yy",},},
     {"id":{"name":"spr_particle_sand_small","path":"sprites/spr_particle_sand_small/spr_particle_sand_small.yy",},},
     {"id":{"name":"spr_particle_sand","path":"sprites/spr_particle_sand/spr_particle_sand.yy",},},

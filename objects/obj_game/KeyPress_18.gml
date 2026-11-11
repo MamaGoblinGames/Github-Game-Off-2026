@@ -1,0 +1,1 @@
+global.shadow_color = shadow_colors[++shadow_color_id % array_length(shadow_colors)]
