@@ -12,21 +12,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"8cdae4f2-1f61-4357-9011-977589190da0","name":"8cdae4f2-1f61-4357-9011-977589190da0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6ab6d517-86a4-4d9b-b325-ba026bdc9d29","name":"6ab6d517-86a4-4d9b-b325-ba026bdc9d29","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
-  "HTile":false,
+  "HTile":true,
   "layers":[
-    {"$GMImageLayer":"","%Name":"7a08d37e-f52c-4536-850e-8df2b8d32ddc","blendMode":0,"displayName":"default","isLocked":false,"name":"7a08d37e-f52c-4536-850e-8df2b8d32ddc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"0bc3c5f5-5e58-40fd-997d-2e35d31c03f3","blendMode":0,"displayName":"default","isLocked":false,"name":"0bc3c5f5-5e58-40fd-997d-2e35d31c03f3","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_bg",
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Github Game Off 2026",
-    "path":"Github Game Off 2026.yyp",
+    "name":"Other Textures",
+    "path":"folders/Other Textures.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8cdae4f2-1f61-4357-9011-977589190da0","path":"sprites/spr_bg/spr_bg.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"5884dffd-1b38-4ebb-bdbb-b1e5fb747835","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6ab6d517-86a4-4d9b-b325-ba026bdc9d29","path":"sprites/spr_bg/spr_bg.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8216f1e5-4f97-4909-97fc-f67200ffa428","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -85,6 +85,6 @@
     "path":"texturegroups/Default",
   },
   "type":0,
-  "VTile":false,
+  "VTile":true,
   "width":64,
 }
