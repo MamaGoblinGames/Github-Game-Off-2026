@@ -7,4 +7,5 @@ if debug_mode {
         draw_text(20, 60, "VSync ON")
     else
         draw_text(20, 60, "VSync OFF")
+    draw_text(20, 80, "Shadow Color: " + shadow_color_names[shadow_color_id])
 }
