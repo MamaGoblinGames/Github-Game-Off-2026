@@ -8,7 +8,7 @@ function unpause() {
     with (obj_pausable_parent) unpause()
 }
 
-#macro LIGHT_SHADER shd_light_squared_smooth
+#macro LIGHT_SHADER shd_light_smooth
 
 global.lighting_surface = surface_create(room_width, room_height)
 

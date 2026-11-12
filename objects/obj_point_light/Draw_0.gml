@@ -22,7 +22,7 @@ if not paused {
     var top = floor((y-r)/tile_size)
     var bottom = floor((y+r)/tile_size)
     
-    // Debug rectangle :P
+    // Debug rectangle :P (is effected by light, currently)
     if debug_mode {
         draw_set_color(image_blend)
         draw_rectangle(left*tile_size, top*tile_size, right*tile_size + tile_size, bottom*tile_size + tile_size, true)
