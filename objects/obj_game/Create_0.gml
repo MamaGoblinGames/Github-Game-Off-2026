@@ -36,7 +36,7 @@ global.lighting_graphics_levels = {
     },
     custom: {
         shadow_res_scale: 1.0,
-        light_update_interval: 0.5
+        light_update_interval: 3
     }
 }
 global.selected_lighting_graphics_level = "medium"
