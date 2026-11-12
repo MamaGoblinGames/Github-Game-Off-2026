@@ -53,7 +53,7 @@ if surface_exists(target_surface) and surface_get_width(target_surface) != surfa
     surface_free(target_surface)
 
 // Keep track of whether the surface actually needs to be updated
-var dirty = shadow_dirty or x != last_x or y != last_y or global.walls_changed
+var dirty = shadow_dirty or x != last_x or y != last_y or (global.walls_changed and cast_shadows)
 if !surface_exists(target_surface) {
     target_surface = surface_create(surface_size, surface_size)
     dirty = true
@@ -67,34 +67,38 @@ if dirty {
     surface_set_target(target_surface)
     draw_clear_alpha(0, 0)
     
-    // Scan for filled tiles
-    var reach = SHADOW_RANGE_MULT*max_radius
-    vertex_begin(VBuffer, VertexFormat)
-    for (var scan_x = left; scan_x <= right; scan_x++) {
-        for (var scan_y = top; scan_y <= bottom; scan_y++) {
-            var tile = tilemap_get(tilemap_id, scan_x, scan_y)
-            if (tile != 0) {
-                // Tile exists, get corners
-                var px1 = scan_x * tile_size
-                var py1 = scan_y * tile_size
-                var px2 = px1 + tile_size
-                var py2 = py1 + tile_size
-                
-                // Skip shared edges, don't know if this will work or not
-                var n_up = tilemap_get(tilemap_id, scan_x, scan_y-1) != 0
-                var n_right = tilemap_get(tilemap_id, scan_x+1, scan_y) != 0
-                var n_down = tilemap_get(tilemap_id, scan_x, scan_y+1) != 0
-                var n_left = tilemap_get(tilemap_id, scan_x-1, scan_y) != 0
-                
-                // Project a shadow
-                if !n_up and !SignTest(px1, py1, px2, py1, x, y) ProjectShadow(VBuffer, px1, py1, px2, py1, x, y, reach)
-                if !n_right and !SignTest(px2, py1, px2, py2, x, y) ProjectShadow(VBuffer, px2, py1, px2, py2, x, y, reach)
-                if !n_down and !SignTest(px2, py2, px1, py2, x, y) ProjectShadow(VBuffer, px2, py2, px1, py2, x, y, reach)
-                if !n_left and !SignTest(px1, py2, px1, py1, x, y) ProjectShadow(VBuffer, px1, py2, px1, py1, x, y, reach)
+    // Lighter-weight shadowless lights
+    if cast_shadows {
+        
+        // Scan for filled tiles
+        var reach = SHADOW_RANGE_MULT*max_radius
+        vertex_begin(VBuffer, VertexFormat)
+        for (var scan_x = left; scan_x <= right; scan_x++) {
+            for (var scan_y = top; scan_y <= bottom; scan_y++) {
+                var tile = tilemap_get(tilemap_id, scan_x, scan_y)
+                if (tile != 0) {
+                    // Tile exists, get corners
+                    var px1 = scan_x * tile_size
+                    var py1 = scan_y * tile_size
+                    var px2 = px1 + tile_size
+                    var py2 = py1 + tile_size
+                    
+                    // Skip shared edges, don't know if this will work or not
+                    var n_up = tilemap_get(tilemap_id, scan_x, scan_y-1) != 0
+                    var n_right = tilemap_get(tilemap_id, scan_x+1, scan_y) != 0
+                    var n_down = tilemap_get(tilemap_id, scan_x, scan_y+1) != 0
+                    var n_left = tilemap_get(tilemap_id, scan_x-1, scan_y) != 0
+                    
+                    // Project a shadow
+                    if !n_up and !SignTest(px1, py1, px2, py1, x, y) ProjectShadow(VBuffer, px1, py1, px2, py1, x, y, reach)
+                    if !n_right and !SignTest(px2, py1, px2, py2, x, y) ProjectShadow(VBuffer, px2, py1, px2, py2, x, y, reach)
+                    if !n_down and !SignTest(px2, py2, px1, py2, x, y) ProjectShadow(VBuffer, px2, py2, px1, py2, x, y, reach)
+                    if !n_left and !SignTest(px1, py2, px1, py1, x, y) ProjectShadow(VBuffer, px1, py2, px1, py1, x, y, reach)
+                }
             }
         }
+        vertex_end(VBuffer)
     }
-    vertex_end(VBuffer)
     
     // Submit at lower res if necessary
     if vertex_get_number(VBuffer) > 0 {
