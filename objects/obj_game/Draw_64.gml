@@ -1,7 +1,17 @@
 if debug_mode {
+    avg_fps += fps
+    avg_fps_real += fps_real
+    fps_frame++
+    if fps_frame == fps_display_interval {
+        avg_fps_display = avg_fps/fps_display_interval
+        avg_fps_real_display = avg_fps_real/fps_display_interval
+        avg_fps = 0
+        avg_fps_real = 0
+        fps_frame = 0
+    }
     draw_set_color(c_white)
-    draw_text(20, 20, "FPS: " + string(fps))
-    draw_text(20, 40, "Real FPS: " + string(fps_real))
+    draw_text(20, 20, "FPS: " + string(avg_fps_display))
+    draw_text(20, 40, "Real FPS: " + string(avg_fps_real_display))
     var timing_method = display_get_timing_method()
     if (timing_method == tm_countvsyncs or timing_method == tm_countvsyncs_winalt)
         draw_text(20, 60, "VSync ON")

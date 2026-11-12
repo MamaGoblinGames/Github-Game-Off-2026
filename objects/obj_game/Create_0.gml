@@ -64,3 +64,12 @@ shadow_color_id = 0
 global.shadow_color = shadow_colors[0]
 
 ShadowColour = shader_get_uniform(shd_add_color, "u_fShadowColour")
+
+if debug_mode {
+    avg_fps = 0
+    avg_fps_real = 0
+    avg_fps_display = 0
+    avg_fps_real_display = 0
+    fps_frame = 0
+    fps_display_interval = 60
+}

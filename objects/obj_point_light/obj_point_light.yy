@@ -48,7 +48,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_point_light",
+    "path":"sprites/spr_point_light/spr_point_light.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
