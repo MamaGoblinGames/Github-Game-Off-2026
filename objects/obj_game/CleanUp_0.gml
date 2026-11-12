@@ -1,0 +1,1 @@
+if surface_exists(global.lighting_surface) surface_free(global.lighting_surface)

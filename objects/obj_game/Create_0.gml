@@ -11,7 +11,16 @@ function unpause() {
 #macro LIGHT_SHADER shd_light_smooth
 #macro SHADOW_RANGE_MULT 7.6
 
-global.lighting_surface = surface_create(room_width, room_height)
+global.shadow_res_scale = 0.5
+global.lighting_surface = surface_create(
+    ceil(camera_get_view_width(view_camera[0])*global.shadow_res_scale),
+    ceil(camera_get_view_height(view_camera[0])*global.shadow_res_scale)
+)
+global.light_redraw = true
+global.walls_changed = false
+global.soft_shadows = true
+global.light_update_interval = 2
+global.lighting_frame = 0
 
 shadow_colors = [
     {r:0.5, g:0.0, b:0.1, a:1.0},   // Brighter red-maroon

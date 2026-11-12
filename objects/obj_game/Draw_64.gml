@@ -8,4 +8,6 @@ if debug_mode {
     else
         draw_text(20, 60, "VSync OFF")
     draw_text(20, 80, "Shadow Color: " + shadow_color_names[shadow_color_id])
+    draw_text(20, 100, "Lighting Frame: " + string(global.lighting_frame))
+    draw_text(20, 120, "Lighting Redraw: " + string(global.light_redraw))
 }

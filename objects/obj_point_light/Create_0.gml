@@ -19,3 +19,9 @@ VBuffer = vertex_create_buffer()
 
 LightPosRadius = shader_get_uniform(LIGHT_SHADER, "u_fLightPositionRadius")
 ShadowColour = shader_get_uniform(LIGHT_SHADER, "u_fShadowColour")
+
+// Handy values for later
+max_radius = radius + waver_noise + waver_amplitude * power(3.3, subdivision)
+last_x = x
+last_y = y
+shadow_dirty = true

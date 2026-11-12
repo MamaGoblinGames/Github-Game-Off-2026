@@ -1,0 +1,1 @@
+if surface_exists(target_surface) surface_free(target_surface)
