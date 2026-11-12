@@ -8,8 +8,8 @@
   "name":"obj_mouse_light",
   "overriddenProperties":[],
   "parent":{
-    "name":"Lighting",
-    "path":"folders/Lighting.yy",
+    "name":"Movement",
+    "path":"folders/Lighting/Movement.yy",
   },
   "parentObjectId":{
     "name":"obj_pausable_parent",

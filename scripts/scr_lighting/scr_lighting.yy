@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_lighting",
   "parent":{
-    "name":"Lighting",
-    "path":"folders/Lighting.yy",
+    "name":"Basics",
+    "path":"folders/Lighting/Basics.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

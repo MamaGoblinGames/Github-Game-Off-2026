@@ -59,7 +59,7 @@ if not paused {
     surface_reset_target()
     
     // Put to global lighting surface, which will eventually get put to screen
-    shader_set(shd_light)
+    shader_set(LIGHT_SHADER)
     shader_set_uniform_f(LightPosRadius, x, y, r, 0)
     shader_set_uniform_f(ShadowColour, global.shadow_color.r, global.shadow_color.g, global.shadow_color.b, global.shadow_color.a)
     surface_set_target(global.lighting_surface)

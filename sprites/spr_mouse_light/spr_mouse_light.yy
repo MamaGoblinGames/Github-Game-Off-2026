@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Lighting",
-    "path":"folders/Lighting.yy",
+    "name":"Movement",
+    "path":"folders/Lighting/Movement.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

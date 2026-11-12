@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_light_linear",
+  "name":"shd_light_linear",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Lighting/Shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

@@ -9,8 +9,8 @@
   "name":"obj_point_light",
   "overriddenProperties":[],
   "parent":{
-    "name":"Lighting",
-    "path":"folders/Lighting.yy",
+    "name":"Basics",
+    "path":"folders/Lighting/Basics.yy",
   },
   "parentObjectId":{
     "name":"obj_pausable_parent",

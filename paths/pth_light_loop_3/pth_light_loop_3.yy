@@ -1,0 +1,23 @@
+{
+  "$GMPath":"",
+  "%Name":"pth_light_loop_3",
+  "closed":true,
+  "kind":1,
+  "name":"pth_light_loop_3",
+  "parent":{
+    "name":"Movement",
+    "path":"folders/Lighting/Movement.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":387.5,"y":229.0,},
+    {"speed":100.0,"x":397.5,"y":274.0,},
+    {"speed":100.0,"x":354.5,"y":242.0,},
+    {"speed":100.0,"x":352.5,"y":283.0,},
+    {"speed":100.0,"x":364.5,"y":305.0,},
+    {"speed":100.0,"x":381.0,"y":283.2,},
+    {"speed":100.0,"x":326.5,"y":240.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}

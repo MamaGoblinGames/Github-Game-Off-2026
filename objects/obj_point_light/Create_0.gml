@@ -17,5 +17,5 @@ VertexFormat = vertex_format_end()
 
 VBuffer = vertex_create_buffer()
 
-LightPosRadius = shader_get_uniform(shd_light, "u_fLightPositionRadius")
-ShadowColour = shader_get_uniform(shd_light, "u_fShadowColour")
+LightPosRadius = shader_get_uniform(LIGHT_SHADER, "u_fLightPositionRadius")
+ShadowColour = shader_get_uniform(LIGHT_SHADER, "u_fShadowColour")
