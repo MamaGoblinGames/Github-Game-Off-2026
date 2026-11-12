@@ -32,8 +32,6 @@ for (var i = 0; i < subdivision; i++) {
 }
 r = max(0, r)
 
-// TODO add non-shadow-casting light stuff here
-
 // Tile bounds
 var left = floor((x-max_radius)/tile_size)
 var right = floor((x+max_radius)/tile_size)
@@ -109,13 +107,24 @@ if dirty {
     surface_reset_target()
 }
 
+// Add all the layers needed to make this look good
+shader_set(LIGHT_SHADER) // Shader in question
+shader_set_uniform_f(LightPosRadius, // Scaled and shifted position to place the light source
+    (x-cam_left)*global.shadow_res_scale,
+    (y-cam_top)*global.shadow_res_scale,
+    r*global.shadow_res_scale, 0)
+shader_set_uniform_f(ShadowColour, // The base color; needed to correctly add shadow color later
+    global.shadow_color.r,
+    global.shadow_color.g,
+    global.shadow_color.b,
+    global.shadow_color.a)
+surface_set_target(global.lighting_surface) // The surface to put to
+gpu_set_blendmode(bm_add) // Combine lights additively
+
 // Put to global lighting surface, which will eventually get put to screen
-shader_set(LIGHT_SHADER)
-shader_set_uniform_f(LightPosRadius, (x-cam_left)*global.shadow_res_scale, (y-cam_top)*global.shadow_res_scale, r*global.shadow_res_scale, 0)
-shader_set_uniform_f(ShadowColour, global.shadow_color.r, global.shadow_color.g, global.shadow_color.b, global.shadow_color.a)
-surface_set_target(global.lighting_surface)
-gpu_set_blendmode(bm_add)
 draw_surface_ext(target_surface, (x-cam_left-max_radius)*global.shadow_res_scale, (y-cam_top-max_radius)*global.shadow_res_scale, 1, 1, 0, image_blend, 1.0)
+
+// Reset
 gpu_set_blendmode(bm_normal)
 surface_reset_target()
 shader_reset()

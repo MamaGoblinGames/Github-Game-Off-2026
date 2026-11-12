@@ -20,4 +20,5 @@ if debug_mode {
     draw_text(20, 80, "Shadow Color: " + shadow_color_names[shadow_color_id])
     draw_text(20, 100, "Lighting Frame: " + string(global.lighting_frame))
     draw_text(20, 120, "Lighting Redraw: " + string(global.light_redraw))
+    draw_text(20, 140, "Graphics Level: " + global.selected_lighting_graphics_level)
 }

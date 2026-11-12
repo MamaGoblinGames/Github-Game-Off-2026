@@ -8,19 +8,46 @@ function unpause() {
     with (obj_pausable_parent) unpause()
 }
 
+function set_lighting_graphics_level(level) {
+    if not struct_exists(global.lighting_graphics_levels, level) return;
+    global.selected_lighting_graphics_level = level
+    global.shadow_res_scale = global.lighting_graphics_levels[$level].shadow_res_scale
+    global.light_update_interval = global.lighting_graphics_levels[$level].light_update_interval
+}
+
 #macro LIGHT_SHADER shd_light_smooth
 #macro SHADOW_RANGE_MULT 7.6
 
-global.shadow_res_scale = 0.5
-global.lighting_surface = surface_create(
-    ceil(camera_get_view_width(view_camera[0])*global.shadow_res_scale),
-    ceil(camera_get_view_height(view_camera[0])*global.shadow_res_scale)
-)
 global.light_redraw = true
 global.walls_changed = false
-global.soft_shadows = true
-global.light_update_interval = 2
 global.lighting_frame = 0
+global.lighting_graphics_levels = {
+    low: {
+        shadow_res_scale: 0.25,
+        light_update_interval: 3
+    },
+    medium: {
+        shadow_res_scale: 0.5,
+        light_update_interval: 2
+    },
+    high: {
+        shadow_res_scale: 1.0,
+        light_update_interval: 1
+    },
+    custom: {
+        shadow_res_scale: 1.0,
+        light_update_interval: 0.5
+    }
+}
+global.selected_lighting_graphics_level = "medium"
+global.shadow_res_scale = 0.5
+global.light_update_interval = 2
+global.soft_shadows = false
+global.softer_shadows = true
+
+var surface_width = ceil(camera_get_view_width(view_camera[0])*global.shadow_res_scale)
+var surface_height = ceil(camera_get_view_height(view_camera[0])*global.shadow_res_scale)
+global.lighting_surface = surface_create(surface_width, surface_height)
 
 shadow_colors = [
     {r:0.5, g:0.0, b:0.1, a:1.0},   // Brighter red-maroon
