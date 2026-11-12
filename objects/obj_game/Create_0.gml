@@ -1,9 +1,9 @@
-function pause() {
+function pause_all() {
     paused = true
     with (obj_pausable_parent) pause()
 }
 
-function unpause() {
+function unpause_all() {
     paused = false
     with (obj_pausable_parent) unpause()
 }

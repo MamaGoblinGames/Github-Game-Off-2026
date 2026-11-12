@@ -1,2 +1,2 @@
-if paused unpause()
-else pause()
+if paused unpause_all()
+else pause_all()
