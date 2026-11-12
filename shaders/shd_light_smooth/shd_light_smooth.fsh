@@ -12,5 +12,5 @@ void main()
     
     gl_FragColor = texture2D(gm_BaseTexture, v_vTexcoord);
     if (gl_FragColor.a <= 0.1) gl_FragColor = v_vColour;
-    gl_FragColor = mix(gl_FragColor, u_fShadowColour, t);
+    gl_FragColor = mix(gl_FragColor, vec4(0.0, 0.0, 0.0, 1.0), t);
 }

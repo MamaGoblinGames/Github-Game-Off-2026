@@ -7,6 +7,7 @@ function ProjectShadow(){
     /// @param By  y2
     /// @param Lx  Light x
     /// @param Ly  Light Y
+    /// @param SL  Shadow length
     
     var _vb = argument0;
     var _Ax = argument1;
@@ -15,23 +16,21 @@ function ProjectShadow(){
     var _By = argument4;
     var _Lx = argument5;
     var _Ly = argument6;
-    
-    // shadows are infinite - almost, just enough to go off screen
-    var SHADOW_LENGTH = 20000;
+    var _SL = argument7;
     
     var Adx,Ady,Bdx,Bdy,len
     
     // get unit length to point 1
-    Adx = _Ax-_Lx;      
-    Ady = _Ay-_Ly;      
-    len = (1.0*SHADOW_LENGTH)/sqrt( (Adx*Adx)+(Ady*Ady) );      // unit length scaler * Shadow length
+    Adx = _Ax-_Lx;
+    Ady = _Ay-_Ly;
+    len = _SL/sqrt((Adx*Adx)+(Ady*Ady));    // unit length scaler * Shadow length
     Adx = _Ax + Adx * len;
     Ady = _Ay + Ady * len;
     
     // get unit length to point 2
-    Bdx = _Bx-_Lx;      
-    Bdy = _By-_Ly;      
-    len = (1.0*SHADOW_LENGTH) / sqrt( (Bdx*Bdx)+(Bdy*Bdy) );    // unit length scaler * Shadow length
+    Bdx = _Bx-_Lx;
+    Bdy = _By-_Ly;
+    len = _SL/sqrt((Bdx*Bdx)+(Bdy*Bdy));    // unit length scaler * Shadow length
     Bdx = _Bx + Bdx * len;
     Bdy = _By + Bdy * len;
     

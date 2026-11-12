@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_add_color",
+  "name":"shd_add_color",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Lighting/Shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

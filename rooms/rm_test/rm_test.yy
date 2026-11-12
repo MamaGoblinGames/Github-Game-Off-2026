@@ -20,6 +20,7 @@
     {"name":"inst_75D2626A","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_62DA3358","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_5FB6427B","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_27ED7027","path":"rooms/rm_test/rm_test.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -90,6 +91,9 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"waver_amplitude","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"4.0",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"waver_frequency","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":213.0,"y":99.0,},
+        {"$GMRInstance":"v4","%Name":"inst_27ED7027","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_27ED7027","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"96",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":344.0,"y":63.0,},
       ],"layers":[],"name":"Instances_Lighting","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances_Lit","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"Instances_Lit","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":48,"SerialiseWidth":86,"TileCompressedData":[

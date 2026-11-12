@@ -6,6 +6,19 @@ if not paused {
         burnout_rate = burnout_rate + burnout_rate_rate
     }
     
+    // Cull outside screen bounds
+    var cam = view_camera[0]
+    var cam_left = camera_get_view_x(cam)
+    var cam_top = camera_get_view_y(cam)
+    var cam_right = cam_left + camera_get_view_width(cam)
+    var cam_bottom = cam_top + camera_get_view_height(cam)
+    var max_radius = radius + waver_noise + waver_amplitude
+    if x < cam_left - max_radius or
+       x > cam_right + max_radius or
+       y < cam_top - max_radius or
+       y > cam_bottom + max_radius
+        return
+    
     // Waver effect
     var r = radius + waver_noise * random_range(-1, 1)
     var sub_amplitude = waver_amplitude
@@ -47,10 +60,10 @@ if not paused {
                 var py2 = py1 + tile_size
                 
                 // Project a shadow
-                if !SignTest(px1, py1, px2, py1, x, y) ProjectShadow(VBuffer, px1, py1, px2, py1, x, y)
-                if !SignTest(px2, py1, px2, py2, x, y) ProjectShadow(VBuffer, px2, py1, px2, py2, x, y)
-                if !SignTest(px2, py2, px1, py2, x, y) ProjectShadow(VBuffer, px2, py2, px1, py2, x, y)
-                if !SignTest(px1, py2, px1, py1, x, y) ProjectShadow(VBuffer, px1, py2, px1, py1, x, y)
+                if !SignTest(px1, py1, px2, py1, x, y) ProjectShadow(VBuffer, px1, py1, px2, py1, x, y, SHADOW_RANGE_MULT*max_radius)
+                if !SignTest(px2, py1, px2, py2, x, y) ProjectShadow(VBuffer, px2, py1, px2, py2, x, y, SHADOW_RANGE_MULT*max_radius)
+                if !SignTest(px2, py2, px1, py2, x, y) ProjectShadow(VBuffer, px2, py2, px1, py2, x, y, SHADOW_RANGE_MULT*max_radius)
+                if !SignTest(px1, py2, px1, py1, x, y) ProjectShadow(VBuffer, px1, py2, px1, py1, x, y, SHADOW_RANGE_MULT*max_radius)
             }
         }
     }
