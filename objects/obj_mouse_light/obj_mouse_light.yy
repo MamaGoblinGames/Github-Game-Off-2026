@@ -39,5 +39,5 @@
     "path":"sprites/spr_mouse_light/spr_mouse_light.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

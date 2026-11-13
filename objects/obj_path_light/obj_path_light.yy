@@ -46,5 +46,5 @@
     "path":"sprites/spr_path_light/spr_path_light.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
