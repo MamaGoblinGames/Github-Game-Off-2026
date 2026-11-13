@@ -3,10 +3,10 @@ event_inherited()
 // Update tilemap_id if not set
 if tilemap_id == 0 tilemap_id = layer_tilemap_get_id(tilemap_name)
 
-// Generate flicker offsets
-flicker_offsets = []
+// Generate waver offsets
+waver_offsets = []
 for (var i = 0; i < subdivision; i++) {
-    flicker_offsets[i] = random_range(0, 2*pi)
+    waver_offsets[i] = random_range(0, 2*pi)
 }
 
 /// @description init shadow casting
@@ -25,3 +25,4 @@ max_radius = radius + waver_noise + waver_amplitude * subdivision
 last_x = x
 last_y = y
 shadow_dirty = true
+flicker_value = 0

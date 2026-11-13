@@ -27,10 +27,17 @@ var r = radius + waver_noise * random_range(-1, 1)
 var sub_amplitude = waver_amplitude
 var sub_frequency = waver_frequency / 1000
 for (var i = 0; i < subdivision; i++) {
-    r += sub_amplitude * sin(sub_frequency * current_time + flicker_offsets[i])
+    r += sub_amplitude * sin(sub_frequency * current_time + waver_offsets[i])
     sub_frequency *= 3.3
 }
 r = max(0, r)
+
+// Flicker effect
+var c = image_blend
+if do_flicker {
+   flicker_value = clamp(flicker_value + random_range(-flicker_down_step, flicker_up_step), 0, 1)
+   c = merge_colour(flicker_color_1, flicker_color_2, flicker_value)
+}
 
 // Tile bounds
 var left = floor((x-max_radius)/tile_size)
@@ -122,7 +129,7 @@ surface_set_target(global.lighting_surface) // The surface to put to
 gpu_set_blendmode(bm_add) // Combine lights additively
 
 // Put to global lighting surface, which will eventually get put to screen
-draw_surface_ext(target_surface, (x-cam_left-max_radius)*global.shadow_res_scale, (y-cam_top-max_radius)*global.shadow_res_scale, 1, 1, 0, image_blend, 1.0)
+draw_surface_ext(target_surface, (x-cam_left-max_radius)*global.shadow_res_scale, (y-cam_top-max_radius)*global.shadow_res_scale, 1, 1, 0, c, 1.0)
 
 // Reset
 gpu_set_blendmode(bm_normal)
