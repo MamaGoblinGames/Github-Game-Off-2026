@@ -21,6 +21,7 @@
     {"name":"inst_4B4909EA","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_14277E17","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_62DA3358","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_38FF1F43","path":"rooms/rm_test/rm_test.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -34,7 +35,8 @@
           -2147483648,-2147483648,1,-2147483648,-2147483648,-3,1,-5,-2147483648,4,1,-2147483648,-2147483648,1,
           -59,-2147483648,3,1,-2147483648,-2147483648,-4,1,-2,-2147483648,-4,1,-10,-2147483648,4,1,-2147483648,
           -2147483648,1,-59,-2147483648,1,1,-22,-2147483648,4,1,-2147483648,-2147483648,1,-59,-2147483648,-9,1,
-          -11,-2147483648,-7,1,-2896,-2147483648,
+          -11,-2147483648,-7,1,-323,-2147483648,-5,1,-81,-2147483648,1,1,-3,-2147483648,1,1,-81,-2147483648,1,
+          1,-3,-2147483648,1,1,-81,-2147483648,1,1,-3,-2147483648,1,1,-2310,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_generic","path":"tilesets/til_generic/til_generic.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
     {"$GMRInstanceLayer":"","%Name":"Instances_Emissive","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_4B4909EA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4B4909EA","objectId":{"name":"obj_mouse_light","path":"objects/obj_mouse_light/obj_mouse_light.yy",},"properties":[
@@ -50,7 +52,9 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_path_light","path":"objects/obj_path_light/obj_path_light.yy",},"propertyId":{"name":"path","path":"objects/obj_path_light/obj_path_light.yy",},"resource":{"name":"pth_light_loop_2","path":"paths/pth_light_loop_2/pth_light_loop_2.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"pth_light_loop_2",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":213.0,"y":99.0,},
       ],"layers":[],"name":"Instances_Emissive","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRAssetLayer":"","%Name":"Assets_Emissive","assets":[],"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_Emissive","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRAssetLayer":"","%Name":"Assets_Emissive","assets":[
+        {"$GMRParticleSystem":"v1","%Name":"particle_1CA9BAD7","colour":4294967295,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"particle_1CA9BAD7","particleSystemId":{"name":"par_flame_torch","path":"particles/par_flame_torch/par_flame_torch.yy",},"resourceType":"GMRParticleSystem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":152.0,"y":309.0,},
+      ],"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_Emissive","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Lighting_Comp","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_7729BEC7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7729BEC7","objectId":{"name":"obj_game","path":"objects/obj_game/obj_game.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":224.0,"y":128.0,},
       ],"layers":[],"name":"Lighting_Comp","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
@@ -96,6 +100,7 @@
         {"$GMRInstance":"v4","%Name":"inst_27ED7027","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_27ED7027","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"96",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":344.0,"y":63.0,},
+        {"$GMRInstance":"v4","%Name":"inst_38FF1F43","colour":4280200447,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38FF1F43","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":152.0,"y":310.0,},
       ],"layers":[],"name":"Instances_Lighting","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances_Lit","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"Instances_Lit","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":48,"SerialiseWidth":86,"TileCompressedData":[
@@ -109,12 +114,14 @@
           21,22,23,-5,-2147483648,4,24,-2147483648,-2147483648,40,-59,-2147483648,13,40,-2147483648,-2147483648,
           43,41,41,12,-2147483648,-2147483648,11,41,41,12,-10,-2147483648,4,40,-2147483648,-2147483648,40,-59,
           -2147483648,1,40,-22,-2147483648,4,40,-2147483648,-2147483648,40,-59,-2147483648,1,11,-7,41,1,44,-11,
-          -2147483648,7,43,41,41,16,41,41,12,-2896,-2147483648,
+          -2147483648,7,43,41,41,16,41,41,12,-323,-2147483648,1,3,-3,41,1,4,-81,-2147483648,1,40,-3,-2147483648,
+          1,40,-81,-2147483648,1,40,-3,-2147483648,1,40,-81,-2147483648,1,32,-3,-2147483648,1,32,-2310,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_top","path":"tilesets/til_wall_top/til_wall_top.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_688AA86C","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_688AA86C","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_pot","path":"sprites/spr_pot/spr_pot.yy",},"x":224.0,"y":160.0,},
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_38D9DD03","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_38D9DD03","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_gem","path":"sprites/spr_gem/spr_gem.yy",},"x":72.0,"y":168.0,},
-      ],"depth":700,"effectEnabled":true,"effectType":"none","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_Lit","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+        {"$GMRSpriteGraphic":"v1","%Name":"graphic_CC1D093","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_CC1D093","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_torch","path":"sprites/spr_torch/spr_torch.yy",},"x":152.0,"y":307.0,},
+      ],"depth":700,"effectEnabled":true,"effectType":"none","gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_Lit","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall_Edge","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall_Edge","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":48,"SerialiseWidth":86,"TileCompressedData":[
           -3,14,4,29,22,22,31,-13,14,9,29,22,31,14,29,22,31,14,15,-57,-2147483648,-3,14,4,15,-2147483648,-2147483648,
           13,-3,14,3,29,22,31,-7,14,9,15,-2147483648,13,14,15,-2147483648,13,14,15,-57,-2147483648,7,29,22,31,
@@ -132,7 +139,10 @@
           4,15,-2147483648,13,15,-4,-2147483648,2,13,15,-4,-2147483648,2,13,45,-3,6,1,47,-3,14,6,15,-2147483648,
           13,15,-2147483648,40,-57,-2147483648,4,15,-2147483648,21,17,-4,41,3,18,17,10,-3,6,1,47,-5,14,9,29,22,
           22,23,-2147483648,21,23,-2147483648,40,-57,-2147483648,1,15,-9,-2147483648,1,13,-9,14,1,15,-7,-2147483648,
-          1,40,-57,-2147483648,1,17,-9,41,1,18,-9,22,1,17,-7,41,1,12,-2809,-2147483648,
+          1,40,-57,-2147483648,1,17,-9,41,1,18,-9,22,1,17,-7,41,1,12,-149,-2147483648,1,3,-5,41,1,4,-79,-2147483648,
+          1,40,-5,-2147483648,1,40,-79,-2147483648,7,40,-2147483648,5,6,7,-2147483648,40,-79,-2147483648,7,40,
+          -2147483648,13,14,15,-2147483648,40,-79,-2147483648,7,40,-2147483648,13,14,15,-2147483648,40,-79,-2147483648,
+          7,11,41,18,22,17,41,12,-2223,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_lit","path":"tilesets/til_wall_lit/til_wall_lit.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Ground","depth":900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Ground","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":null,"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":1000,"effectEnabled":true,"effectType":"_filter_contrast","gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":true,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[

@@ -12,6 +12,7 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Lighting","folderPath":"folders/Lighting.yy","name":"Lighting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Basics","folderPath":"folders/Lighting/Basics.yy","name":"Basics","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sources","folderPath":"folders/Lighting/Sources.yy","name":"Sources","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Movement","folderPath":"folders/Lighting/Movement.yy","name":"Movement","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Shaders","folderPath":"folders/Lighting/Shaders.yy","name":"Shaders","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Other Textures","folderPath":"folders/Other Textures.yy","name":"Other Textures","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -39,6 +40,7 @@
     {"id":{"name":"obj_path_light","path":"objects/obj_path_light/obj_path_light.yy",},},
     {"id":{"name":"obj_pausable_parent","path":"objects/obj_pausable_parent/obj_pausable_parent.yy",},},
     {"id":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},},
+    {"id":{"name":"par_flame_torch","path":"particles/par_flame_torch/par_flame_torch.yy",},},
     {"id":{"name":"par_sand_small","path":"particles/par_sand_small/par_sand_small.yy",},},
     {"id":{"name":"par_sand","path":"particles/par_sand/par_sand.yy",},},
     {"id":{"name":"pth_light_loop_1","path":"paths/pth_light_loop_1/pth_light_loop_1.yy",},},
@@ -65,6 +67,7 @@
     {"id":{"name":"spr_til_wall_lit","path":"sprites/spr_til_wall_lit/spr_til_wall_lit.yy",},},
     {"id":{"name":"spr_til_wall_side","path":"sprites/spr_til_wall_side/spr_til_wall_side.yy",},},
     {"id":{"name":"spr_til_wall_top","path":"sprites/spr_til_wall_top/spr_til_wall_top.yy",},},
+    {"id":{"name":"spr_torch","path":"sprites/spr_torch/spr_torch.yy",},},
     {"id":{"name":"til_generic","path":"tilesets/til_generic/til_generic.yy",},},
     {"id":{"name":"til_template","path":"tilesets/til_template/til_template.yy",},},
     {"id":{"name":"til_wall_lit","path":"tilesets/til_wall_lit/til_wall_lit.yy",},},
