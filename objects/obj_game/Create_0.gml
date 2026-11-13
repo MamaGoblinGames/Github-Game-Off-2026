@@ -43,7 +43,6 @@ global.selected_lighting_graphics_level = "medium"
 global.shadow_res_scale = 0.5
 global.light_update_interval = 2
 global.soft_shadows = false
-global.softer_shadows = true
 
 var surface_width = ceil(camera_get_view_width(view_camera[0])*global.shadow_res_scale)
 var surface_height = ceil(camera_get_view_height(view_camera[0])*global.shadow_res_scale)
