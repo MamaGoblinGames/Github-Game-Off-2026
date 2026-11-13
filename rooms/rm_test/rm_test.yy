@@ -23,6 +23,8 @@
     {"name":"inst_62DA3358","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_38FF1F43","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_B4358B1","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_4EC9BBD6","path":"rooms/rm_test/rm_test.yy",},
+    {"name":"inst_60CCFCBB","path":"rooms/rm_test/rm_test.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -52,6 +54,10 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_path_light","path":"objects/obj_path_light/obj_path_light.yy",},"propertyId":{"name":"follow_speed","path":"objects/obj_path_light/obj_path_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"0.5",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_path_light","path":"objects/obj_path_light/obj_path_light.yy",},"propertyId":{"name":"path","path":"objects/obj_path_light/obj_path_light.yy",},"resource":{"name":"pth_light_loop_2","path":"paths/pth_light_loop_2/pth_light_loop_2.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"pth_light_loop_2",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":213.0,"y":99.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4EC9BBD6","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4EC9BBD6","objectId":{"name":"obj_follower_light","path":"objects/obj_follower_light/obj_follower_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_follower_light","path":"objects/obj_follower_light/obj_follower_light.yy",},"propertyId":{"name":"follow_target","path":"objects/obj_follower_light/obj_follower_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"inst_B4358B1",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_follower_light","path":"objects/obj_follower_light/obj_follower_light.yy",},"propertyId":{"name":"light","path":"objects/obj_follower_light/obj_follower_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"inst_60CCFCBB",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":271.0,"y":103.0,},
       ],"layers":[],"name":"Instances_Emissive","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets_Emissive","assets":[
         {"$GMRParticleSystem":"v1","%Name":"particle_1CA9BAD7","colour":4294967295,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"particle_1CA9BAD7","particleSystemId":{"name":"par_flame_torch","path":"particles/par_flame_torch/par_flame_torch.yy",},"resourceType":"GMRParticleSystem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":152.0,"y":309.0,},
@@ -107,6 +113,11 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"do_flicker","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"flicker_down_step","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"0.15",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":152.0,"y":310.0,},
+        {"$GMRInstance":"v4","%Name":"inst_60CCFCBB","colour":4284900966,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_60CCFCBB","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"24",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"waver_noise","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"0.0",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"waver_amplitude","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"0.0",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":293.0,"y":111.0,},
       ],"layers":[],"name":"Instances_Lighting","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances_Lit","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_B4358B1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_B4358B1","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":256.0,"y":96.0,},
