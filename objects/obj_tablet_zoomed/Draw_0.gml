@@ -8,4 +8,4 @@ draw_sprite_ext(
     image_angle, 
     image_blend, 
     anim_progress // Fades alpha from 0 to 1 as it rises
-);
+)
