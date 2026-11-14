@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"tablet1",
-    "path":"sprites/tablet1/tablet1.yy",
+    "name":"spr_tablet1",
+    "path":"sprites/spr_tablet1/spr_tablet1.yy",
   },
   "spriteMaskId":null,
   "visible":true,
