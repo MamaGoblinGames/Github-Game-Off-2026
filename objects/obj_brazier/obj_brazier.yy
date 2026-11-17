@@ -1,17 +1,17 @@
 {
   "$GMObject":"",
-  "%Name":"obj_mouse_light",
+  "%Name":"obj_brazier",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":12,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":12,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_mouse_light",
+  "name":"obj_brazier",
   "overriddenProperties":[],
   "parent":{
-    "name":"Movement",
-    "path":"folders/Lighting/Movement.yy",
+    "name":"Torches+",
+    "path":"folders/Torches+.yy",
   },
   "parentObjectId":{
     "name":"obj_pausable_parent",
@@ -30,15 +30,13 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[
-    {"$GMObjectProperty":"v2","%Name":"light","filters":[],"listItems":[],"multiselect":false,"name":"light","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"noone","varType":4,},
-  ],
+  "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_item_torch",
-    "path":"sprites/spr_item_torch/spr_item_torch.yy",
+    "name":"spr_brazier",
+    "path":"sprites/spr_brazier/spr_brazier.yy",
   },
   "spriteMaskId":null,
   "visible":false,

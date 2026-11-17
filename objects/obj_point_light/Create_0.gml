@@ -26,3 +26,11 @@ last_x = x
 last_y = y
 shadow_dirty = true
 flicker_value = 0
+
+// Store original values
+base_burnout_rate = burnout_rate
+base_radius = radius
+function reLight(){
+    burnout_rate = base_burnout_rate
+    radius = base_radius
+}

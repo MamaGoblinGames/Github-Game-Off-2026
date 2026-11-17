@@ -1,1 +1,0 @@
-//part_system_destroy(my_particles);
