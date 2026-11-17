@@ -7,8 +7,8 @@ if state == "opening" {
 else if state == "closing" {
     anim_progress = max(anim_progress - anim_speed, 0)
     if anim_progress <= 0 {
+        with obj_game unpause_all()
         state = "closed"
-        layer_set_visible("TabletUILayer", false) // Hide layer once off-screen
     }
 }
 
