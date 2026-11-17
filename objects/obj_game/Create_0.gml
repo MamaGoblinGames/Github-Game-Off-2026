@@ -39,7 +39,7 @@ global.lighting_graphics_levels = {
         light_update_interval: 3
     }
 }
-global.selected_lighting_graphics_level = "medium"
+global.selected_lighting_graphics_level = "high"
 global.shadow_res_scale = 0.5
 global.light_update_interval = 2
 global.soft_shadows = false
@@ -86,8 +86,8 @@ shadow_color_names = [
     "Decorative lights",
     "Full bright"
 ]
-shadow_color_id = 0
-global.shadow_color = shadow_colors[0]
+shadow_color_id = 10
+global.shadow_color = shadow_colors[shadow_color_id]
 
 ShadowColour = shader_get_uniform(shd_add_color, "u_fShadowColour")
 
