@@ -1,1 +1,1 @@
-part_system_destroy(my_particles);
+//part_system_destroy(my_particles);

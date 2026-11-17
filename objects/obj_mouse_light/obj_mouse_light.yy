@@ -41,5 +41,5 @@
     "path":"sprites/spr_item_torch/spr_item_torch.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

@@ -1,3 +1,5 @@
+if not paused {
+
 var _key_left  = keyboard_check(ord("A")) or keyboard_check(vk_left);
 var _key_right = keyboard_check(ord("D")) or keyboard_check(vk_right);
 var _key_up    = keyboard_check(ord("W")) or keyboard_check(vk_up);
@@ -19,5 +21,13 @@ move_and_collide(_vx, _vy, my_tilemap);
 
 // Sprites
 
-if (_vx > 0) sprite_index = spr_player_walk_right; 
-    else if (_vx < 0) sprite_index = spr_player_walk_left; 
+if (_vx > 0) {
+    sprite_index = spr_player_walk_right;
+    global.facing = 1;
+}
+else if (_vx < 0) {
+    sprite_index = spr_player_walk_left; 
+    global.facing = -1;
+} 
+    
+}

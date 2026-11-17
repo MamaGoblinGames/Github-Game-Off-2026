@@ -47,6 +47,8 @@
     {"id":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},},
     {"id":{"name":"obj_tablet_zoomed","path":"objects/obj_tablet_zoomed/obj_tablet_zoomed.yy",},},
     {"id":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},},
+    {"id":{"name":"object_item_torch","path":"objects/object_item_torch/object_item_torch.yy",},},
+    {"id":{"name":"par_flame_torch_2","path":"particles/par_flame_torch_2/par_flame_torch_2.yy",},},
     {"id":{"name":"par_flame_torch","path":"particles/par_flame_torch/par_flame_torch.yy",},},
     {"id":{"name":"par_sand_small","path":"particles/par_sand_small/par_sand_small.yy",},},
     {"id":{"name":"par_sand","path":"particles/par_sand/par_sand.yy",},},
