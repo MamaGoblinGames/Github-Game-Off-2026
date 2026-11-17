@@ -13,8 +13,8 @@
   ],
   "name":"par_flame_torch",
   "parent":{
-    "name":"Sources",
-    "path":"folders/Lighting/Sources.yy",
+    "name":"Items",
+    "path":"folders/Player/Items.yy",
   },
   "resourceType":"GMParticleSystem",
   "resourceVersion":"2.0",

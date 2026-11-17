@@ -3,6 +3,8 @@
   "%Name":"obj_mouse_light",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":12,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_mouse_light",
@@ -35,9 +37,9 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_mouse_light",
-    "path":"sprites/spr_mouse_light/spr_mouse_light.yy",
+    "name":"spr_item_torch",
+    "path":"sprites/spr_item_torch/spr_item_torch.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

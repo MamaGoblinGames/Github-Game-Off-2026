@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"Sources",
-    "path":"folders/Lighting/Sources.yy",
+    "name":"Items",
+    "path":"folders/Player/Items.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
