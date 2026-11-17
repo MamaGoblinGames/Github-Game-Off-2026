@@ -10,6 +10,7 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"Sounds","folderPath":"folders/Sounds.yy","name":"Sounds","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Lighting","folderPath":"folders/Lighting.yy","name":"Lighting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Basics","folderPath":"folders/Lighting/Basics.yy","name":"Basics","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Movement","folderPath":"folders/Lighting/Movement.yy","name":"Movement","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -68,6 +69,7 @@
     {"id":{"name":"shd_light_smooth","path":"shaders/shd_light_smooth/shd_light_smooth.yy",},},
     {"id":{"name":"shd_light_squared_smooth","path":"shaders/shd_light_squared_smooth/shd_light_squared_smooth.yy",},},
     {"id":{"name":"shd_light_squared","path":"shaders/shd_light_squared/shd_light_squared.yy",},},
+    {"id":{"name":"snd_torch_ignite","path":"sounds/snd_torch_ignite/snd_torch_ignite.yy",},},
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
     {"id":{"name":"spr_brazier","path":"sprites/spr_brazier/spr_brazier.yy",},},
     {"id":{"name":"spr_follower_light","path":"sprites/spr_follower_light/spr_follower_light.yy",},},
