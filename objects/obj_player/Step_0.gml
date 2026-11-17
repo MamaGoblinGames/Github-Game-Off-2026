@@ -16,3 +16,8 @@ var _vy = _yinput * move_speed;
 
 // Move and collide against the tilemap
 move_and_collide(_vx, _vy, my_tilemap);
+
+// Sprites
+
+if (_vx > 0) sprite_index = spr_player_walk_right; 
+    else if (_vx < 0) sprite_index = spr_player_walk_left; 
