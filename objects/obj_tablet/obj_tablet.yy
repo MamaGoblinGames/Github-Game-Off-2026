@@ -37,5 +37,8 @@
     "path":"sprites/spr_tablet/spr_tablet.yy",
   },
   "spriteMaskId":null,
+  "tags":[
+    "interactable",
+  ],
   "visible":true,
 }
