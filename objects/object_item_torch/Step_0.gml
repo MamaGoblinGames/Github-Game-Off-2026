@@ -1,7 +1,7 @@
 if not paused {
     image_xscale = global.facing;
     x = lerp(x, obj_player.x + (10*global.facing), follow_speed);
-    y = lerp(y, obj_player.y, follow_speed);
+    y = lerp(y, obj_player.y + 1, follow_speed);
     if instance_exists(light) {
         light.x = x
         light.y = y - 7
