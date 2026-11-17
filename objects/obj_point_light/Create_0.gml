@@ -32,5 +32,5 @@ base_burnout_rate = burnout_rate
 base_radius = radius
 function reLight(){
     burnout_rate = base_burnout_rate
-    radius = base_radius
+    radius += 5
 }

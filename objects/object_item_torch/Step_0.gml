@@ -9,5 +9,9 @@ if not paused {
     
     part_system_position(flame, x, y - 7);
     
+    //scale flame with burnout
+    part_system_colour(flame,c_white,light.radius/light.base_radius)
+    
+    
     
 }

@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"Items",
-    "path":"folders/Player/Items.yy",
+    "name":"Torches+",
+    "path":"folders/Torches+.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

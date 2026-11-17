@@ -8,4 +8,4 @@ vy = 0;
 
 light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light);
 light.do_burnout = true;
-light.burnout_rate_rate = 0.005;
+light.burnout_rate_rate = 0.05;

@@ -2,9 +2,9 @@ if paused return
 
 // Burnout effect
 if do_burnout {
+    if radius <= 0 return;
     radius -= burnout_rate / game_get_speed(gamespeed_fps)
     burnout_rate = burnout_rate + burnout_rate_rate
-    if radius <= 0 return
 }
 
 // Allow skipping lighting frames
