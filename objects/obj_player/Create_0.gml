@@ -6,3 +6,25 @@ var _lay_id = layer_get_id("Tiles_Collision");
 my_tilemap = layer_tilemap_get_id(_lay_id);
 global.facing = 1;
 _interactable_objects = tag_get_asset_ids("interactable", asset_object);
+
+_inventory = {
+    maxTablets: 3,
+    tablets: array_create(0),
+}
+
+function addTabletToInventory(tablet_inst) {
+    if (tablet_inst.canPickup() && array_length(_inventory.tablets) < _inventory.maxTablets) {
+        array_push(_inventory.tablets, tablet_inst)
+        tablet_inst.pickUp(array_length(_inventory.tablets))
+        show_debug_message($"added tablet to inventory: {tablet_inst}")
+        return true;
+    } else {
+        show_debug_message("could not add to inventory")
+        return false;
+    }
+}
+
+function removeTabletFromInventory(tablet_inst) {
+    
+}
+

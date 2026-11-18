@@ -6,6 +6,7 @@ if (_inst != noone) {
     switch (_inst.object_index) {
     	case obj_tablet:
             with obj_tablet_zoomed {
+                selected_tablet = _inst
                 toggleOpen()
             }
             break

@@ -11,8 +11,4 @@ if not paused {
     
     //scale flame with burnout
     part_system_colour(flame,c_white,light.radius/light.base_radius)
-    
-    
-    
-    
 }

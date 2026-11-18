@@ -1,6 +1,6 @@
 draw_sprite_ext(
     sprite_index, 
-    image_index, 
+    _glyph_index, 
     x, 
     y + y_offset, // Slides tablet up into place
     image_xscale, 
