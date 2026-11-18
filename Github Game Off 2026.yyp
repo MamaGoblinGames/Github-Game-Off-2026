@@ -37,10 +37,11 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"Github Game Off 2026",
   "resources":[
+    {"id":{"name":"UIFont","path":"fonts/UIFont/UIFont.yy",},},
     {"id":{"name":"obj_brazier","path":"objects/obj_brazier/obj_brazier.yy",},},
     {"id":{"name":"obj_follower_light","path":"objects/obj_follower_light/obj_follower_light.yy",},},
     {"id":{"name":"obj_game","path":"objects/obj_game/obj_game.yy",},},

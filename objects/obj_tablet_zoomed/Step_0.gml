@@ -2,6 +2,7 @@ if state == "opening" {
     anim_progress = min(anim_progress + anim_speed, 1)
     if anim_progress >= 1 {
         state = "open"
+        layer_text_text(_text_id, "[p] pick up");
     }
 }
 else if state == "closing" {
