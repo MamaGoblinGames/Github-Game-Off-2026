@@ -61,6 +61,7 @@
     {"id":{"name":"pth_light_loop_1","path":"paths/pth_light_loop_1/pth_light_loop_1.yy",},},
     {"id":{"name":"pth_light_loop_2","path":"paths/pth_light_loop_2/pth_light_loop_2.yy",},},
     {"id":{"name":"pth_light_loop_3","path":"paths/pth_light_loop_3/pth_light_loop_3.yy",},},
+    {"id":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"id":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
     {"id":{"name":"scr_lighting","path":"scripts/scr_lighting/scr_lighting.yy",},},
@@ -107,6 +108,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
   ],
   "templateType":"game",

@@ -14,7 +14,6 @@
     {"name":"inst_75D2626A","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_38FF1F43","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_B4358B1","path":"rooms/rm_test/rm_test.yy",},
-    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_1E01708E","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_4EC9BBD6","path":"rooms/rm_test/rm_test.yy",},
     {"name":"inst_60CCFCBB","path":"rooms/rm_test/rm_test.yy",},

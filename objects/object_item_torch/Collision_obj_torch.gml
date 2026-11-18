@@ -6,10 +6,12 @@ if (other.light.radius > 0)
         {
             audio_play_sound(snd_torch_ignite, 1, false, .4, 0, 1.4);
             relighting = true;
+            
+            var _sparks = part_system_create(par_flame_torch_relight);
+            part_system_position(_sparks, x, y-7);
         }
         
         light.reLight();
-        part_system_position(sparks, x, y+3);
     }
     else
     {

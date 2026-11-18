@@ -3,7 +3,6 @@ event_inherited();
 
 //declare particles
 flame = part_system_create(par_flame_torch_2);
-sparks = part_system_create(par_flame_torch_relight);
 
 //part_system_global_space(flame, true)
 follow_speed = .25;
