@@ -7,9 +7,12 @@ layer_set_visible("TabletUILayer", true) // show layer on create
 
 selected_tablet = noone
 _glyph_index = image_index
+_text_id = layer_text_get_id("TabletUILayer", "Controls_Hint");
+layer_text_text(_text_id, "");
 
-function open() {
-    if selected_tablet && selected_tablet.canPickup() && (state == "closed" || state == "closing") {
+function open(_new_sel_tablet) {
+    if _new_sel_tablet && _new_sel_tablet.canPickup() && (state == "closed" || state == "closing") {
+        selected_tablet = _new_sel_tablet
         _glyph_index = selected_tablet.glyph_index
         show_debug_message($"glyph index: {_glyph_index}")
         draw_self()
@@ -21,11 +24,8 @@ function open() {
 }
 function close() {
     if (selected_tablet && state == "open" || state == "opening") {
+        layer_text_text(_text_id, "");
         state = "closing"
         selected_tablet = noone
     }
-}
-function toggleOpen() {
-    if state == "open" || state == "opening" close()
-        else if state == "closed" || state == "closing" open()
 }
