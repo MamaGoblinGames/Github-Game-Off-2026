@@ -1,3 +1,5 @@
+layer_set_visible("ControlsUILayer", true)
+
 function pause_all() {
     paused = true
     with obj_pausable_parent pause()
