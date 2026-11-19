@@ -78,7 +78,8 @@
           -35,0,-45,-2147483648,-35,0,-45,-2147483648,-35,0,-45,-2147483648,-35,0,-45,-2147483648,-35,0,-45,-2147483648,
           -35,0,-45,-2147483648,-35,0,-45,-2147483648,-35,0,-45,-2147483648,-26,0,-54,-2147483648,-26,0,-54,-2147483648,
           -26,0,-54,-2147483648,-26,0,-167,-2147483648,1,0,-12,-2147483648,1,0,-229,-2147483648,1,1,-6,-2147483648,
-          1,1,-552,-2147483648,1,1,-6,-2147483648,1,1,-229,-2147483648,1,0,-12,-2147483648,1,0,-2673,-2147483648,
+          1,1,-239,-2147483648,1,0,-312,-2147483648,1,1,-6,-2147483648,1,1,-229,-2147483648,1,0,-12,-2147483648,
+          1,0,-310,-2147483648,5,0,4,0,-2147483648,4,-236,-2147483648,4,4,-2147483648,-2147483648,4,-2118,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_interact","path":"tilesets/til_interact/til_interact.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":80,"SerialiseWidth":80,"TileCompressedData":[
           -34,0,-46,-2147483648,-34,0,-46,-2147483648,-34,0,-46,-2147483648,-34,0,-46,-2147483648,-34,0,-46,-2147483648,
