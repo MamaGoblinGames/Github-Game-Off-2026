@@ -1,6 +1,7 @@
 // Inherit the parent event
 event_inherited();
 
+_highlight_style = "box";
 _tablet = noone;
 image_index = random_range(0, sprite_get_number(spr_glyph))
 

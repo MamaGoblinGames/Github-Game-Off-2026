@@ -1,5 +1,9 @@
 layer_set_visible("ControlsUILayer", true)
 
+// use this if we want it random on every run
+// comment out if we want a fixed seed
+randomize();
+
 function pause_all() {
     paused = true
     with obj_pausable_parent pause()
