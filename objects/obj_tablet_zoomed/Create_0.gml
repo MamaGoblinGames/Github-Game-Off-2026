@@ -10,22 +10,27 @@ _glyph_index = image_index
 _text_id = layer_text_get_id("TabletUILayer", "Controls_Hint");
 layer_text_text(_text_id, "");
 
-function open(_new_sel_tablet) {
-    if _new_sel_tablet && _new_sel_tablet.canPickup() && (state == "closed" || state == "closing") {
-        selected_tablet = _new_sel_tablet
-        _glyph_index = selected_tablet.glyph_index
-        show_debug_message($"glyph index: {_glyph_index}")
-        draw_self()
-        state = "opening"
-        anim_progress = 0
-        y_offset = slide_distance
-        with obj_game pause_all()
+function toggle(_new_sel_tablet) {
+    if (_new_sel_tablet && _new_sel_tablet.canPickup() && state == "closed" || state == "closing") {
+        _open(_new_sel_tablet);
+    }
+    else if (state == "open" || state == "opening") {
+        _close();
     }
 }
-function close() {
-    if (selected_tablet && state == "open" || state == "opening") {
-        layer_text_text(_text_id, "");
-        state = "closing"
-        selected_tablet = noone
-    }
+
+function _open(_new_sel_tablet) {
+    selected_tablet = _new_sel_tablet
+    _glyph_index = selected_tablet.glyph_index
+    show_debug_message($"glyph index: {_glyph_index}")
+    draw_self()
+    state = "opening"
+    anim_progress = 0
+    y_offset = slide_distance
+    with obj_game pause_all()
+}
+function _close() {
+    layer_text_text(_text_id, "");
+    state = "closing"
+    selected_tablet = noone
 }

@@ -10,3 +10,7 @@ function canInteract() {
 function interact() {
     show_debug_message("interacted with object that has no interact() function defined yet");
 }
+
+function inspect() {
+    show_debug_message("interacted with object that has no inspect() function defined yet");
+}

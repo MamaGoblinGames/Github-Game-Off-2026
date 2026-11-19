@@ -14,9 +14,16 @@ function canPickup () {
 }
 
 function interact() {
+    with obj_player {
+        if (addTabletToInventory(other)) {
+            other.pickUp();
+        }
+    }
+}
+function inspect() {
     var myId = id;
     with obj_tablet_zoomed {
-        open(myId);
+        toggle(myId);
     }
 }
 

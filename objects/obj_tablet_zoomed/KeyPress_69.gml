@@ -5,5 +5,5 @@ if selected_tablet != noone && selected_tablet.canPickup() {
     }
     
     // then close the zoomed view
-    close()
+    _close()
 }

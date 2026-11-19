@@ -70,6 +70,13 @@ if (_nearest_item != noone) {
                 break;
         }
     }
+    else if (keyboard_check_pressed(ord("R"))) {
+        switch (_nearest_item.object_index) {
+            default:
+                _nearest_item.inspect();
+                break;
+        }
+    }
 }
 
 // Update ambient light position before draw step starts

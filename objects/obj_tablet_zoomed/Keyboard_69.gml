@@ -1,3 +1,0 @@
-if (state == "open") {
-    close()
-}
