@@ -17,6 +17,9 @@ function _reindexTabletInventory() {
         _tablet.inventoryPos = index;
     });
 }
+ambient_light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light, {
+    radius:24, image_blend:make_colour_rgb(102, 102, 102)})
+
 function addTabletToInventory(tablet_inst) {
     if (array_length(_inventory.tablets) < _inventory.maxTablets) {
         array_push(_inventory.tablets, tablet_inst);

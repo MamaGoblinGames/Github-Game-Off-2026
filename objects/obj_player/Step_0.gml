@@ -71,3 +71,9 @@ if (_nearest_item != noone) {
         }
     }
 }
+
+// Update ambient light position before draw step starts
+if instance_exists(ambient_light) {
+    ambient_light.x = x
+    ambient_light.y = y
+}
