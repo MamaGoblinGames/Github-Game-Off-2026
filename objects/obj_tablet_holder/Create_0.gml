@@ -3,7 +3,8 @@ event_inherited();
 
 _highlight_style = "box";
 _tablet = noone;
-image_index = random_range(0, sprite_get_number(spr_glyph))
+solved = false;
+image_index = irandom(sprite_get_number(spr_glyph)-1)
 
 //function interact(tablet) {
     //if (_tablet == noone && tablet && tablet != noone) {
@@ -35,15 +36,24 @@ function _place() {
     if (tablet != noone) {
         tablet.x = x;
         tablet.y = y;
-        tablet.depth = depth - 1;
+        tablet.depth = depth + 1;
         tablet.place();
+        
+        if (tablet.image_index == self.image_index) {
+            solved = true;
+            show_debug_message("MATCH!");
+            self.image_blend = c_aqua;
+            visible = true;
+        }
+        
+        
         _tablet = tablet;
         return true;
     }
     return false;
 }
 function _take() {
-    if _tablet == noone {
+    if (_tablet == noone || solved == true) {
         return false;
     }
     with (obj_player) {
