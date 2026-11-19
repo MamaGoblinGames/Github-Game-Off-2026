@@ -8,7 +8,7 @@ if (!paused) {
         y = obj_player.y;
     }
 
-    var _target_x = lerp(x, obj_player.x + (7 * global.facing), follow_speed);
+    var _target_x = lerp(x, obj_player.x + (10 * global.facing), follow_speed);
     var _target_y = lerp(y, obj_player.y + 1, follow_speed);
 
     var _xsp = _target_x - x;
