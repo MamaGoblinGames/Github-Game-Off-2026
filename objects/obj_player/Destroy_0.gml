@@ -1,0 +1,1 @@
+if instance_exists(ambient_light) instance_destroy(ambient_light)
