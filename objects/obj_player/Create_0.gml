@@ -12,10 +12,16 @@ _inventory = {
     tablets: array_create(0),
 }
 
+function _reindexTabletInventory() {
+    array_foreach(_inventory.tablets, function(_tablet, index) {
+        _tablet.inventoryPos = index;
+    });
+}
 function addTabletToInventory(tablet_inst) {
-    if (tablet_inst.canPickup() && array_length(_inventory.tablets) < _inventory.maxTablets) {
-        array_push(_inventory.tablets, tablet_inst)
-        tablet_inst.pickUp(array_length(_inventory.tablets))
+    if (array_length(_inventory.tablets) < _inventory.maxTablets) {
+        array_push(_inventory.tablets, tablet_inst);
+        tablet_inst.pickUp();
+        _reindexTabletInventory();
         show_debug_message($"added tablet to inventory: {tablet_inst}")
         return true;
     } else {
@@ -24,7 +30,12 @@ function addTabletToInventory(tablet_inst) {
     }
 }
 
-function removeTabletFromInventory(tablet_inst) {
-    
+function removeFirstTabletFromInventory() {
+    if(array_length(_inventory.tablets) > 0) { 
+        var tablet = array_shift(_inventory.tablets);
+        _reindexTabletInventory();
+        return tablet;
+    }
+    return noone;
 }
 

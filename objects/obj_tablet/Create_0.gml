@@ -5,15 +5,35 @@ follow_speed = 0.1;
 _status = "on ground";
 inventoryPos = 0;
 glyph_index = image_index;
-is_highlighted = false;
 
+function canInteract() {
+    return _status == "on ground";
+}
 function canPickup () {
     return _status == "on ground" || _status == "placed";
 }
 
-function pickUp (invPos) {
+function interact() {
+    var myId = id;
+    with obj_tablet_zoomed {
+        open(myId);
+    }
+}
+
+function pickUp() {
     if (canPickup()) {
-        inventoryPos = invPos;
         _status = "picked up";
+    }
+}
+
+function putDown() {
+    if (_status == "picked up") {
+        _status = "on ground";
+    }
+}
+
+function place(holder) {
+    if (_status == "picked up") {
+        _status = "placed";
     }
 }

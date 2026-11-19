@@ -37,35 +37,37 @@ else if (_vx < 0) {
 var _interact_range = 24;
 
 // Reset all interactable items
-with (obj_tablet) {
+with (obj_interactable) {
     is_highlighted = false;
 }
 
 // Find the single closest item to the player
-var _nearest_tablet = noone;
+var _nearest_item = noone;
 var _shortest_dist = _interact_range;
 
 // find the closest tablet that can be picked up
-with (obj_tablet) {
+with (obj_interactable) {
     is_highlighted = false;
 
     // Skip any item that can't be picked up
-    if (!canPickup()) continue;
+    if (!canInteract()) continue;
 
     var _dist = point_distance(x, y, other.x, other.y);
     if (_dist <= _shortest_dist) {
         _shortest_dist = _dist;
-        _nearest_tablet = id;
+        _nearest_item = id;
     }
 }
 
-// highlight the nearest tablet and pick it up if e is pressed
-if (_nearest_tablet != noone) {
-    _nearest_tablet.is_highlighted = true;
+// highlight the nearest item and pick it up if e is pressed
+if (_nearest_item != noone) {
+    _nearest_item.is_highlighted = true;
     if (keyboard_check_pressed(ord("E"))) {
-        _nearest_tablet.is_highlighted = false;
-        with obj_tablet_zoomed {
-            open(_nearest_tablet)
+        _nearest_item.is_highlighted = false;
+        switch (_nearest_item.object_index) {
+            default:
+                _nearest_item.interact();
+                break;
         }
     }
 }
