@@ -19,7 +19,7 @@ var _vy = _yinput * move_speed;
 //}
 
 // Move and collide against the tilemap
-move_and_collide(_vx, _vy, my_tilemap);
+move_and_collide(_vx, _vy, wall_tilemap);
 
 // Sprites
 

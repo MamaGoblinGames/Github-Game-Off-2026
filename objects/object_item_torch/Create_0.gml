@@ -14,3 +14,6 @@ light.do_burnout = true;
 light.burnout_rate_rate = 0.01;
 light.image_blend = make_colour_rgb(255, 201, 133);
 relighting = false
+
+//collision
+wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
