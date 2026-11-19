@@ -19,7 +19,7 @@
   "height":96,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"1d88d685-99ba-4d0b-a08f-015921dcd1a3","blendMode":0,"displayName":"carving","isLocked":false,"name":"1d88d685-99ba-4d0b-a08f-015921dcd1a3","opacity":20.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"1d88d685-99ba-4d0b-a08f-015921dcd1a3","blendMode":0,"displayName":"carving","isLocked":false,"name":"1d88d685-99ba-4d0b-a08f-015921dcd1a3","opacity":10.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"6fe8f456-c019-4607-b319-92322190219e","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"6fe8f456-c019-4607-b319-92322190219e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_til_interact",
