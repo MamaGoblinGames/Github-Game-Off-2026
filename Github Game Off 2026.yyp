@@ -74,6 +74,8 @@
     {"id":{"name":"shd_light_smooth","path":"shaders/shd_light_smooth/shd_light_smooth.yy",},},
     {"id":{"name":"shd_light_squared_smooth","path":"shaders/shd_light_squared_smooth/shd_light_squared_smooth.yy",},},
     {"id":{"name":"shd_light_squared","path":"shaders/shd_light_squared/shd_light_squared.yy",},},
+    {"id":{"name":"snd_tablet_pickup","path":"sounds/snd_tablet_pickup/snd_tablet_pickup.yy",},},
+    {"id":{"name":"snd_tablet_place","path":"sounds/snd_tablet_place/snd_tablet_place.yy",},},
     {"id":{"name":"snd_torch_ignite","path":"sounds/snd_torch_ignite/snd_torch_ignite.yy",},},
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
     {"id":{"name":"spr_brazier","path":"sprites/spr_brazier/spr_brazier.yy",},},
