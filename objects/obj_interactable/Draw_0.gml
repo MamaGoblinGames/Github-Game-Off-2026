@@ -25,4 +25,5 @@ if (is_highlighted) {
 }
 
 // always draw the normal sprite on top
-draw_self();
+if (isShown)
+    draw_self();
