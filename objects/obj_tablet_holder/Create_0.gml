@@ -6,7 +6,7 @@ _tablet = noone;
 _solved = false;
 image_index = irandom(sprite_get_number(spr_glyph)-1)
 _isShown = false;
-depth = obj_player.depth + 10;
+//depth = obj_player.depth + 10;
 
 
 function canInteract() {
