@@ -10,26 +10,24 @@ var _key_down  = keyboard_check(ord("S")) or keyboard_check(vk_down);
 var _xinput = _key_right - _key_left;
 var _yinput = _key_down - _key_up;
 
-
-var _vx = _xinput * move_speed;
-var _vy = _yinput * move_speed;
-//if (_vx != 0 && _vy != 0) {
-    //_vx *= 1/sqrt(2);
-    //_vy *= 1/sqrt(2);
-//}
-
-// Move and collide against the tilemap
-move_and_collide(_vx, _vy, wall_tilemap);
-
-// Sprites
-
-if (_vx > 0) {
-    sprite_index = spr_player_walk_right;
-    global.facing = 1;
-}
-else if (_vx < 0) {
-    sprite_index = spr_player_walk_left; 
-    global.facing = -1;
+var dist = sqrt(power(_xinput, 2) + power(_yinput, 2));
+if dist != 0 {
+    var _vx = _xinput / dist * move_speed;
+    var _vy = _yinput / dist * move_speed;
+    
+    // Move and collide against the tilemap
+    move_and_collide(_vx, _vy, wall_tilemap);
+    
+    // Sprites
+    
+    if (_vx > 0) {
+        sprite_index = spr_player_walk_right;
+        global.facing = 1;
+    }
+    else if (_vx < 0) {
+        sprite_index = spr_player_walk_left; 
+        global.facing = -1;
+    }
 }
 
 /* --- item interactions --- */
@@ -84,3 +82,10 @@ if instance_exists(ambient_light) {
     ambient_light.x = x
     ambient_light.y = y
 }
+
+// Move camera
+#macro CAMERA_SPEED_FACTOR 1.0
+var cam = view_get_camera(0)
+camera_set_view_pos(cam,
+    lerp(camera_get_view_x(cam) + camera_get_view_width(cam)/2, x, CAMERA_SPEED_FACTOR) - camera_get_view_width(cam)/2,
+    lerp(camera_get_view_y(cam) + camera_get_view_height(cam)/2, y, CAMERA_SPEED_FACTOR) - camera_get_view_height(cam)/2)
