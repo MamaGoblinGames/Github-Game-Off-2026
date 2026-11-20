@@ -1,5 +1,7 @@
 layer_set_visible("ControlsUILayer", true)
 
+audio_play_sound(snd_music_1, 10, true);
+
 // use this if we want it random on every run
 // comment out if we want a fixed seed
 randomize();

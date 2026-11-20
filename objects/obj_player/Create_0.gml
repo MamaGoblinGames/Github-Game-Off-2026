@@ -1,7 +1,7 @@
 // Inherit the parent event
 event_inherited();
 
-move_speed = 1;
+move_speed = 1.3;
 var _lay_id = layer_get_id("Tiles_Collision");
 wall_tilemap = layer_tilemap_get_id(_lay_id);
 global.facing = 1;
