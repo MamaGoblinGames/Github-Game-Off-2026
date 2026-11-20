@@ -19,7 +19,7 @@ if (!paused) {
     var _xsp = _target_x - x;
     var _ysp = _target_y - y;
 
-    move_and_collide(_xsp, _ysp, wall_tilemap);
+    move_and_collide(_xsp, _ysp, _colliders);
 
     if (instance_exists(light)) {
         light.x = x;

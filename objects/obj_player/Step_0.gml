@@ -16,7 +16,7 @@ if dist != 0 {
     var _vy = _yinput / dist * move_speed;
     
     // Move and collide against the tilemap
-    move_and_collide(_vx, _vy, wall_tilemap);
+    move_and_collide(_vx, _vy, _colliders);
     
     // Sprites
     

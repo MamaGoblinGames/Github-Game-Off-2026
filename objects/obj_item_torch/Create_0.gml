@@ -17,3 +17,5 @@ relighting = false
 
 //collision
 wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
+_colliders = tag_get_asset_ids("solid", asset_object);
+array_push(_colliders, wall_tilemap);

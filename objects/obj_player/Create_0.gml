@@ -6,6 +6,8 @@ var _lay_id = layer_get_id("Tiles_Collision");
 wall_tilemap = layer_tilemap_get_id(_lay_id);
 global.facing = 1;
 _interactable_objects = tag_get_asset_ids("interactable", asset_object);
+_colliders = tag_get_asset_ids("solid", asset_object);
+array_push(_colliders, wall_tilemap);
 
 #macro CAMERA_SPEED_FACTOR 1.0
 

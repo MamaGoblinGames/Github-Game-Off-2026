@@ -40,6 +40,7 @@
   "spriteMaskId":null,
   "tags":[
     "interactable",
+    "solid",
   ],
   "visible":true,
 }
