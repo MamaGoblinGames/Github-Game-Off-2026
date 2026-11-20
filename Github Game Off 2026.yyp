@@ -10,6 +10,7 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"Chunks","folderPath":"folders/Rooms/Chunks.yy","name":"Chunks","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Lighting","folderPath":"folders/Lighting.yy","name":"Lighting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Basics","folderPath":"folders/Lighting/Basics.yy","name":"Basics","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Movement","folderPath":"folders/Lighting/Movement.yy","name":"Movement","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -66,7 +67,11 @@
     {"id":{"name":"pth_light_loop_1","path":"paths/pth_light_loop_1/pth_light_loop_1.yy",},},
     {"id":{"name":"pth_light_loop_2","path":"paths/pth_light_loop_2/pth_light_loop_2.yy",},},
     {"id":{"name":"pth_light_loop_3","path":"paths/pth_light_loop_3/pth_light_loop_3.yy",},},
+    {"id":{"name":"rm_0","path":"rooms/rm_0/rm_0.yy",},},
+    {"id":{"name":"rm_1","path":"rooms/rm_1/rm_1.yy",},},
+    {"id":{"name":"rm_2","path":"rooms/rm_2/rm_2.yy",},},
     {"id":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
+    {"id":{"name":"rm_parent","path":"rooms/rm_parent/rm_parent.yy",},},
     {"id":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
     {"id":{"name":"scr_lighting","path":"scripts/scr_lighting/scr_lighting.yy",},},
@@ -120,6 +125,10 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
+    {"roomId":{"name":"rm_parent","path":"rooms/rm_parent/rm_parent.yy",},},
+    {"roomId":{"name":"rm_1","path":"rooms/rm_1/rm_1.yy",},},
+    {"roomId":{"name":"rm_0","path":"rooms/rm_0/rm_0.yy",},},
+    {"roomId":{"name":"rm_2","path":"rooms/rm_2/rm_2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
