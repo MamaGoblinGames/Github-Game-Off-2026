@@ -55,7 +55,6 @@ function _place() {
             //ambient_light.image_blend = make_colour_rgb(20, 102, 102);
         }
         
-        
         _tablet = tablet;
         return true;
     }
