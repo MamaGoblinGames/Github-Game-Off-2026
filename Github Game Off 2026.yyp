@@ -10,6 +10,7 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"Moving Objects","folderPath":"folders/Moving Objects.yy","name":"Moving Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Lighting","folderPath":"folders/Lighting.yy","name":"Lighting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Basics","folderPath":"folders/Lighting/Basics.yy","name":"Basics","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Movement","folderPath":"folders/Lighting/Movement.yy","name":"Movement","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -51,6 +52,7 @@
     {"id":{"name":"obj_pausable_parent","path":"objects/obj_pausable_parent/obj_pausable_parent.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},},
+    {"id":{"name":"obj_slider","path":"objects/obj_slider/obj_slider.yy",},},
     {"id":{"name":"obj_tablet_holder","path":"objects/obj_tablet_holder/obj_tablet_holder.yy",},},
     {"id":{"name":"obj_tablet_zoomed","path":"objects/obj_tablet_zoomed/obj_tablet_zoomed.yy",},},
     {"id":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},},
@@ -92,6 +94,7 @@
     {"id":{"name":"spr_point_light","path":"sprites/spr_point_light/spr_point_light.yy",},},
     {"id":{"name":"spr_pot_1","path":"sprites/spr_pot_1/spr_pot_1.yy",},},
     {"id":{"name":"spr_pot","path":"sprites/spr_pot/spr_pot.yy",},},
+    {"id":{"name":"spr_slider","path":"sprites/spr_slider/spr_slider.yy",},},
     {"id":{"name":"spr_tablet_zoomed","path":"sprites/spr_tablet_zoomed/spr_tablet_zoomed.yy",},},
     {"id":{"name":"spr_tablet","path":"sprites/spr_tablet/spr_tablet.yy",},},
     {"id":{"name":"spr_til_deco","path":"sprites/spr_til_deco/spr_til_deco.yy",},},

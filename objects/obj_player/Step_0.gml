@@ -18,8 +18,8 @@ var _vy = _yinput * move_speed;
     //_vy *= 1/sqrt(2);
 //}
 
-// Move and collide against the tilemap
-move_and_collide(_vx, _vy, wall_tilemap);
+// Move and collide :3 (now with moving walls)
+move_and_collide(_vx, _vy, [wall_tilemap, obj_slider]);
 
 // Sprites
 
