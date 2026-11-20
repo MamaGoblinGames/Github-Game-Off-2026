@@ -4,9 +4,7 @@ event_inherited();
 home_x = x;
 home_y = y;
 
-move_speed = .1;
-move_x = 0;
-move_y = 16*4;
+move_speed = 1;
 goal_x = home_x;
 goal_y = home_y;
 
