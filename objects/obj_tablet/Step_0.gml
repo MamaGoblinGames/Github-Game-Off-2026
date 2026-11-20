@@ -4,5 +4,5 @@ if _status == "picked up" {
     x = lerp(x, obj_player.x + this_x_offset, this_follow_speed);
     y = lerp(y, obj_player.y + 1, this_follow_speed);
     
-    depth = obj_player.depth + inventoryPos;
+    depth = obj_player.depth + 1 + inventoryPos;
 }

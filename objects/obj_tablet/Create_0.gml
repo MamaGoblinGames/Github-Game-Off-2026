@@ -5,6 +5,7 @@ follow_speed = 0.1;
 _status = "on ground";
 inventoryPos = 0;
 glyph_index = image_index;
+depth = obj_player.depth + 1;
 
 function canInteract() {
     return _status == "on ground";

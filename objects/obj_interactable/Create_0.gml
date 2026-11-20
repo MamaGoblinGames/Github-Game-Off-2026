@@ -3,7 +3,7 @@ event_inherited();
 
 is_highlighted = false;
 _highlight_style = "trace";
-isShown = true;
+_isShown = true;
 
 function canInteract() {
     return true;
