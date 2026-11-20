@@ -6,6 +6,16 @@ audio_play_sound(snd_music_1, 10, true);
 // comment out if we want a fixed seed
 randomize();
 
+// Create Event
+cam = view_camera[0];
+base_w = camera_get_view_width(cam);
+base_h = camera_get_view_height(cam);
+
+zoomed_out = false;
+current_zoom = 1;
+target_zoom_multiplier = 5;
+
+
 function pause_all() {
     paused = true
     with obj_pausable_parent pause()
