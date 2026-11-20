@@ -3,20 +3,15 @@ event_inherited();
 
 _highlight_style = "box";
 _tablet = noone;
-solved = false;
+_solved = false;
 image_index = irandom(sprite_get_number(spr_glyph)-1)
-isShown = false;
+_isShown = false;
+depth = obj_player.depth + 10;
 
-//ambient_light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light, {
-    //radius:10, image_blend:make_colour_rgb(102, 102, 102)})
 
-//function interact(tablet) {
-    //if (_tablet == noone && tablet && tablet != noone) {
-        //_tablet = tablet;
-        //tablet.x = x;
-        //tablet.y = y;
-    //}
-//}
+function canInteract() {
+    return !_solved;
+}
 
 function interact() {
     if (_tablet == noone) {
@@ -48,13 +43,9 @@ function _place() {
         part_system_layer(_sand,"Assets_Lit")
         
         if (tablet.image_index == self.image_index) {
-            solved = true;
-            show_debug_message("MATCH!");
-            //self.image_blend = make_colour_rgb(117, 255, 255);
-            isShown = true;
-            //ambient_light.image_blend = make_colour_rgb(20, 102, 102);
+            _solved = true;
+            _isShown = true;
         }
-        
         
         _tablet = tablet;
         return true;
@@ -62,7 +53,7 @@ function _place() {
     return false;
 }
 function _take() {
-    if (_tablet == noone || solved == true) {
+    if (_tablet == noone || _solved == true) {
         return false;
     }
     with (obj_player) {
