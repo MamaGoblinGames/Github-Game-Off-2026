@@ -34,10 +34,6 @@ if dist != 0 {
 
 var _interact_range = 24;
 
-// Reset all interactable items
-with (obj_interactable) {
-    is_highlighted = false;
-}
 
 // Find the single closest item to the player
 var _nearest_item = noone;
@@ -45,6 +41,7 @@ var _shortest_dist = _interact_range;
 
 // find the closest tablet that can be picked up
 with (obj_interactable) {
+    // Reset all interactable items
     is_highlighted = false;
 
     // Skip any item that can't be picked up
@@ -84,7 +81,6 @@ if instance_exists(ambient_light) {
 }
 
 // Move camera
-#macro CAMERA_SPEED_FACTOR 1.0
 var cam = view_get_camera(0)
 camera_set_view_pos(cam,
     lerp(camera_get_view_x(cam) + camera_get_view_width(cam)/2, x, CAMERA_SPEED_FACTOR) - camera_get_view_width(cam)/2,

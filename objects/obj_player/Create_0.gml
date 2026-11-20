@@ -7,6 +7,8 @@ wall_tilemap = layer_tilemap_get_id(_lay_id);
 global.facing = 1;
 _interactable_objects = tag_get_asset_ids("interactable", asset_object);
 
+#macro CAMERA_SPEED_FACTOR 1.0
+
 _inventory = {
     maxTablets: 3,
     tablets: array_create(0),
