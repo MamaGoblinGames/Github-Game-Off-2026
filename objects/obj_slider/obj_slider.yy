@@ -38,5 +38,8 @@
     "path":"sprites/spr_slider/spr_slider.yy",
   },
   "spriteMaskId":null,
+  "tags":[
+    "solid",
+  ],
   "visible":true,
 }
