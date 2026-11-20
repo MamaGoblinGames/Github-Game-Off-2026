@@ -40,7 +40,7 @@ function _place() {
         
         var _sand = part_system_create(par_sand_small); 
         part_system_position(_sand, x, y);
-        part_system_layer(_sand,"Assets_Lit")
+        part_system_layer(_sand,"Instances_Lit")
         
         if (tablet.image_index == self.image_index) {
             _solved = true;
