@@ -51,7 +51,7 @@
   "origin":4,
   "parent":{
     "name":"Tablets",
-    "path":"folders/Tablets.yy",
+    "path":"folders/Interactables/Tablets.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

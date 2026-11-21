@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Tablets",
-    "path":"folders/Tablets.yy",
+    "path":"folders/Interactables/Tablets.yy",
   },
   "parentObjectId":{
     "name":"obj_interactable",

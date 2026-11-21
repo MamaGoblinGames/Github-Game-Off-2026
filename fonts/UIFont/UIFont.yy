@@ -120,7 +120,7 @@
   "name":"UIFont",
   "parent":{
     "name":"Tablets",
-    "path":"folders/Tablets.yy",
+    "path":"folders/Interactables/Tablets.yy",
   },
   "pointRounding":0,
   "ranges":[
