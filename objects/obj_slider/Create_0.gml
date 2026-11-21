@@ -2,7 +2,7 @@
 event_inherited();
 
 lit = false;
-paused = true;
+settled = true;
 
 _playing_sound = noone;
 _moving_sound = noone; // default to nothing for now, only play for exit

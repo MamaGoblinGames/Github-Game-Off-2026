@@ -1,12 +1,27 @@
 old_x = x;
 old_y = y;
 
-if (!lit && !paused)
+
+lit = false;
+
+with (obj_point_light){
+    if (point_distance(x, y, other.x, other.y) < (radius + (other.bbox_bottom-other.y + other.bbox_right-other.x)))
+    {
+        other.lit = true;
+    }
+}
+
+if (lit)
+{
+    settled = false;
+}
+
+if (!lit && !settled)
 {
     if (array_length(move_and_collide(vx, vy, [wall_tilemap, obj_slider])) > 0){
         vx *= -1;
         vy *= -1;
-        paused = true;
+        settled = true;
     }
         
 }
@@ -30,15 +45,13 @@ with (obj_player)
 {
     if (place_meeting(x, y, other))
     {
-        x += other.vx;
-        y += other.vy;
+        move_and_collide(other.vx,other.vy, wall_tilemap)
     }
 }
 with (obj_item_torch) 
 {
     if (place_meeting(x, y, other))
     {
-        x += other.vx;
-        y += other.vy;
+        move_and_collide(other.vx,other.vy, wall_tilemap)
     }
 }
