@@ -89,7 +89,7 @@
     {"id":{"name":"snd_torch_ignite","path":"sounds/snd_torch_ignite/snd_torch_ignite.yy",},},
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
     {"id":{"name":"spr_brazier","path":"sprites/spr_brazier/spr_brazier.yy",},},
-    {"id":{"name":"spr_exit_door","path":"sprites/spr_exit_door/spr_exit_door.yy",},},
+    {"id":{"name":"spr_exit_door_1","path":"sprites/spr_exit_door_1/spr_exit_door_1.yy",},},
     {"id":{"name":"spr_follower_light","path":"sprites/spr_follower_light/spr_follower_light.yy",},},
     {"id":{"name":"spr_gem","path":"sprites/spr_gem/spr_gem.yy",},},
     {"id":{"name":"spr_glyph","path":"sprites/spr_glyph/spr_glyph.yy",},},
