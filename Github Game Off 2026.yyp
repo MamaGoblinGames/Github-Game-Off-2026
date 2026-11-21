@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Interactables","folderPath":"folders/Interactables.yy","name":"Interactables","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Tablets","folderPath":"folders/Interactables/Tablets.yy","name":"Tablets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Lighting","folderPath":"folders/Lighting.yy","name":"Lighting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Basics","folderPath":"folders/Lighting/Basics.yy","name":"Basics","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Movement","folderPath":"folders/Lighting/Movement.yy","name":"Movement","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -24,7 +25,6 @@
     {"$GMFolder":"","%Name":"Chunks","folderPath":"folders/Rooms/Chunks.yy","name":"Chunks","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Shadow Casting Obj","folderPath":"folders/Shadow Casting Obj.yy","name":"Shadow Casting Obj","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sounds","folderPath":"folders/Sounds.yy","name":"Sounds","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"Tablets","folderPath":"folders/Interactables/Tablets.yy","name":"Tablets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Tiles","folderPath":"folders/Tiles.yy","name":"Tiles","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Walls","folderPath":"folders/Tiles/Walls.yy","name":"Walls","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Torches+","folderPath":"folders/Torches+.yy","name":"Torches+","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -86,6 +86,7 @@
     {"id":{"name":"shd_light_squared_smooth","path":"shaders/shd_light_squared_smooth/shd_light_squared_smooth.yy",},},
     {"id":{"name":"shd_light_squared","path":"shaders/shd_light_squared/shd_light_squared.yy",},},
     {"id":{"name":"snd_exit_door_scrape","path":"sounds/snd_exit_door_scrape/snd_exit_door_scrape.yy",},},
+    {"id":{"name":"snd_for_you","path":"sounds/snd_for_you/snd_for_you.yy",},},
     {"id":{"name":"snd_music_1","path":"sounds/snd_music_1/snd_music_1.yy",},},
     {"id":{"name":"snd_tablet_pickup","path":"sounds/snd_tablet_pickup/snd_tablet_pickup.yy",},},
     {"id":{"name":"snd_tablet_place","path":"sounds/snd_tablet_place/snd_tablet_place.yy",},},
