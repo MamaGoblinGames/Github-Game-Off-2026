@@ -83,6 +83,7 @@
     {"id":{"name":"shd_light_smooth","path":"shaders/shd_light_smooth/shd_light_smooth.yy",},},
     {"id":{"name":"shd_light_squared_smooth","path":"shaders/shd_light_squared_smooth/shd_light_squared_smooth.yy",},},
     {"id":{"name":"shd_light_squared","path":"shaders/shd_light_squared/shd_light_squared.yy",},},
+    {"id":{"name":"snd_exit_door_scrape","path":"sounds/snd_exit_door_scrape/snd_exit_door_scrape.yy",},},
     {"id":{"name":"snd_music_1","path":"sounds/snd_music_1/snd_music_1.yy",},},
     {"id":{"name":"snd_tablet_pickup","path":"sounds/snd_tablet_pickup/snd_tablet_pickup.yy",},},
     {"id":{"name":"snd_tablet_place","path":"sounds/snd_tablet_place/snd_tablet_place.yy",},},
