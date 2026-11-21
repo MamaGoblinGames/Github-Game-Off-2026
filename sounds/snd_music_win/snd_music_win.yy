@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_for_you",
+  "%Name":"snd_music_win",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,17 +10,17 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.0,
+  "duration":10.083265,
   "exportDir":"",
-  "name":"snd_for_you",
+  "name":"snd_music_win",
   "parent":{
-    "name":"Github Game Off 2026",
-    "path":"Github Game Off 2026.yyp",
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"",
+  "soundFile":"snd_music_win.mp3",
   "volume":1.0,
 }
