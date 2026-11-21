@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Moving Objects",
-    "path":"folders/Moving Objects.yy",
+    "name":"Shadow Casting Obj",
+    "path":"folders/Shadow Casting Obj.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

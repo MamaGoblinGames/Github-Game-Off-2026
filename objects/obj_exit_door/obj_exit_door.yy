@@ -9,8 +9,8 @@
   "name":"obj_exit_door",
   "overriddenProperties":[],
   "parent":{
-    "name":"Moving Objects",
-    "path":"folders/Moving Objects.yy",
+    "name":"Shadow Casting Obj",
+    "path":"folders/Shadow Casting Obj.yy",
   },
   "parentObjectId":{
     "name":"obj_pausable_parent",
