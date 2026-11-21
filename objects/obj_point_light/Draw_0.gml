@@ -31,6 +31,7 @@ for (var i = 0; i < subdivision; i++) {
     sub_frequency *= 3.3
 }
 r = max(0, r)
+if r == 0 return;
 
 // Flicker effect
 var c = image_blend
@@ -123,6 +124,8 @@ if dirty {
             }
         }
         
+        //cast object shadows
+        
         with (obj_slider)
         {
             if (point_distance(x, y, other.x, other.y) < other.max_radius)
@@ -132,14 +135,25 @@ if dirty {
                  var px2 = bbox_right;
                  var py2 = bbox_bottom;
                
-                 if (!SignTest(px1, py1, px2, py1, other.x, other.y))
-                     ProjectShadow(other.VBuffer, px1, py1, px2, py1, other.x, other.y, reach);
-                 if (!SignTest(px2, py1, px2, py2, other.x, other.y)) 
-                     ProjectShadow(other.VBuffer, px2, py1, px2, py2, other.x, other.y, reach);
-                 if (!SignTest(px2, py2, px1, py2, other.x, other.y))
-                     ProjectShadow(other.VBuffer, px2, py2, px1, py2, other.x, other.y, reach);
-                 if (!SignTest(px1, py2, px1, py1, other.x, other.y))
-                     ProjectShadow(other.VBuffer, px1, py2, px1, py1, other.x, other.y, reach);
+                 if (!SignTest(px1, py1, px2, py1, other.x, other.y)){
+                    ProjectShadow(other.VBuffer, px1, py1, px2, py1, other.x, other.y, reach);
+                    lit = true;
+                }
+                     
+                 if (!SignTest(px2, py1, px2, py2, other.x, other.y)) {
+                    ProjectShadow(other.VBuffer, px2, py1, px2, py2, other.x, other.y, reach);
+                    lit = true;
+                }
+                     
+                 if (!SignTest(px2, py2, px1, py2, other.x, other.y)){
+                    ProjectShadow(other.VBuffer, px2, py2, px1, py2, other.x, other.y, reach);
+                    lit = true;
+                }
+                     
+                 if (!SignTest(px1, py2, px1, py1, other.x, other.y)){
+                    ProjectShadow(other.VBuffer, px1, py2, px1, py1, other.x, other.y, reach);
+                    lit = true;
+                }
             }
         }
         
