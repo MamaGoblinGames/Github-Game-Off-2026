@@ -6,7 +6,6 @@ _tablet = noone;
 _solved = false;
 image_index = irandom(sprite_get_number(spr_glyph)-1)
 _isShown = false;
-//depth = obj_player.depth + 10;
 
 
 function canInteract() {
@@ -22,6 +21,13 @@ function interact() {
     }
 }
 
+function _checkFullSolve() {
+    var fully_solved = true;
+    with (obj_tablet_holder) {
+        fully_solved = fully_solved && _solved;
+    }
+    return fully_solved;
+}
 
 function _place() {
     if _tablet != noone {
@@ -48,6 +54,13 @@ function _place() {
         }
         
         _tablet = tablet;
+        
+        if (_solved && _checkFullSolve()) {
+            with (obj_exit_door) {
+                open();
+            }
+        }
+        
         return true;
     }
     return false;
