@@ -57,8 +57,28 @@ var surface_size = ceil(2*max_radius*global.shadow_res_scale)
 if surface_exists(target_surface) and surface_get_width(target_surface) != surface_size
     surface_free(target_surface)
 
+
+nearby_objects_changed = false;
+//check if shadow casters moved
+with (obj_slider) { 
+    if (moved) {
+        if (point_distance(x, y, other.x, other.y) < other.max_radius + (bbox_right + bbox_bottom)/2)
+        {
+            other.nearby_objects_changed = true;
+            break;
+        }
+    }
+}
+
 // Keep track of whether the surface actually needs to be updated
-var dirty = shadow_dirty or x != last_x or y != last_y or (global.walls_changed and cast_shadows)
+var dirty =
+shadow_dirty ||
+x != last_x ||
+y != last_y ||
+nearby_objects_changed ||
+(global.walls_changed && cast_shadows);
+
+
 if !surface_exists(target_surface) {
     target_surface = surface_create(surface_size, surface_size)
     dirty = true
@@ -102,6 +122,27 @@ if dirty {
                 }
             }
         }
+        
+        with (obj_slider)
+        {
+            if (point_distance(x, y, other.x, other.y) < other.max_radius)
+            {
+                var px1 = bbox_left;
+                 var py1 = bbox_top;
+                 var px2 = bbox_right;
+                 var py2 = bbox_bottom;
+               
+                 if (!SignTest(px1, py1, px2, py1, other.x, other.y))
+                     ProjectShadow(other.VBuffer, px1, py1, px2, py1, other.x, other.y, reach);
+                 if (!SignTest(px2, py1, px2, py2, other.x, other.y)) 
+                     ProjectShadow(other.VBuffer, px2, py1, px2, py2, other.x, other.y, reach);
+                 if (!SignTest(px2, py2, px1, py2, other.x, other.y))
+                     ProjectShadow(other.VBuffer, px2, py2, px1, py2, other.x, other.y, reach);
+                 if (!SignTest(px1, py2, px1, py1, other.x, other.y))
+                     ProjectShadow(other.VBuffer, px1, py2, px1, py1, other.x, other.y, reach);
+            }
+        }
+        
         vertex_end(VBuffer)
     }
     

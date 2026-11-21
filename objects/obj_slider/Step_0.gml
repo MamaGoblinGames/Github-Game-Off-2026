@@ -1,5 +1,5 @@
-var old_x = x;
-var old_y = y;
+old_x = x;
+old_y = y;
 
 if (x != goal_x)
 {
