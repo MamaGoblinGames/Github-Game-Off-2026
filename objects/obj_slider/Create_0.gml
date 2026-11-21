@@ -9,17 +9,15 @@ goal_x = home_x;
 goal_y = home_y;
 
 
-function interact() {
+function toggle() {
     if(x == home_x && y == home_y)
     {
         goal_x = home_x + move_x;
         goal_y = home_y + move_y;
     }
-        
     else
     {
         goal_x = home_x;
         goal_y = home_y;
     }
-        
 }
