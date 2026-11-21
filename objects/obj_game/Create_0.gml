@@ -1,6 +1,10 @@
 layer_set_visible("ControlsUILayer", true)
 
-audio_play_sound(snd_music_1, 10, true);
+// Start the sound at 0 volume (gain = 0)
+var _music = audio_play_sound(snd_music_1, 10, true, 1);
+
+// Fade in to full volume over 10 seconds
+audio_sound_gain(_music, 1, 10000);
 
 // use this if we want it random on every run
 // comment out if we want a fixed seed
