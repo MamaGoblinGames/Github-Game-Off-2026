@@ -14,6 +14,11 @@ if (y != goal_y)
 dx = x - old_x;
 dy = y - old_y;
 
+if (dx == 0 && dy == 0 && _playing_sound != noone) {
+    audio_stop_sound(_playing_sound);
+    _playing_sound = noone;
+}
+
 with (obj_player)
 {
     if (place_meeting(x, y, other))
