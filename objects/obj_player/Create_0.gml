@@ -2,12 +2,14 @@
 event_inherited();
 
 move_speed = 1.3;
-var _lay_id = layer_get_id("Tiles_Collision");
-wall_tilemap = layer_tilemap_get_id(_lay_id);
+var coll_lay_id = layer_get_id("Tiles_Collision");
+coll_tilemap = layer_tilemap_get_id(coll_lay_id);
+var wall_lay_id = layer_get_id("Tiles_Wall");
+wall_tilemap = layer_tilemap_get_id(wall_lay_id);
 global.facing = 1;
 _interactable_objects = tag_get_asset_ids("interactable", asset_object);
 _colliders = tag_get_asset_ids("solid", asset_object);
-array_push(_colliders, wall_tilemap);
+array_push(_colliders, wall_tilemap, coll_tilemap);
 
 #macro CAMERA_SPEED_FACTOR 1.0
 
