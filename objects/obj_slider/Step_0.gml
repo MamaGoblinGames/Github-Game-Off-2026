@@ -1,13 +1,18 @@
 old_x = x;
 old_y = y;
 
-
+waslit = lit;
 lit = false;
 
 with (obj_point_light){
-    if (point_distance(x, y, other.x, other.y) < (radius + (other.bbox_bottom-other.y + other.bbox_right-other.x)) && radius > 0)
+    if (point_distance(x, y, other.x, other.y) < (radius + (other.bbox_bottom-other.y + other.bbox_right-other.x)) && radius > 0 && shown && stops_walls)
     {
         other.lit = true;
+        if (!other.waslit && !other.settled){
+            other.vx *= -1;
+            other.vy *= -1;
+        }
+        break;
     }
 }
 
@@ -18,7 +23,7 @@ if (lit)
 
 if (!lit && !settled)
 {
-    if (array_length(move_and_collide(vx, vy, [wall_tilemap, obj_slider])) > 0){
+    if (array_length(move_and_collide(vx, vy, [wall_tilemap, obj_slider, obj_player])) > 0){
         vx *= -1;
         vy *= -1;
         settled = true;

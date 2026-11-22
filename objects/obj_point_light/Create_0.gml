@@ -26,6 +26,7 @@ last_x = x
 last_y = y
 shadow_dirty = true
 flicker_value = 0
+shown = true;
 
 // Store original values
 base_burnout_rate = burnout_rate

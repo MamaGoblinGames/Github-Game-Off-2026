@@ -7,6 +7,8 @@ flame = part_system_create(par_flame_torch_2);
 //part_system_global_space(flame, true)
 vx = 0;
 vy = 0;
+h_offset = 10;
+v_offset = 1;
 
 light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light, {
     do_burnout: true,

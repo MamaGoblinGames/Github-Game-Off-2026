@@ -1,7 +1,5 @@
 #macro MAX_DISTANCE_FROM_PLAYER 14
 #macro H_SNAP 3
-#macro H_OFFSET 10
-#macro V_OFFSET 1
 #macro FOLLOW_SPEED .3
 
 if (!paused) {
@@ -11,10 +9,11 @@ if (!paused) {
     //Failsafe for stuck torch
     if (point_distance(x, y, obj_player.x, obj_player.y) > MAX_DISTANCE_FROM_PLAYER) {
         x = obj_player.x + (H_SNAP * global.facing);
+        y = obj_player.y +v_offset;
     }
 
-    var _target_x = lerp(x, obj_player.x + (H_OFFSET * global.facing), FOLLOW_SPEED);
-    var _target_y = lerp(y, obj_player.y + V_OFFSET, FOLLOW_SPEED);
+    var _target_x = lerp(x, obj_player.x + (h_offset * global.facing), FOLLOW_SPEED);
+    var _target_y = lerp(y, obj_player.y + v_offset, FOLLOW_SPEED);
 
     var _xsp = _target_x - x;
     var _ysp = _target_y - y;

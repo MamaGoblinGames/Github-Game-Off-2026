@@ -1,9 +1,9 @@
 // Toggle open/closed
-if (keyboard_check_pressed(vk_shift)) {
+if (keyboard_check_pressed(ord("C"))) {
     is_open = !is_open;
     if (is_open) {
         obj_game.pause_all();
-        global.controls_text.set("[a] rotate left  |  [d] rotate right  |  [shift] close");
+        global.controls_text.set("[a] rotate left  |  [d] rotate right  |  [c] close");
     }
     else {
         obj_game.unpause_all();

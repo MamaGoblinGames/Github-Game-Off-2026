@@ -31,7 +31,7 @@ function _reindexTabletInventory() {
     });
 }
 ambient_light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light, {
-    radius:24, image_blend:make_colour_rgb(102, 102, 102), waver_noise:0, waver_amplitude:0})
+    radius:24, image_blend:make_colour_rgb(102, 102, 102), waver_noise:0, waver_amplitude:0, stops_walls:false})
 
 function addTabletToInventory(tablet_inst) {
     if (array_length(_inventory.tablets) < _inventory.maxTablets) {

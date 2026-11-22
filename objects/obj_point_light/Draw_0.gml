@@ -1,4 +1,6 @@
-if paused return
+if paused return;
+    
+if !shown return;
 
 // Burnout effect
 if do_burnout {

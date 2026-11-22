@@ -4,8 +4,8 @@ var _s = wheel_scale; // overall scale
 var _gs = wheel_scale * 2; // glyphs scale
 
 // Draw the wheel rings scaled up
-draw_sprite_ext(spr_ciper_wheel, 0, cx, cy, _s, _s, outer_angle, c_white, 1);
-draw_sprite_ext(spr_ciper_wheel, 1, cx, cy, _s, _s, 0, c_white, 1);
+draw_sprite_ext(spr_cipher_wheel, 0, cx, cy, _s, _s, outer_angle, c_white, 1);
+draw_sprite_ext(spr_cipher_wheel, 1, cx, cy, _s, _s, 0, c_white, 1);
 
 // Draw the glyphs scaled up at the scaled radii
 var _ir = inner_radius * _s;

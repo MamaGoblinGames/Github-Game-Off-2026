@@ -2,7 +2,7 @@ wheel_scale = 3.5;
 is_open = false;
 cx = display_get_gui_width() * 0.5;
 cy_shown  = display_get_gui_height() * 0.5;
-cy_hidden = display_get_gui_height() + (sprite_get_height(spr_ciper_wheel) * wheel_scale * 0.5) + 20;
+cy_hidden = display_get_gui_height() + (sprite_get_height(spr_cipher_wheel) * wheel_scale * 0.5) + 20;
 cy = cy_hidden; // Start off-screen
 
 // Glyph configuration
