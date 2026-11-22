@@ -4,7 +4,7 @@
   "bboxMode":0,
   "bbox_bottom":15,
   "bbox_left":0,
-  "bbox_right":47,
+  "bbox_right":15,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -19,6 +19,7 @@
   "height":16,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"6c8f87b4-8e24-489f-ac9e-8e4b6816b3a8","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"6c8f87b4-8e24-489f-ac9e-8e4b6816b3a8","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"03ab6f99-ad90-4bf5-b0b9-5e105cbe0ffa","blendMode":0,"displayName":"default","isLocked":false,"name":"03ab6f99-ad90-4bf5-b0b9-5e105cbe0ffa","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_slider",
@@ -75,7 +76,7 @@
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":24,
+    "xorigin":8,
     "yorigin":8,
   },
   "swatchColours":null,
@@ -86,5 +87,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":48,
+  "width":16,
 }
