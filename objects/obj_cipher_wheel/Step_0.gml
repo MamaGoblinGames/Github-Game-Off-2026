@@ -21,10 +21,12 @@ if (is_open) {
     var _dir = keyboard_check(ord("A")) - keyboard_check(ord("D"));
 
     if (_dir != 0) {
+        audio_play_sound(snd_cipher_wheel_rotate, 1, false, random_range(0.2, 0.3), 0, _dir == 1 ? random_range(1.47, 1.5) : random_range(1.43, 1.47));
         if (key_hold_timer == 0) {
             // First press
             target_angle += _dir * angle_step;
             key_hold_timer = key_initial_delay;
+            
         } else {
             key_hold_timer--;
             if (key_hold_timer == 0) {
@@ -34,6 +36,7 @@ if (is_open) {
         }
     } else {
         key_hold_timer = 0;
+        audio_stop_sound(snd_cipher_wheel_rotate);
     }
     
     // Smoothly ease into the new notch
