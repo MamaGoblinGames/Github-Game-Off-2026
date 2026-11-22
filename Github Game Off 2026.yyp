@@ -47,6 +47,7 @@
   "resources":[
     {"id":{"name":"UIFont","path":"fonts/UIFont/UIFont.yy",},},
     {"id":{"name":"obj_brazier","path":"objects/obj_brazier/obj_brazier.yy",},},
+    {"id":{"name":"obj_cipher_wheel","path":"objects/obj_cipher_wheel/obj_cipher_wheel.yy",},},
     {"id":{"name":"obj_exit_door","path":"objects/obj_exit_door/obj_exit_door.yy",},},
     {"id":{"name":"obj_exit","path":"objects/obj_exit/obj_exit.yy",},},
     {"id":{"name":"obj_follower_light","path":"objects/obj_follower_light/obj_follower_light.yy",},},
@@ -87,6 +88,7 @@
     {"id":{"name":"shd_light_smooth","path":"shaders/shd_light_smooth/shd_light_smooth.yy",},},
     {"id":{"name":"shd_light_squared_smooth","path":"shaders/shd_light_squared_smooth/shd_light_squared_smooth.yy",},},
     {"id":{"name":"shd_light_squared","path":"shaders/shd_light_squared/shd_light_squared.yy",},},
+    {"id":{"name":"snd_cipher_wheel_rotate","path":"sounds/snd_cipher_wheel_rotate/snd_cipher_wheel_rotate.yy",},},
     {"id":{"name":"snd_exit_door_scrape","path":"sounds/snd_exit_door_scrape/snd_exit_door_scrape.yy",},},
     {"id":{"name":"snd_music_1","path":"sounds/snd_music_1/snd_music_1.yy",},},
     {"id":{"name":"snd_music_win","path":"sounds/snd_music_win/snd_music_win.yy",},},
@@ -95,6 +97,7 @@
     {"id":{"name":"snd_torch_ignite","path":"sounds/snd_torch_ignite/snd_torch_ignite.yy",},},
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
     {"id":{"name":"spr_brazier","path":"sprites/spr_brazier/spr_brazier.yy",},},
+    {"id":{"name":"spr_ciper_wheel","path":"sprites/spr_ciper_wheel/spr_ciper_wheel.yy",},},
     {"id":{"name":"spr_exit_door_1","path":"sprites/spr_exit_door_1/spr_exit_door_1.yy",},},
     {"id":{"name":"spr_exit","path":"sprites/spr_exit/spr_exit.yy",},},
     {"id":{"name":"spr_follower_light","path":"sprites/spr_follower_light/spr_follower_light.yy",},},

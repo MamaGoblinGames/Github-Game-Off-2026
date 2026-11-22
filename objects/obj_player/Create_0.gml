@@ -11,6 +11,12 @@ _interactable_objects = tag_get_asset_ids("interactable", asset_object);
 _colliders = tag_get_asset_ids("solid", asset_object);
 array_push(_colliders, wall_tilemap, coll_tilemap);
 
+if (!instance_exists(obj_cipher_wheel)) {
+    cipher_wheel = instance_create_depth(0, 0, 0, obj_cipher_wheel);
+} else {
+    cipher_wheel = instance_find(obj_cipher_wheel, 0);
+}
+
 #macro CAMERA_SPEED_FACTOR 1.0
 
 _inventory = {

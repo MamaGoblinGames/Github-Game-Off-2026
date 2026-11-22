@@ -1,4 +1,8 @@
 layer_set_visible("ControlsUILayer", true)
+var _standard_controls_ui_text = "[wasd] move  |  [e] pick up / place  |  [q] drop  |  [r] inspect  |  [m] map  |  [shift] cipher wheel";
+var _text_id = layer_text_get_id("ControlsUILayer", "ControlsHelpUI");
+layer_text_text(_text_id, _standard_controls_ui_text);
+
 
 // Start the sound at 0 volume (gain = 0)
 var _music = audio_play_sound(snd_music_1, 10, true, 1);
