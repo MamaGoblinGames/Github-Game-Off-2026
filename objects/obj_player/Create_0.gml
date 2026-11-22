@@ -50,7 +50,6 @@ function removeFirstTabletFromInventory() {
     if(array_length(_inventory.tablets) > 0) { 
         var tablet = array_shift(_inventory.tablets);
         _reindexTabletInventory();
-        tablet.putDown();
         return tablet;
     }
     return noone;

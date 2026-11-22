@@ -3,7 +3,7 @@ event_inherited();
 
 follow_speed = 0.1;
 _status = "on ground";
-inventoryPos = 0;
+inventoryPos = -1;
 depth = obj_player.depth + 5;
 
 _zoomed_sprite = spr_tablet_zoomed;
@@ -46,7 +46,8 @@ function pickUp() {
 function putDown() {
     if (_status == "picked up") {
         _status = "on ground";
-        audio_play_sound(snd_tablet_place, 0.2, false, random_range(0.5, 0.8), 0, random_range(0.9, 1));
+        audio_play_sound(snd_tablet_pickup, 0.2, false, random_range(0.25, 0.35), 0.25, random_range(0.7, 0.8));
+        inventoryPos = -1;
     }
 }
 

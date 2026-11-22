@@ -14,14 +14,11 @@ global.controls_text = {
 global.controls_text.reset();
 layer_set_visible("ControlsUILayer", true);
 layer_set_visible("TabletUILayer", true);
-//instance_create_layer(x, y, "ControlsUILayer", obj_tablet_zoomed);
 
-
-// Start the sound at 0 volume (gain = 0)
-var _music = audio_play_sound(snd_music_1, 1, true, .1);
-
-// Fade in to full volume over 10 seconds
-audio_sound_gain(_music, 1, 10000);
+_target_music_gain = 0.25;
+_music_gain = 0; // start at 0, then fade in (in Step)
+_music_fade_time_seconds = 10;
+_music = audio_play_sound(snd_music_1, 1, true, _music_gain);
 
 // use this if we want it random on every run
 // comment out if we want a fixed seed

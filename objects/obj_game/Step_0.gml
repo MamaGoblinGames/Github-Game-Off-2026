@@ -1,3 +1,14 @@
+/* -- fade in music --
+ * Unfortunately we can't use the built in audio_sound_gain(_music, 1, 10000)
+ * in the create, because when you do that on the same frame
+ * html5 version doesn't actually fade it in.
+ */
+if (_music_gain < _target_music_gain && audio_is_playing(_music)) {
+    _music_gain = min(_target_music_gain, _music_gain + (delta_time / 1000000) / _music_fade_time_seconds);
+    audio_sound_gain(_music, _music_gain, 0);
+}
+
+if paused exit;
 
 if (keyboard_check_pressed(ord("M"))) {
     zoomed_out = !zoomed_out;

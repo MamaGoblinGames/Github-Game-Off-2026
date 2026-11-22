@@ -1,3 +1,6 @@
 if paused exit;
 
-removeFirstTabletFromInventory();
+var tablet = removeFirstTabletFromInventory();
+if (tablet != noone) {
+    tablet.putDown();
+}
