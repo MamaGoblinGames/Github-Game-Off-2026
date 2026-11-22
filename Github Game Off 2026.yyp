@@ -47,6 +47,7 @@
   "resources":[
     {"id":{"name":"UIFont","path":"fonts/UIFont/UIFont.yy",},},
     {"id":{"name":"obj_brazier","path":"objects/obj_brazier/obj_brazier.yy",},},
+    {"id":{"name":"obj_cipher_key","path":"objects/obj_cipher_key/obj_cipher_key.yy",},},
     {"id":{"name":"obj_cipher_wheel","path":"objects/obj_cipher_wheel/obj_cipher_wheel.yy",},},
     {"id":{"name":"obj_exit_door","path":"objects/obj_exit_door/obj_exit_door.yy",},},
     {"id":{"name":"obj_exit","path":"objects/obj_exit/obj_exit.yy",},},
@@ -98,6 +99,8 @@
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
     {"id":{"name":"spr_brazier","path":"sprites/spr_brazier/spr_brazier.yy",},},
     {"id":{"name":"spr_ciper_wheel","path":"sprites/spr_ciper_wheel/spr_ciper_wheel.yy",},},
+    {"id":{"name":"spr_cipher_key_zoomed","path":"sprites/spr_cipher_key_zoomed/spr_cipher_key_zoomed.yy",},},
+    {"id":{"name":"spr_cipher_key","path":"sprites/spr_cipher_key/spr_cipher_key.yy",},},
     {"id":{"name":"spr_exit_door_1","path":"sprites/spr_exit_door_1/spr_exit_door_1.yy",},},
     {"id":{"name":"spr_exit","path":"sprites/spr_exit/spr_exit.yy",},},
     {"id":{"name":"spr_follower_light","path":"sprites/spr_follower_light/spr_follower_light.yy",},},

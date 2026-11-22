@@ -4,8 +4,12 @@ event_inherited();
 follow_speed = 0.1;
 _status = "on ground";
 inventoryPos = 0;
-glyph_index = image_index;
 depth = obj_player.depth + 5;
+
+_zoomed_sprite = spr_tablet_zoomed;
+glyph_index = image_index;
+type = "glyph";
+
 
 function canInteract() {
     return _status == "on ground";
@@ -24,7 +28,7 @@ function interact() {
 function inspect() {
     var myId = id;
     with obj_tablet_zoomed {
-        toggle(myId);
+        toggle(myId, other._zoomed_sprite);
     }
 }
 

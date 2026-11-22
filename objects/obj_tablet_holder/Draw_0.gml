@@ -14,3 +14,17 @@ draw_sprite_ext(
     c_black,
     0.5
 );
+
+if (_solved && _decodedGlyphIndex >= 0) {
+    draw_sprite_ext(
+        sprite_index,
+        _decodedGlyphIndex,
+        x,
+        y,
+        image_xscale,
+        image_yscale,
+        image_angle,
+        c_white,
+        1
+   );
+}

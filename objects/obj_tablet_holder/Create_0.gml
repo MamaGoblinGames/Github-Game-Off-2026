@@ -5,7 +5,8 @@ _highlight_style = "box";
 _tablet = noone;
 _solved = false;
 image_index = irandom(sprite_get_number(spr_glyph)-1)
-_isShown = false;
+_isShown = false; // we draw it ourselves
+_decodedGlyphIndex = -1;
 
 
 function canInteract() {
@@ -29,6 +30,13 @@ function _checkFullSolve() {
     return fully_solved;
 }
 
+function _checkSolve() {
+    _decodedGlyphIndex = (image_index + obj_cipher_key.image_index+1) % sprite_get_number(spr_glyph);
+    show_debug_message($"shifted {_decodedGlyphIndex}; im_ind {image_index}; cipher_ind {obj_cipher_key.image_index}");
+    return _tablet.type == "glyph"
+        &&_tablet.glyph_index == _decodedGlyphIndex;
+}
+
 function _place() {
     if _tablet != noone {
         return false;
@@ -48,16 +56,13 @@ function _place() {
         part_system_position(_sand, x, y);
         part_system_layer(_sand,"Instances_Lit")
         
-        if (tablet.image_index == self.image_index) {
-            _solved = true;
-            _isShown = true;
-        }
-        
         _tablet = tablet;
-        
-        if (_solved && _checkFullSolve()) {
-            with (obj_exit_door) {
-                toggle();
+        if (_checkSolve()) {
+            _solved = true;
+            if (_checkFullSolve()) {
+               with (obj_exit_door) {
+                   // toggle();
+               }
             }
         }
         

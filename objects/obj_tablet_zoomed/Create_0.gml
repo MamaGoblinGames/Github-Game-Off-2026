@@ -10,8 +10,11 @@ _glyph_index = image_index
 _text_id = layer_text_get_id("TabletUILayer", "Controls_Hint");
 layer_text_text(_text_id, "");
 
-function toggle(_new_sel_tablet) {
+function toggle(_new_sel_tablet, _new_spr) {
     if (_new_sel_tablet && _new_sel_tablet.canPickup() && state == "closed" || state == "closing") {
+        if (_new_spr && _new_spr != noone) {
+            sprite_index = _new_spr;
+        }
         _open(_new_sel_tablet);
     }
     else if (state == "open" || state == "opening") {
