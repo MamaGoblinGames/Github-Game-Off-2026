@@ -19,8 +19,7 @@
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"d2da6965-c58a-42bc-b244-3adc18729fe1","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"d2da6965-c58a-42bc-b244-3adc18729fe1","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"63bf50a7-d8b2-45ee-9d1d-19878cacd0ad","blendMode":0,"displayName":"default","isLocked":false,"name":"63bf50a7-d8b2-45ee-9d1d-19878cacd0ad","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"98e04aba-dd74-4f82-a59c-e4d2e3ec58d3","blendMode":0,"displayName":"default","isLocked":false,"name":"98e04aba-dd74-4f82-a59c-e4d2e3ec58d3","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_exit",
   "nineSlice":{
