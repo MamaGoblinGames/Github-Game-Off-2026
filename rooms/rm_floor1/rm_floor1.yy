@@ -238,8 +238,7 @@
           13,-62,-2147483648,3,15,-2147483648,21,-4,22,-3,-2147483648,1,29,-4,22,3,23,-2147483648,13,-62,-2147483648,
           1,15,-4,-2147483648,-2,22,7,13,-2147483648,-2147483648,15,-2147483648,-2147483648,22,-3,-2147483648,
           1,13,-62,-2147483648,1,45,-6,6,4,47,-2147483648,-2147483648,45,-6,6,1,47,-156,-2147483648,3,29,22,31,
-          -77,-2147483648,3,15,-2147483648,13,-77,-2147483648,3,45,6,47,-70,-2147483648,4,42,-2147483648,-2147483648,
-          42,-2118,-2147483648,
+          -77,-2147483648,3,15,-2147483648,13,-77,-2147483648,3,45,6,47,-2192,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_lit","path":"tilesets/til_wall_lit/til_wall_lit.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Ground","depth":1300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Ground","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":null,"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4292079103,"depth":1400,"effectEnabled":true,"effectType":"_filter_contrast","gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":true,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[
