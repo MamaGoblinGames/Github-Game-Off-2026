@@ -5,7 +5,7 @@ old_y = y;
 lit = false;
 
 with (obj_point_light){
-    if (point_distance(x, y, other.x, other.y) < (radius + (other.bbox_bottom-other.y + other.bbox_right-other.x)))
+    if (point_distance(x, y, other.x, other.y) < (radius + (other.bbox_bottom-other.y + other.bbox_right-other.x)) && radius > 0)
     {
         other.lit = true;
     }
