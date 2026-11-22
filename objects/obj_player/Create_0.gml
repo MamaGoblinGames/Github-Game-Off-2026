@@ -1,6 +1,7 @@
 // Inherit the parent event
 event_inherited();
 
+
 move_speed = 1.3;
 var coll_lay_id = layer_get_id("Tiles_Collision");
 coll_tilemap = layer_tilemap_get_id(coll_lay_id);
@@ -49,7 +50,16 @@ function removeFirstTabletFromInventory() {
     if(array_length(_inventory.tablets) > 0) { 
         var tablet = array_shift(_inventory.tablets);
         _reindexTabletInventory();
+        tablet.putDown();
         return tablet;
+    }
+    return noone;
+}
+
+function inspectFirstTabletInInventory() {
+    if(array_length(_inventory.tablets) > 0) {
+        var firstTablet = array_first(_inventory.tablets);
+        firstTablet.inspect();
     }
     return noone;
 }

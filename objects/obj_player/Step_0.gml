@@ -1,6 +1,4 @@
-if paused {
-    return;
-}
+if paused exit;
 
 var _key_left  = keyboard_check(ord("A")) or keyboard_check(vk_left);
 var _key_right = keyboard_check(ord("D")) or keyboard_check(vk_right);
@@ -58,7 +56,7 @@ with (obj_interactable) {
 if (_nearest_item != noone) {
     _nearest_item.is_highlighted = true;
     if (keyboard_check_pressed(ord("E"))) {
-        _nearest_item.is_highlighted = false;
+        //_nearest_item.is_highlighted = false;
         switch (_nearest_item.object_index) {
             default:
                 _nearest_item.interact();

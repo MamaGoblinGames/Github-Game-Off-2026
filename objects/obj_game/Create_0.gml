@@ -1,7 +1,20 @@
-layer_set_visible("ControlsUILayer", true)
-var _standard_controls_ui_text = "[wasd] move  |  [e] pick up / place  |  [q] drop  |  [r] inspect  |  [m] map  |  [shift] cipher wheel";
-var _text_id = layer_text_get_id("ControlsUILayer", "ControlsHelpUI");
-layer_text_text(_text_id, _standard_controls_ui_text);
+
+global.controls_text = {
+    _standard_text: "[wasd] move  |  [e] pick up / place  |  [q] drop  |  [r] inspect  |  [m] map  |  [shift] cipher wheel",
+    _get_text_id: function () { // function instead of storing the value directly in case it changes
+        return layer_text_get_id("ControlsUILayer", "ControlsHelpUI");
+    },
+    set: function(str) {
+        layer_text_text(_get_text_id(), str);
+    },
+    reset: function() {
+        layer_text_text(_get_text_id(), _standard_text);
+    },
+};
+global.controls_text.reset();
+layer_set_visible("ControlsUILayer", true);
+layer_set_visible("TabletUILayer", true);
+//instance_create_layer(x, y, "ControlsUILayer", obj_tablet_zoomed);
 
 
 // Start the sound at 0 volume (gain = 0)

@@ -1,7 +1,7 @@
 if (!is_open && cy >= cy_hidden - 1) exit;
     
-var _s = wheel_scale;
-var _gs = wheel_scale * 2; // to set size of glyphs
+var _s = wheel_scale; // overall scale
+var _gs = wheel_scale * 2; // glyphs scale
 
 // Draw the wheel rings scaled up
 draw_sprite_ext(spr_ciper_wheel, 0, cx, cy, _s, _s, outer_angle, c_white, 1);
@@ -10,11 +10,9 @@ draw_sprite_ext(spr_ciper_wheel, 1, cx, cy, _s, _s, 0, c_white, 1);
 // Draw the glyphs scaled up at the scaled radii
 var _ir = inner_radius * _s;
 var _or = outer_radius * _s;
-//gpu_set_blendmode(bm_src_colour);
-//gpu_set_blendmode_ext(bm_src_colour, bm_src_alpha);
 var _highlight_col = make_color_rgb(245, 190, 120); // Light tan matching the ring
-var _groove_col    = make_color_rgb(95, 48, 15);    // Dark brown matching the ring's edge
-var _bevel         = 0.25 * _s;                        // 1 pixel scaled up
+var _groove_col = make_color_rgb(95, 48, 15); // Dark brown matching the ring's edge
+var _bevel = 0.25 * _s;  // 1 pixel scaled up
 
 for (var i = 0; i < glyph_count; i++) {
     var _base_angle = 90 - (i * angle_step);

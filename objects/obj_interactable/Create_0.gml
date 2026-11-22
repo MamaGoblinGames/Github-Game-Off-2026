@@ -8,6 +8,12 @@ _isShown = true;
 function canInteract() {
     return true;
 }
+function canInspect() {
+    return true;
+}
+function isSelected() {
+    return is_highlighted;
+}
 
 function interact() {
     show_debug_message("interacted with object that has no interact() function defined yet");

@@ -3,12 +3,11 @@ if (keyboard_check_pressed(vk_shift)) {
     is_open = !is_open;
     if (is_open) {
         obj_game.pause_all();
-         _original_text = layer_text_get_text(_help_text_id);
-        layer_text_text(_help_text_id, "[a] rotate left  |  [d] rotate right  |  [shift] close");
+        global.controls_text.set("[a] rotate left  |  [d] rotate right  |  [shift] close");
     }
     else {
         obj_game.unpause_all();
-        layer_text_text(_help_text_id, _original_text);
+        global.controls_text.reset();
     }
 }
 

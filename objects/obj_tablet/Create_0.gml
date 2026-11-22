@@ -17,6 +17,12 @@ function canInteract() {
 function canPickup () {
     return _status == "on ground" || _status == "placed";
 }
+function canInspect() {
+    return _status == "on ground" || _status == "picked up";
+}
+function isPickedUp() {
+    return _status == "picked up";
+}
 
 function interact() {
     with obj_player {
@@ -27,9 +33,7 @@ function interact() {
 }
 function inspect() {
     var myId = id;
-    with obj_tablet_zoomed {
-        toggle(myId, other._zoomed_sprite);
-    }
+    obj_tablet_zoomed.toggle(myId, _zoomed_sprite);
 }
 
 function pickUp() {
