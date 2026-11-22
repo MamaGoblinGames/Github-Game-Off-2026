@@ -38,7 +38,7 @@ function pickUp() {
 function putDown() {
     if (_status == "picked up") {
         _status = "on ground";
-        audio_play_sound(snd_tablet_place, 0.2, false, random_range(0.2, 0.3), 0, random_range(0.9, 1));
+        audio_play_sound(snd_tablet_place, 0.2, false, random_range(0.5, 0.8), 0, random_range(0.9, 1));
     }
 }
 

@@ -5,7 +5,7 @@ layer_text_text(_text_id, _standard_controls_ui_text);
 
 
 // Start the sound at 0 volume (gain = 0)
-var _music = audio_play_sound(snd_music_1, 10, true, 1);
+var _music = audio_play_sound(snd_music_1, 1, true, .1);
 
 // Fade in to full volume over 10 seconds
 audio_sound_gain(_music, 1, 10000);

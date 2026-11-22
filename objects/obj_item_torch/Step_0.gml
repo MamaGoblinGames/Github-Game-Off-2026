@@ -2,7 +2,7 @@
 #macro H_SNAP 3
 #macro H_OFFSET 10
 #macro V_OFFSET 1
-#macro FOLLOW_SPEED 0.25
+#macro FOLLOW_SPEED .3
 
 if (!paused) {
     image_xscale = global.facing;
