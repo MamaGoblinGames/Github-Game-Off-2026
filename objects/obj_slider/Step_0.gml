@@ -1,47 +1,57 @@
 old_x = x;
 old_y = y;
 
-if (x != goal_x)
-{
-    x += clamp(goal_x - x, -move_speed, move_speed);
-}
 
-if (y != goal_y)
-{
-    y += clamp(goal_y - y, -move_speed, move_speed);
-}
+lit = false;
 
-dx = x - old_x;
-dy = y - old_y;
-
-if (dx != 0 || dy != 0 && !_moving) { // starting to move
-    _moving = true;
-    if (_playing_sound == noone && _moving_sound != noone) {
-        // play the scraping sound
-        _playing_sound = audio_play_sound(_moving_sound, 100, true, 3, 0, 0.7);
+with (obj_point_light){
+    if (point_distance(x, y, other.x, other.y) < (radius + (other.bbox_bottom-other.y + other.bbox_right-other.x)))
+    {
+        other.lit = true;
     }
 }
-else if (dx == 0 && dy == 0 && _moving) { // stopped moving
-    _moving = false;
-    if (_playing_sound != noone) {
-        audio_stop_sound(_playing_sound);
-        _playing_sound = noone;
-    }
+
+if (lit)
+{
+    settled = false;
 }
+
+if (!lit && !settled)
+{
+    if (array_length(move_and_collide(vx, vy, [wall_tilemap, obj_slider])) > 0){
+        vx *= -1;
+        vy *= -1;
+        settled = true;
+    }
+        
+}
+
+//if (dx != 0 || dy != 0 && !_moving) { // starting to move
+    //_moving = true;
+    //if (_playing_sound == noone && _moving_sound != noone) {
+        //// play the scraping sound
+        //_playing_sound = audio_play_sound(_moving_sound, 100, true, 3, 0, 0.7);
+    //}
+//}
+//else if (dx == 0 && dy == 0 && _moving) { // stopped moving
+    //_moving = false;
+    //if (_playing_sound != noone) {
+        //audio_stop_sound(_playing_sound);
+        //_playing_sound = noone;
+    //}
+//}
 
 with (obj_player)
 {
     if (place_meeting(x, y, other))
     {
-        x += other.dx;
-        y += other.dy;
+        move_and_collide(other.vx,other.vy, wall_tilemap)
     }
 }
-with (obj_item_torch)
+with (obj_item_torch) 
 {
     if (place_meeting(x, y, other))
     {
-        x += other.dx;
-        y += other.dy;
+        move_and_collide(other.vx,other.vy, wall_tilemap)
     }
 }
