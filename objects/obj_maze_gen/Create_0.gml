@@ -97,6 +97,7 @@ function put_maze_to_tiles(maze, tilemap) {
     }
 }
 
+/*
 randomise()
 var start_time = get_timer()
 var new_maze = generate(maze_width, maze_height)
@@ -104,6 +105,7 @@ put_maze_to_tiles(new_maze, layer_tilemap_get_id("Tiles_Maze"))
 ds_grid_destroy(new_maze)
 var end_time = get_timer()
 show_debug_message(end_time - start_time)
+ * */
 
 // Old version (bad)
 /*
