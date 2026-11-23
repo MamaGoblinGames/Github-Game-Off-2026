@@ -5,6 +5,7 @@ follow_speed = 0.1;
 _status = "on ground";
 inventoryPos = -1;
 depth = obj_player.depth + 5;
+image_index = irandom(sprite_get_number(spr_tablet)-1)
 
 _zoomed_sprite = spr_tablet_zoomed;
 glyph_index = image_index;
