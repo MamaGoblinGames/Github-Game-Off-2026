@@ -13,7 +13,6 @@
     {"name":"inst_2B2FFFB4","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_16D6CE3A","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_24213744","path":"rooms/rm_floor1/rm_floor1.yy",},
-    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_4653DA41","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_88F5E15","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_6FC23A0E","path":"rooms/rm_floor1/rm_floor1.yy",},
