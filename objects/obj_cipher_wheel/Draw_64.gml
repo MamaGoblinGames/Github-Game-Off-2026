@@ -1,7 +1,8 @@
 if (!is_open && cy >= cy_hidden - 1) exit;
     
 var _s = wheel_scale; // overall scale
-var _gs = wheel_scale * 2; // glyphs scale
+var _ogs = wheel_scale * 2; // outer glyphs scale
+var _igs = _ogs * 0.6; // inner glyph scale
 
 // Draw the wheel rings scaled up
 draw_sprite_ext(spr_cipher_wheel, 0, cx, cy, _s, _s, outer_angle, c_white, 1);
@@ -26,13 +27,13 @@ for (var i = 0; i < glyph_count; i++) {
 
     // Light lip (bottom-right offset)
     gpu_set_fog(true, _highlight_col, 0, 0);
-    draw_sprite_ext(spr_glyph, i, _ix + _bevel, _iy + _bevel, _gs, _gs, _base_angle - 90, c_white, 0.45);
-    draw_sprite_ext(spr_glyph, i, _ox + _bevel, _oy + _bevel, _gs, _gs, _oa - 90, c_white, 0.45);
+    draw_sprite_ext(spr_glyph, i, _ix + _bevel, _iy + _bevel, _igs, _igs, _base_angle - 90, c_white, 0.45);
+    draw_sprite_ext(spr_glyph, i, _ox + _bevel, _oy + _bevel, _ogs, _ogs, _oa - 90, c_white, 0.45);
 
     // Dark carved groove
     gpu_set_fog(true, _groove_col, 0, 0);
-    draw_sprite_ext(spr_glyph, i, _ix, _iy, _gs, _gs, _base_angle - 90, c_white, 0.75);
-    draw_sprite_ext(spr_glyph, i, _ox, _oy, _gs, _gs, _oa - 90, c_white, 0.75);
+    draw_sprite_ext(spr_glyph, i, _ix, _iy, _igs, _igs, _base_angle - 90, c_white, 0.75);
+    draw_sprite_ext(spr_glyph, i, _ox, _oy, _ogs, _ogs, _oa - 90, c_white, 0.75);
 }
 
 gpu_set_fog(false, c_white, 0, 0);

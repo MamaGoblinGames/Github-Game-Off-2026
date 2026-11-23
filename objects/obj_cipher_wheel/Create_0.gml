@@ -8,7 +8,7 @@ cy = cy_hidden; // Start off-screen
 // Glyph configuration
 glyph_count  = sprite_get_number(spr_glyph);
 angle_step   = 360 / glyph_count;
-inner_radius = 38; // Distance from center to inner glyphs
+inner_radius = 44; // Distance from center to inner glyphs
 outer_radius = 72; // Distance from center to outer glyphs
 
 // Outer ring rotation state
