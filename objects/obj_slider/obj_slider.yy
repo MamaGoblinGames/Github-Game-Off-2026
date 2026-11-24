@@ -44,6 +44,7 @@
   "spriteMaskId":null,
   "tags":[
     "solid",
+    "shadow_caster",
   ],
   "visible":true,
 }

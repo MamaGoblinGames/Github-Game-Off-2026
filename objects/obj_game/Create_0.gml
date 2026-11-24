@@ -1,4 +1,6 @@
 
+global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
+
 global.controls_text = {
     _standard_text: "[wasd] move  |  [e] pick up / place  |  [q] drop  |  [r] inspect  |  [m] map  |  [c] cipher wheel",
     _get_text_id: function () { // function instead of storing the value directly in case it changes
@@ -129,6 +131,23 @@ global.shadow_color = shadow_colors[shadow_color_id]
 
 ShadowColour = shader_get_uniform(shd_add_color, "u_fShadowColour")
 
+global.shadow_casters = tag_get_asset_ids("shadow_caster", asset_object);
+array_push(global.shadow_casters, global.wall_tilemap);
+
+/* scarab particle system */
+global.ps_bugs = part_system_create();
+part_system_depth(global.ps_bugs, layer_get_depth("Tiles_Ground") - 1);
+global.pt_bug = part_type_create();
+part_type_sprite(global.pt_bug, spr_scarab, true, false, false);
+part_type_size(global.pt_bug, 1, 1, 0, 0);
+part_type_speed(global.pt_bug, 1.5, 3.0, -0.02, 0.15);
+part_type_direction(global.pt_bug, 0, 359, 0, 14);
+part_type_orientation(global.pt_bug, 0, 0, 0, 0, true);
+part_type_alpha3(global.pt_bug, 1, 1, 0);
+part_type_life(global.pt_bug, 35, 55);
+
+
+/* debugging */
 if debug_mode {
     avg_fps = 0
     avg_fps_real = 0

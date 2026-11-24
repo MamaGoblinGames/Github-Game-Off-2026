@@ -69,3 +69,25 @@ function SignTest() {
     
     return ((_Bx - _Ax) * (_Ly - _Ay) - (_By - _Ay) * (_Lx - _Ax));
 }
+
+function get_point_light_level(_x, _y) {
+    var _total = 0;
+    var _casters = global.shadow_casters;
+    
+    with (obj_point_light) {
+        if (radius <= 0) continue;
+
+        var _dist = point_distance(_x, _y, x, y);
+        if (_dist >= radius) continue;
+
+        // Shadow check: skip if a wall blocks line of sight
+        if (collision_line(_x, _y, x, y, _casters, false, true) != noone) continue;
+
+        var _attenuation = 1 - (_dist / radius);
+        _total += _attenuation * _attenuation;
+
+        if (_total >= 1) return 1;
+    }
+
+    return clamp(_total, 0, 1);
+}
