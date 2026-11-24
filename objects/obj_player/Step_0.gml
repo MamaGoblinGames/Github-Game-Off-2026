@@ -8,6 +8,9 @@ var _key_down  = keyboard_check(ord("S")) or keyboard_check(vk_down);
 var _xinput = _key_right - _key_left;
 var _yinput = _key_down - _key_up;
 
+var _vx = 0;
+var _vy = 0;
+
 var dist = sqrt(power(_xinput, 2) + power(_yinput, 2));
 if dist != 0 {
     var _vx = _xinput / dist * move_speed;
@@ -15,18 +18,35 @@ if dist != 0 {
     
     // Move and collide against the tilemap
     move_and_collide(_vx, _vy, _colliders);
+}
+
+
+// Sprites
     
-    // Sprites
-    
-    if (_vx > 0) {
+if (_vx > 0) {
+    sprite_index = spr_player_walk_right;
+    global.facing = 1;
+}
+else if (_vx < 0) {
+    sprite_index = spr_player_walk_left; 
+    global.facing = -1;
+}
+else if (abs(_vy) > 0) {
+    if (global.facing == 1) {
         sprite_index = spr_player_walk_right;
-        global.facing = 1;
     }
-    else if (_vx < 0) {
-        sprite_index = spr_player_walk_left; 
-        global.facing = -1;
+    else if (global.facing == -1) {
+        sprite_index = spr_player_walk_left;
     }
 }
+else if (global.facing == 1) {
+    sprite_index = spr_player_idle_right;
+}
+else if (global.facing == -1) {
+    sprite_index = spr_player_idle_left;
+}
+
+
 
 /* --- item interactions --- */
 
