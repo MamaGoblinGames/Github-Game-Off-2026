@@ -4,10 +4,14 @@ if (keyboard_check_pressed(ord("C"))) {
     if (is_open) {
         obj_game.pause_all();
         global.controls_text.set("[a] rotate left  |  [d] rotate right  |  [c] close");
+        audio_stop_sound(snd_cipher_close);
+        audio_play_sound(snd_cipher_open, 1, false, random_range(0.9, 1), random_range(0, 0.1), random_range(0.95, 1.05));
     }
     else {
         obj_game.unpause_all();
         global.controls_text.reset();
+        audio_stop_sound(snd_cipher_open);
+        audio_play_sound(snd_cipher_close, 1, false, random_range(0.9, 1), random_range(0, 0.1), random_range(0.95, 1.05));
     }
 }
 
@@ -20,7 +24,7 @@ if (is_open) {
     var _dir = keyboard_check(ord("A")) - keyboard_check(ord("D"));
 
     if (_dir != 0) {
-        audio_play_sound(snd_cipher_wheel_rotate, 1, false, random_range(0.2, 0.3), 0, _dir == 1 ? random_range(1.47, 1.5) : random_range(1.43, 1.47));
+        audio_play_sound(snd_metal_scrape_long, 1, false, random_range(0.2, 0.3), random_range(0, 0.5), _dir == 1 ? random_range(1.47, 1.5) : random_range(1.43, 1.47));
         if (key_hold_timer == 0) {
             // First press
             target_angle += _dir * angle_step;
@@ -35,7 +39,7 @@ if (is_open) {
         }
     } else {
         key_hold_timer = 0;
-        audio_stop_sound(snd_cipher_wheel_rotate);
+        audio_stop_sound(snd_metal_scrape_long);
     }
     
     // Smoothly ease into the new notch
