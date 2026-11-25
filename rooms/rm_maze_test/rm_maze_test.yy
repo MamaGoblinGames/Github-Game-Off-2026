@@ -7,6 +7,7 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_659CB1AE","path":"rooms/rm_maze_test/rm_maze_test.yy",},
+    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

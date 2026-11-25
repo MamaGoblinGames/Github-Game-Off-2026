@@ -54,7 +54,6 @@
     {"name":"inst_57171626","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_59459611","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_1F43B5EA","path":"rooms/rm_floor1/rm_floor1.yy",},
-    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

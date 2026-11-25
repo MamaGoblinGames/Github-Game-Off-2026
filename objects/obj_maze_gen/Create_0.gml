@@ -4,8 +4,10 @@
 #macro SOUTH 4
 #macro WEST 8
 #macro VISITED 16
+#macro BLOCKED 32
 dir_lookup = [NORTH, EAST, SOUTH, WEST]
 dir_reverse = [SOUTH, WEST, NORTH, EAST]
+dir_delookup = [undefined, 0, 1, undefined, 2, undefined, undefined, undefined, 3]
 dx = [0, 1, 0, -1]
 dy = [-1, 0, 1, 0]
 
@@ -15,7 +17,7 @@ dy = [-1, 0, 1, 0]
 // - set predefined tiles up as normal
 // - set tiles attached to predefined tiles as VISITED with a direction defined into the prexising tile
 // - also track a set of tiles to be updated, maybe
-function generate(_w, _h) {
+function generate(_w, _h, _pregen = undefined) {
     
     // Keep track of the maze and path
     // TODO remember to deallocate the returned grid when done
@@ -30,9 +32,27 @@ function generate(_w, _h) {
     for (var i = 0; i < total_cells; i++) unmapped[i] = i
     unmapped = array_shuffle(unmapped)
     
-    // First maze bit
-    var start_spot = array_pop(unmapped)
-    maze[# start_spot mod _w, start_spot div _w] = VISITED
+    // Set up pregenerated sections correctly
+    if not is_undefined(_pregen) {
+        ds_grid_copy(maze, _pregen)
+        for (var _x = 0; _x < _w; _x++) {
+            for (var _y = 0; _y < _h; _y++) {
+                var tile = _pregen[# _x, _y]
+                if tile != 0 {
+                    if tile & NORTH and _y >= 1 and _pregen[# _x, _y - 1] == 0 maze[# _x, _y - 1] |= SOUTH
+                    if tile & EAST and _x < _w - 1 and _pregen[# _x + 1, _y] == 0 maze[# _x + 1, _y] |= WEST
+                    if tile & SOUTH and _y < _h - 1 and _pregen[# _x, _y + 1] == 0 maze[# _x, _y + 1] |= NORTH
+                    if tile & WEST and _x >= 1 and _pregen[# _x - 1, _y] == 0 maze[# _x - 1, _y] |= EAST
+                    maze[# _x, _y] |= VISITED | BLOCKED
+                }
+            }
+        }
+    }
+    else {
+        // First maze bit
+        var start_spot = array_pop(unmapped)
+        maze[# start_spot mod _w, start_spot div _w] = VISITED
+    }
     
     // Random walk go
     while (array_length(unmapped) > 0) {
@@ -51,7 +71,8 @@ function generate(_w, _h) {
             var next_x = path_x + dx[dir]
             var next_y = path_y + dy[dir]
             
-            if next_x >= 0 and next_x < _w and next_y >= 0 and next_y < _h {
+            if next_x >= 0 and next_x < _w and next_y >= 0 and next_y < _h
+                and not (maze[# next_x, next_y] & BLOCKED) {
                 // Now actually move
                 path[# path_x, path_y] = dir;
                 path_x = next_x
@@ -82,10 +103,33 @@ function generate(_w, _h) {
     // Remove the remaining visit flags
     for (var _x = 0; _x < _w; _x++)
         for (var _y = 0; _y < _h; _y++)
-            maze[# _x, _y] &= ~VISITED
+            maze[# _x, _y] &= ~(VISITED | BLOCKED)
     
     ds_grid_destroy(path)
     return maze
+}
+
+/* 
+Node struct format:
+Node {
+    map_to:{
+        x:int,
+        y:int,
+    },
+    doors:[Node, Node, Node]
+*/
+
+function to_nodes(_pregen) {
+    
+    var _w = ds_grid_width(_pregen)
+    var _h = ds_grid_height(_pregen)
+    var _cells = _w * _h
+    
+    //TODO finish this
+}
+
+function generate_from_nodes(_nodes) {
+    //TODO finish this
 }
 
 // Only for testing purposes
@@ -97,15 +141,23 @@ function put_maze_to_tiles(maze, tilemap) {
     }
 }
 
-/*
+// Test case
 randomise()
 var start_time = get_timer()
-var new_maze = generate(maze_width, maze_height)
+var test_pregen = ds_grid_create(maze_width, maze_height)
+ds_grid_clear(test_pregen, 0)
+test_pregen[# 0, 0] = EAST | SOUTH
+test_pregen[# 0, 1] = EAST | SOUTH | NORTH
+test_pregen[# 1, 0] = EAST | SOUTH | WEST
+test_pregen[# 1, 1] = EAST | SOUTH | WEST | NORTH
+test_pregen[# 3, 4] = EAST
+var new_maze = generate(maze_width, maze_height, test_pregen)
 put_maze_to_tiles(new_maze, layer_tilemap_get_id("Tiles_Maze"))
 ds_grid_destroy(new_maze)
+ds_grid_destroy(test_pregen)
 var end_time = get_timer()
 show_debug_message(end_time - start_time)
- * */
+// * */
 
 // Old version (bad)
 /*
