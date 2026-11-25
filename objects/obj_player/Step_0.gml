@@ -13,8 +13,8 @@ var _vy = 0;
 
 var dist = sqrt(power(_xinput, 2) + power(_yinput, 2));
 if dist != 0 {
-    var _vx = _xinput / dist * move_speed;
-    var _vy = _yinput / dist * move_speed;
+    _vx = _xinput / dist * move_speed;
+    _vy = _yinput / dist * move_speed;
     
     // Move and collide against the tilemap
     move_and_collide(_vx, _vy, _colliders);
@@ -22,7 +22,7 @@ if dist != 0 {
 
 
 // Sprites
-    
+var is_idle = false;
 if (_vx > 0) {
     sprite_index = spr_player_walk_right;
     global.facing = 1;
@@ -41,12 +41,22 @@ else if (abs(_vy) > 0) {
 }
 else if (global.facing == 1) {
     sprite_index = spr_player_idle_right;
+    is_idle = true;
 }
 else if (global.facing == -1) {
     sprite_index = spr_player_idle_left;
+    is_idle = true;
 }
 
-
+if (!is_idle && !audio_is_playing(footstep_snd)) {
+    // Pick a random index, avoiding the exact same sound twice in a row
+    var _idx = irandom(array_length(footstep_sounds) - 1);
+    if (_idx == last_footstep) {
+        _idx = (_idx + 1) % array_length(footstep_sounds);
+    }
+    last_footstep = _idx;
+    footstep_snd = audio_play_sound(footstep_sounds[_idx], 5, false, 1.25, 0.1, random_range(0.95, 1.05));
+}
 
 /* --- item interactions --- */
 

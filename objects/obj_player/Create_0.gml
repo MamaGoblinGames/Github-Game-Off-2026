@@ -12,6 +12,13 @@ _interactable_objects = tag_get_asset_ids("interactable", asset_object);
 _colliders = tag_get_asset_ids("solid", asset_object);
 array_push(_colliders, wall_tilemap, coll_tilemap);
 
+footstep_sounds = [
+    snd_footstep_1, snd_footstep_2, snd_footstep_3, snd_footstep_4, snd_footstep_5,
+    snd_footstep_6, snd_footstep_7, snd_footstep_8, snd_footstep_9, snd_footstep_10
+];
+footstep_snd  = -1;
+last_footstep = -1;
+
 if (!instance_exists(obj_cipher_wheel)) {
     cipher_wheel = instance_create_depth(0, 0, 0, obj_cipher_wheel);
 } else {
