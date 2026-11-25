@@ -14,3 +14,17 @@ repeat (bug_count) {
         angle: random(360)
     });
 }
+
+// play skittering sound
+idle_skitter_sound = audio_play_sound_at(
+    snd_skitter, // Your sound asset
+    x, y, 0,            // World position (z = 0 for 2D)
+    64,                 // falloff_ref: full volume within 64px
+    280,                // falloff_max: completely silent at 320px
+    1,                  // falloff_factor: standard 1.0 curve
+    true,              // loop
+    10,                 // priority
+    0.5,                  // gain (optional: volume multiplier)
+    0,                  // offset (optional: start time)
+    random_range(0.9, 1.1) // pitch (optional: subtle variation)
+);

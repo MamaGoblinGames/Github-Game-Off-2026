@@ -24,6 +24,12 @@ _music_gain = 0; // start at 0, then fade in (in Step)
 _music_fade_time_seconds = 10;
 _music = audio_play_sound(snd_music_1, 1, true, _music_gain);
 
+// Set up 2D positional sound
+audio_falloff_set_model(audio_falloff_linear_distance_clamped);
+// All defaults except for the -1 in the up_y param
+// Setting up_y to -1 flips the listener right-side-up for 2D space so +X pans to the right ear and -X pans to the left ear.
+audio_listener_orientation(0, 0, 1000, 0, -1, 0);
+
 // use this if we want it random on every run
 // comment out if we want a fixed seed
 randomize();

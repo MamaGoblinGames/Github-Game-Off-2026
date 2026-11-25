@@ -21,6 +21,21 @@ if (!triggered) {
             var _b = bugs[i];
             part_particles_create(global.ps_bugs, x + _b.ox, y + _b.oy, global.pt_bug, 1);
         }
+        
+        // play skitter away sound
+        audio_play_sound_at(
+            snd_skitter_away, // Your sound asset
+            x, y, 0,            // World position (z = 0 for 2D)
+            64,                 // falloff_ref: full volume within 64px
+            320,                // falloff_max: completely silent at 320px
+            1,                  // falloff_factor: standard 1.0 curve
+            false,              // loop
+            10,                 // priority
+            1.25,                  // gain (optional: volume multiplier)
+            random_range(0, 0.5),                  // offset (optional: start time)
+            random_range(0.9, 1.1) // pitch (optional: subtle variation)
+        );
+        audio_stop_sound(idle_skitter_sound);
 
         instance_destroy();
     }
