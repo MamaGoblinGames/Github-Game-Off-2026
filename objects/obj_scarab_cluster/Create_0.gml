@@ -5,6 +5,9 @@ scatter_delay = 0.5; // Seconds
 triggered = false;
 bug_count = 20;
 bug_range = 10; // randomly placd at +/- this number of pixels
+scattered = false;
+flee_dir  = 0;
+flee_spd  = 2.25; // the average bug particle speed (1.5 to 3.0)
 
 bugs = [];
 repeat (bug_count) {
@@ -15,16 +18,8 @@ repeat (bug_count) {
     });
 }
 
-// play skittering sound
-idle_skitter_sound = audio_play_sound_at(
-    snd_skitter, // Your sound asset
-    x, y, 0,            // World position (z = 0 for 2D)
-    64,                 // falloff_ref: full volume within 64px
-    280,                // falloff_max: completely silent at 320px
-    1,                  // falloff_factor: standard 1.0 curve
-    true,              // loop
-    10,                 // priority
-    0.5,                  // gain (optional: volume multiplier)
-    0,                  // offset (optional: start time)
-    random_range(0.9, 1.1) // pitch (optional: subtle variation)
-);
+emitter = audio_emitter_create();
+audio_emitter_falloff(emitter, 64, 240, 1);
+audio_emitter_position(emitter, x, y, 0);
+idle_snd = audio_play_sound_on(emitter, snd_skitter, true, 5, 0.5, 0, random_range(0.9, 1.1));
+scatter_snd = -1;
