@@ -41,7 +41,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Github Game Off 2026",
   "resources":[
@@ -125,6 +125,7 @@
     {"id":{"name":"spr_til_deco","path":"sprites/spr_til_deco/spr_til_deco.yy",},},
     {"id":{"name":"spr_til_generic","path":"sprites/spr_til_generic/spr_til_generic.yy",},},
     {"id":{"name":"spr_til_interact","path":"sprites/spr_til_interact/spr_til_interact.yy",},},
+    {"id":{"name":"spr_til_maze_pregen","path":"sprites/spr_til_maze_pregen/spr_til_maze_pregen.yy",},},
     {"id":{"name":"spr_til_maze_test","path":"sprites/spr_til_maze_test/spr_til_maze_test.yy",},},
     {"id":{"name":"spr_til_template","path":"sprites/spr_til_template/spr_til_template.yy",},},
     {"id":{"name":"spr_til_wall_lit","path":"sprites/spr_til_wall_lit/spr_til_wall_lit.yy",},},
@@ -135,6 +136,7 @@
     {"id":{"name":"til_deco","path":"tilesets/til_deco/til_deco.yy",},},
     {"id":{"name":"til_generic","path":"tilesets/til_generic/til_generic.yy",},},
     {"id":{"name":"til_interact","path":"tilesets/til_interact/til_interact.yy",},},
+    {"id":{"name":"til_maze_pregen","path":"tilesets/til_maze_pregen/til_maze_pregen.yy",},},
     {"id":{"name":"til_maze_test","path":"tilesets/til_maze_test/til_maze_test.yy",},},
     {"id":{"name":"til_template","path":"tilesets/til_template/til_template.yy",},},
     {"id":{"name":"til_wall_lit","path":"tilesets/til_wall_lit/til_wall_lit.yy",},},
@@ -144,7 +146,6 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_maze_test","path":"rooms/rm_maze_test/rm_maze_test.yy",},},
     {"roomId":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"roomId":{"name":"rm_parent","path":"rooms/rm_parent/rm_parent.yy",},},
@@ -152,6 +153,7 @@
     {"roomId":{"name":"rm_0","path":"rooms/rm_0/rm_0.yy",},},
     {"roomId":{"name":"rm_2","path":"rooms/rm_2/rm_2.yy",},},
     {"roomId":{"name":"rm_3","path":"rooms/rm_3/rm_3.yy",},},
+    {"roomId":{"name":"rm_maze_test","path":"rooms/rm_maze_test/rm_maze_test.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
