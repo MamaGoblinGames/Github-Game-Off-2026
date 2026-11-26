@@ -10,7 +10,6 @@
     {"name":"inst_7C2C1D4D1","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
     {"name":"inst_57171626_1","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
     {"name":"inst_7729BEC7_1_1","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
-    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_11441730","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
   ],
   "isDnd":false,
