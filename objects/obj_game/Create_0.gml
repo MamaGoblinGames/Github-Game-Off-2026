@@ -153,6 +153,22 @@ part_type_alpha3(global.pt_bug, 1, 1, 0);
 part_type_life(global.pt_bug, 35, 55);
 
 
+tile_size = 16;
+room_chunk_size = 16;
+maze_width = floor(room_width/tile_size/room_chunk_size);
+maze_height = floor((room_height/tile_size/room_chunk_size));
+
+show_debug_message($"tile_size={tile_size}; room_chunk_size={room_chunk_size}; room_width={room_width}; room_height={room_height}; maze_width={maze_width}; maze_height={maze_height}");
+
+/* Maze generation */
+//var start_time = get_timer()
+//var new_maze = GenerateMaze(maze_width, maze_height)
+//debug_print_grid(new_maze);
+//put_maze_to_tiles(new_maze, layer_tilemap_get_id("Tiles_Lighting"))
+//ds_grid_destroy(new_maze)
+//var end_time = get_timer()
+//show_debug_message(end_time - start_time)
+
 /* debugging */
 if debug_mode {
     avg_fps = 0
