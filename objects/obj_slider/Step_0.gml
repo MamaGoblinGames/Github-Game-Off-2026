@@ -4,17 +4,20 @@ old_y = y;
 waslit = lit;
 lit = false;
 
-with (obj_point_light){
-    if (point_distance(x, y, other.x, other.y) < (radius + (other.bbox_bottom-other.y + other.bbox_right-other.x)) && radius > 0 && shown && stops_walls)
-    {
-        other.lit = true;
-        if (!other.waslit && !other.settled){
-            other.vx *= -1;
-            other.vy *= -1;
-        }
-        break;
+
+if (get_point_light_level(bbox_right, bbox_bottom, wall_tilemap) > 0 ||
+    get_point_light_level(bbox_right, bbox_top, wall_tilemap) > 0 ||
+    get_point_light_level(bbox_left, bbox_bottom, wall_tilemap) > 0 ||
+    get_point_light_level(bbox_left, bbox_top, wall_tilemap) > 0 ||
+    get_point_light_level(x, y, wall_tilemap) > 0)
+{
+    lit = true;
+    if (!waslit && !settled){
+        vx *= -1;
+        vy *= -1;
     }
 }
+
 
 if (lit)
 {
