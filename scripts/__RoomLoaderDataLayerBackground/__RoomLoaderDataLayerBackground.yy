@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__RoomLoaderDataLayerBackground",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__RoomLoaderDataLayerBackground",
+  "parent":{
+    "name":"Layers",
+    "path":"folders/GMRoomLoader/(System)/Data/Layers.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
