@@ -11,6 +11,11 @@ function pause() {
     hspeed = 0
     image_speed = 0
     path_speed = 0
+    if variable_instance_exists(id, "particles") {
+        for (var i = 0; i < array_length(particles); i++) {
+            part_system_automatic_update(particles[i], false)
+        }
+    }
 }
 
 function unpause() {
@@ -19,4 +24,9 @@ function unpause() {
     hspeed = pause_cache.hspeed
     image_speed = pause_cache.image_speed
     path_speed = pause_cache.path_speed
+    if variable_instance_exists(id, "particles") {
+        for (var i = 0; i < array_length(particles); i++) {
+            part_system_automatic_update(particles[i], true)
+        }
+    }
 }

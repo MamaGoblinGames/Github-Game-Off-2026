@@ -1,5 +1,6 @@
 //declare particles
 flame = part_system_create(par_flame_torch_2);
+particles = [flame]
 
 light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light, {
     do_burnout: true,
