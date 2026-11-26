@@ -3,7 +3,7 @@ event_inherited();
 
 function interact() {
     audio_stop_all();
-    room_goto_next();
+    room_restart();
 }
 
 depth = obj_player.depth + 10;

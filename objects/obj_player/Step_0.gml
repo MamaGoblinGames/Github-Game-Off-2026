@@ -13,8 +13,8 @@ var _vy = 0;
 
 var dist = sqrt(power(_xinput, 2) + power(_yinput, 2));
 if dist != 0 {
-    _vx = _xinput / dist * move_speed;
-    _vy = _yinput / dist * move_speed;
+    _vx = _xinput / dist * MOVE_SPEED;
+    _vy = _yinput / dist * MOVE_SPEED;
     
     // Move and collide against the tilemap
     move_and_collide(_vx, _vy, _colliders);
