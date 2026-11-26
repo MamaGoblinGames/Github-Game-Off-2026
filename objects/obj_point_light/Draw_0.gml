@@ -1,6 +1,4 @@
-if paused return;
-    
-if !shown return;
+if paused or not shown return;
 
 // Burnout effect
 if do_burnout {
@@ -128,7 +126,7 @@ if dirty {
         }
         
         //cast object shadows
-        
+        reach *= SLIDER_SHADOW_MULT
         with (obj_slider)
         {
             if (point_distance(x, y, other.x, other.y) < (other.radius + (bbox_bottom-y + bbox_right-x)))
