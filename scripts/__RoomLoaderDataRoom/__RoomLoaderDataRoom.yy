@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__RoomLoaderDataRoom",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__RoomLoaderDataRoom",
+  "parent":{
+    "name":"Data",
+    "path":"folders/GMRoomLoader/(System)/Data.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

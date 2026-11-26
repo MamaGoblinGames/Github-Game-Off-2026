@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"RoomLoaderPayload",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"RoomLoaderPayload",
+  "parent":{
+    "name":"GMRoomLoader",
+    "path":"folders/GMRoomLoader.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

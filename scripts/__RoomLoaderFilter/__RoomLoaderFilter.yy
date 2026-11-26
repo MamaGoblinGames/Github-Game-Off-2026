@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__RoomLoaderFilter",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__RoomLoaderFilter",
+  "parent":{
+    "name":"Core",
+    "path":"folders/GMRoomLoader/(System)/Core.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
