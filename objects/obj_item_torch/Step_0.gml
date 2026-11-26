@@ -29,5 +29,5 @@ if (!paused) {
     part_system_depth(flame, obj_player.depth + global.facing);
     
     // Scale flame with burnout
-    part_system_colour(flame, c_white, light.radius / light.base_radius);
+    if instance_exists(flame) part_system_colour(flame, c_white, light.radius / light.base_radius);
 }
