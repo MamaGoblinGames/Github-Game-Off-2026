@@ -14,3 +14,24 @@ light.burnout_rate_rate = 0.0002;
 light.image_blend = make_colour_rgb(255, 201, 133);
 relighting = false;
 
+function interact(){
+    if (!paused){
+        if (obj_item_torch.light.radius > 0 && light.radius < light.base_radius/2)
+        {
+            if (light.radius < light.base_radius)
+            {
+                if (!relighting)
+                {
+                    audio_play_sound(snd_torch_ignite, 1, false, 0.25*global.volume, 0.5, 1.4); 
+                    relighting = true;
+                }
+                
+                part_system_position(sparks, x + offset, y+3);
+            }
+            else relighting = false;
+        }
+        else {
+    	   light.radius = 0;
+        }
+    }
+}
