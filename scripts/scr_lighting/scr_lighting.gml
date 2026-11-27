@@ -74,9 +74,7 @@ function get_point_light_level(_x, _y, _casters = global.shadow_casters) {
     var _total = 0;
     
     with (obj_point_light) {
-        if (!stops_walls) continue;
-        if (radius <= 0) continue;
-        if (!shown) continue;
+        if (radius <= 0 or not stops_walls or not shown) continue;
 
         var _dist = point_distance(_x, _y, x, y);
         if (_dist >= radius) continue;
@@ -92,3 +90,9 @@ function get_point_light_level(_x, _y, _casters = global.shadow_casters) {
 
     return clamp(_total, 0, 1);
 }
+
+/*
+function get_point_light_level(_x, _y) {
+    if surface_exists(global.lighting_surface) return surface_getpixel(global.lighting_surface, _x, _y)
+    else return 0
+}*/
