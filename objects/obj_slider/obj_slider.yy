@@ -14,8 +14,8 @@
     "path":"folders/Shadow Casting Obj.yy",
   },
   "parentObjectId":{
-    "name":"obj_pausable_parent",
-    "path":"objects/obj_pausable_parent/obj_pausable_parent.yy",
+    "name":"obj_moving_wall",
+    "path":"objects/obj_moving_wall/obj_moving_wall.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

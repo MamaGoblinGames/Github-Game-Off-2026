@@ -61,7 +61,7 @@ if surface_exists(target_surface) and surface_get_width(target_surface) != surfa
 
 nearby_objects_changed = false;
 //check if shadow casters moved
-with (obj_slider) {
+with (obj_moving_wall) {
     if (moved) {
         if (point_distance(x, y, other.x, other.y) < (other.radius + (bbox_bottom-y + bbox_right-x)))
         {
@@ -127,7 +127,7 @@ if dirty {
         
         //cast object shadows
         reach *= SLIDER_SHADOW_MULT
-        with (obj_slider)
+        with (obj_moving_wall)
         {
             if (point_distance(x, y, other.x, other.y) < (other.radius + (bbox_bottom-y + bbox_right-x)))
             {

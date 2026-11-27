@@ -5,9 +5,30 @@ follow_speed = 0.1;
 _status = "on ground";
 inventoryPos = -1;
 depth = obj_player.depth + 5;
-image_index = irandom(sprite_get_number(spr_tablet)-1)
+spr_count = sprite_get_number(spr_tablet);
+if (!variable_global_exists("available_glyphs")) {
+    global.available_glyphs = [];
+}
+function resetGlyphOptions() {
+    global.available_glyphs = array_create_ext(spr_count+1, function(_i) { return _i; });
+}
+function chooseRandomGlyph() {
+    var _len = array_length(global.available_glyphs);
+    show_debug_message($"available_glyphs1: {_len}");
+    if (_len == 0) {
+        global.available_glyphs = array_create_ext(spr_count, function(_i) { return _i; });
+        show_debug_message($"available_glyphs2: {array_length(global.available_glyphs)}");
+    }
+    _len = array_length(global.available_glyphs);
+
+    var _idx  = irandom(_len - 1);
+    var _item = global.available_glyphs[_idx];
+    array_delete(global.available_glyphs, _idx, 1);
+    return _item;
+}
 
 _zoomed_sprite = spr_tablet_zoomed;
+image_index = chooseRandomGlyph();
 glyph_index = image_index;
 type = "glyph";
 
@@ -57,3 +78,4 @@ function place(holder) {
         audio_play_sound(snd_tablet_place, 2, false, random_range(0.4, 0.5)*global.volume, 0, random_range(0.8, 0.9));
     }
 }
+

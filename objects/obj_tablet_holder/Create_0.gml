@@ -61,7 +61,7 @@ function _place() {
             _solved = true;
             if (_checkFullSolve()) {
                with (obj_exit_door) {
-                   // toggle();
+                   open();
                }
             }
         }
