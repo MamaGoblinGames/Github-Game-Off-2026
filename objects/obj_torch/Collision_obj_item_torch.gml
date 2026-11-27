@@ -1,4 +1,4 @@
-if (other.light.radius > 0)
+if (other.light.radius > 0 and not paused)
 {
     if (light.radius < light.base_radius)
     {

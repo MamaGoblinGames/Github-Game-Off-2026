@@ -4,6 +4,7 @@ event_inherited();
 //declare particles
 flame = part_system_create(par_flame_torch);
 sparks = part_system_create(par_flame_torch_relight);
+particles = [flame, sparks]
 
 light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light);
 light.base_radius = 96;
