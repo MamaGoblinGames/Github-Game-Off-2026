@@ -330,22 +330,35 @@ global.chunk_tag_to_type = {
     "chunk-nesw": NORTH | EAST | SOUTH | WEST,
 };
 
-function put_maze_to_room_chunks(maze, fixed_rooms) {
-    for (var _x = 0; _x < ds_grid_width(maze); _x++) {
-        for (var _y = 0; _y < ds_grid_height(maze); _y++) {
-            var val = maze[# _x, _y];
-            var chunk = fixed_rooms[# _x, _y];
-            var _i = val + 1;
-            if (chunk == noone) { // pick a random room of the right type
-                var chunk_candidates = global.chunk_options[_i];
-                var chunk_candidates_length = array_length(chunk_candidates);
-                var random_chunk_i = irandom_range(0,chunk_candidates_length-1);
-                chunk = chunk_candidates[random_chunk_i];
-            }
-            RoomLoader.DataInit(chunk);
-            var _chunk_x = _x*global.room_chunk_size_pixels;
-            var _chunk_y = _y*global.room_chunk_size_pixels;
-            RoomLoader.TopLeft().Load(chunk, _chunk_x, _chunk_y);
+function loader_init() {
+    RoomLoader.DataInit(rm_centre);
+    for (var i = 0; i < array_length(global.chunk_options); i++) {
+        var options = global.chunk_options[i];
+        for (var j = 0; j < array_length(options); j++) {
+            RoomLoader.DataInit(options[j]);
         }
     }
+}
+
+function put_maze_to_room_chunks(maze, fixed_rooms) {
+    var _w = ds_grid_width(maze);
+    var _h = ds_grid_height(maze);
+    var payloads = [];
+
+    for (var _x = 0; _x < _w; _x++) {
+        for (var _y = 0; _y < _h; _y++) {
+            var chunk = fixed_rooms[# _x, _y];
+            if (chunk == noone) {
+                var candidates = global.chunk_options[maze[# _x, _y] + 1];
+                chunk = candidates[irandom(array_length(candidates) - 1)];
+            }
+            var payload = RoomLoader.TopLeft().Load(
+                chunk,
+                _x * global.room_chunk_size_pixels,
+                _y * global.room_chunk_size_pixels
+            );
+            array_push(payloads, payload);
+        }
+    }
+    return payloads;
 }

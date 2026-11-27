@@ -21,4 +21,7 @@ if debug_mode {
     draw_text(20, 100, "Lighting Frame: " + string(global.lighting_frame))
     draw_text(20, 120, "Lighting Redraw: " + string(global.light_redraw))
     draw_text(20, 140, "Graphics Level: " + global.selected_lighting_graphics_level)
+    draw_text(20, 160, "Instances: " + string(instance_count))
+    var gc = gc_get_stats()
+    draw_text(20, 180, "GC objects: " + string(gc.objects_touched));
 }

@@ -1,5 +1,7 @@
 global.volume = 3;
 
+loader_init();
+
 tile_size = 16;
 room_chunk_size = 16;
 global.room_chunk_size_pixels = tile_size*room_chunk_size;
@@ -53,8 +55,6 @@ global.controls_text = {
 global.controls_text.reset();
 layer_set_visible("ControlsUILayer", true);
 layer_set_visible("TabletUILayer", true);
-
-instance_create_layer(0, 0, "Tiles_Wall_Edge", obj_wall_outliner);
 
 _target_music_gain = global.volume * .1;
 _music_gain = 0; // start at 0, then fade in (in Step)
