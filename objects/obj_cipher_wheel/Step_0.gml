@@ -7,7 +7,7 @@ if (is_open) {
     var _dir = keyboard_check(ord("A")) - keyboard_check(ord("D"));
 
     if (_dir != 0) {
-        audio_play_sound(snd_metal_scrape_long, 1, false, random_range(0.2, 0.3), random_range(0, 0.5), _dir == 1 ? random_range(1.47, 1.5) : random_range(1.43, 1.47));
+        audio_play_sound(snd_metal_scrape_long, 1, false, random_range(0.2, 0.3), random_range(0.2, 0.5), _dir == 1 ? random_range(1.47, 1.5) : random_range(1.43, 1.47));
         if (key_hold_timer == 0) {
             // First press
             target_angle += _dir * angle_step;

@@ -19,7 +19,7 @@ target_angle  = 0;
 
 key_hold_timer = 0;
 key_initial_delay = 18; // Frames before repeating starts
-key_repeat_rate   = 5;  // Frames between each step while held
+key_repeat_rate   = 10;  // Frames between each step while held
 
 function currentShift() {
     var _steps = round(target_angle / angle_step);
