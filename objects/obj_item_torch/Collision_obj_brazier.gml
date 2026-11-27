@@ -1,5 +1,5 @@
 if not paused {
-    if (light.radius < light.base_radius)
+    if (light.radius < light.base_radius - 5)
     {
         if (!relighting)
         {
@@ -10,11 +10,8 @@ if not paused {
             part_system_position(_sparks, x, y-7);
         }
         
-        light.reLight();
     }
-    else
-    {
-        light.radius = light.base_radius + 5;
-        relighting = false;
-    }
+    else relighting = false;
+    
+    light.relight();
 }

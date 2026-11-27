@@ -1,6 +1,6 @@
 if (other.light.radius > 0)
 {
-    if (light.radius < light.base_radius)
+    if (light.radius < light.base_radius - 5)
     {
         if (!relighting)
         {
@@ -10,12 +10,8 @@ if (other.light.radius > 0)
             var _sparks = part_system_create(par_flame_torch_relight);
             part_system_position(_sparks, x, y-7);
         }
-        
-        light.reLight();
     }
-    else
-    {
-        light.radius = light.base_radius + 5;
-        relighting = false;
-    }
+    else relighting = false;
+    
+    light.relight();
 }
