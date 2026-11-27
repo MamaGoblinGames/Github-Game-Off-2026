@@ -15,6 +15,9 @@ if not surface_exists(global.lighting_surface)
         surface_height
     )
 
+// Update lighting buffer
+buffer_get_surface(global.lighting_buffer, global.lighting_surface, 0)
+
 shader_set(shd_add_color) // Shader for base shadow color
 gpu_set_tex_filter(global.soft_shadows) // Linear interp
 shader_set_uniform_f(ShadowColour, // Shadow color for shader

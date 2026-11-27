@@ -91,6 +91,20 @@ function get_point_light_level(_x, _y, _casters = global.shadow_casters) {
     return clamp(_total, 0, 1);
 }
 
+function get_light_level(_x, _y) {
+    if not buffer_exists(global.lighting_buffer) return 0;
+    var cam = view_camera[0]
+    var cam_x = camera_get_view_x(cam)
+    var cam_y = camera_get_view_y(cam)
+    var sx = _x - cam_x
+    var sy = (_y - cam_y) * surface_get_width(global.lighting_surface)
+    return buffer_peek(global.lighting_buffer, (sx + sy) * 4 * global.shadow_res_scale, buffer_u32)
+}
+
+function is_lit(_x, _y) {
+    return get_light_level(_x, _y) > 0
+}
+
 /*
 function get_point_light_level(_x, _y) {
     if surface_exists(global.lighting_surface) return surface_getpixel(global.lighting_surface, _x, _y)

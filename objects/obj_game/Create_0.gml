@@ -131,6 +131,7 @@ global.soft_shadows = false
 var surface_width = ceil(camera_get_view_width(view_camera[0])*global.shadow_res_scale)
 var surface_height = ceil(camera_get_view_height(view_camera[0])*global.shadow_res_scale)
 global.lighting_surface = surface_create(surface_width, surface_height)
+global.lighting_buffer = buffer_create(surface_width * surface_height * 4 * global.shadow_res_scale, buffer_fixed, 1)
 
 shadow_colors = [
     {r:0.5, g:0.0, b:0.1, a:1.0},   // Brighter red-maroon
