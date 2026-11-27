@@ -26,7 +26,7 @@
           -16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,
           -16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,
           -16,0,-5184,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"til_generic","path":"tilesets/til_generic/til_generic.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+        ],"TileDataFormat":1,},"tilesetId":{"name":"til_generic","path":"tilesets/til_generic/til_generic.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Lighting","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":false,"layers":[],"name":"Tiles_Lighting","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":80,"SerialiseWidth":80,"TileCompressedData":[
           -80,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,
           -16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,-16,0,-64,-2147483648,
