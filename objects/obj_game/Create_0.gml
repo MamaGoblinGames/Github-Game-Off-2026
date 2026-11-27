@@ -39,7 +39,7 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
 global.controls_text = {
-    _standard_text: "[wasd] move  |  [e] pick up / place  |  [q] drop  |  [r] inspect  |  [m] map  |  [c] cipher wheel",
+    _standard_text: "[wasd] move  |  [e] pick / place  |  [q] drop  |  [r] inspect  |  [m] map  |  [c] cipher wheel  |  [shft] hide torch",
     _get_text_id: function () { // function instead of storing the value directly in case it changes
         return layer_text_get_id("ControlsUILayer", "ControlsHelpUI");
     },
