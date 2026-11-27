@@ -15,7 +15,10 @@
     "name":"Items",
     "path":"folders/Player/Items.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_pausable_parent",
+    "path":"objects/obj_pausable_parent/obj_pausable_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
