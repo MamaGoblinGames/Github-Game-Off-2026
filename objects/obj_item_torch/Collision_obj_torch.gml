@@ -4,7 +4,7 @@ if (other.light.radius > 0)
     {
         if (!relighting)
         {
-            audio_play_sound(snd_torch_ignite, 1, false, global.volume, 0.5, 1.4);
+            audio_play_sound(snd_torch_ignite, 1, false, .3 * global.volume, 0.5, 1.4);
             relighting = true;
             
             var _sparks = part_system_create(par_flame_torch_relight);

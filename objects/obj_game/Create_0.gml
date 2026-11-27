@@ -1,4 +1,4 @@
-global.volume = 1;
+global.volume = 3;
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
