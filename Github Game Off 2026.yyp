@@ -200,6 +200,7 @@
     {"id":{"name":"spr_til_wall_top","path":"sprites/spr_til_wall_top/spr_til_wall_top.yy",},},
     {"id":{"name":"spr_torch_wall_left","path":"sprites/spr_torch_wall_left/spr_torch_wall_left.yy",},},
     {"id":{"name":"spr_torch_wall_right","path":"sprites/spr_torch_wall_right/spr_torch_wall_right.yy",},},
+    {"id":{"name":"spr_wall_edge","path":"sprites/spr_wall_edge/spr_wall_edge.yy",},},
     {"id":{"name":"til_deco","path":"tilesets/til_deco/til_deco.yy",},},
     {"id":{"name":"til_generic","path":"tilesets/til_generic/til_generic.yy",},},
     {"id":{"name":"til_interact","path":"tilesets/til_interact/til_interact.yy",},},
