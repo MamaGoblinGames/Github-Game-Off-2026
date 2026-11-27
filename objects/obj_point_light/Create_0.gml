@@ -31,7 +31,8 @@ shown = true;
 // Store original values
 base_burnout_rate = burnout_rate
 base_radius = radius
-function reLight(){
+function relight() {
     burnout_rate = base_burnout_rate
-    radius += 5
+    radius = min(radius + 5, base_radius)
+    shadow_dirty = true
 }

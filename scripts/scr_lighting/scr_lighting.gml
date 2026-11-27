@@ -70,12 +70,13 @@ function SignTest() {
     return ((_Bx - _Ax) * (_Ly - _Ay) - (_By - _Ay) * (_Lx - _Ax));
 }
 
-function get_point_light_level(_x, _y) {
+function get_point_light_level(_x, _y, _casters = global.shadow_casters) {
     var _total = 0;
-    var _casters = global.shadow_casters;
     
     with (obj_point_light) {
+        if (!stops_walls) continue;
         if (radius <= 0) continue;
+        if (!shown) continue;
 
         var _dist = point_distance(_x, _y, x, y);
         if (_dist >= radius) continue;

@@ -1,20 +1,3 @@
-// Toggle open/closed
-if (keyboard_check_pressed(ord("C"))) {
-    is_open = !is_open;
-    if (is_open) {
-        obj_game.pause_all();
-        global.controls_text.set("[a] rotate left  |  [d] rotate right  |  [c] close");
-        audio_stop_sound(snd_cipher_close);
-        audio_play_sound(snd_cipher_open, 1, false, random_range(0.9, 1), random_range(0, 0.1), random_range(0.95, 1.05));
-    }
-    else {
-        obj_game.unpause_all();
-        global.controls_text.reset();
-        audio_stop_sound(snd_cipher_open);
-        audio_play_sound(snd_cipher_close, 1, false, random_range(0.9, 1), random_range(0, 0.1), random_range(0.95, 1.05));
-    }
-}
-
 // Smoothly slide up or down
 var _target_y = is_open ? cy_shown : cy_hidden;
 cy = lerp(cy, _target_y, 0.2); // Increase for faster snap, decrease for slower slide

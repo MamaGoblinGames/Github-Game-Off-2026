@@ -87,6 +87,7 @@
     {"id":{"name":"pth_light_loop_1","path":"paths/pth_light_loop_1/pth_light_loop_1.yy",},},
     {"id":{"name":"pth_light_loop_2","path":"paths/pth_light_loop_2/pth_light_loop_2.yy",},},
     {"id":{"name":"pth_light_loop_3","path":"paths/pth_light_loop_3/pth_light_loop_3.yy",},},
+    {"id":{"name":"rm_centre","path":"rooms/rm_centre/rm_centre.yy",},},
     {"id":{"name":"rm_dynamic_floor","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},},
     {"id":{"name":"rm_E","path":"rooms/rm_E/rm_E.yy",},},
     {"id":{"name":"rm_ES","path":"rooms/rm_ES/rm_ES.yy",},},
@@ -233,6 +234,7 @@
     {"roomId":{"name":"rm_NSW","path":"rooms/rm_NSW/rm_NSW.yy",},},
     {"roomId":{"name":"rm_SW","path":"rooms/rm_SW/rm_SW.yy",},},
     {"roomId":{"name":"rm_none","path":"rooms/rm_none/rm_none.yy",},},
+    {"roomId":{"name":"rm_centre","path":"rooms/rm_centre/rm_centre.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

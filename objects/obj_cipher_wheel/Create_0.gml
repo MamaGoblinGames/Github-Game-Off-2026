@@ -1,3 +1,5 @@
+event_inherited()
+
 wheel_scale = 3.5;
 is_open = false;
 cx = display_get_gui_width() * 0.5;

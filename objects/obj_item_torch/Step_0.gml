@@ -25,9 +25,11 @@ if (!paused) {
         light.y = y - 7;
     }
     
-    part_system_position(flame, x, y - 7);
-    part_system_depth(flame, obj_player.depth + global.facing);
-    
-    // Scale flame with burnout
-    part_system_colour(flame, c_white, light.radius / light.base_radius);
+    if part_system_exists(flame) {
+        part_system_position(flame, x, y - 7);
+        part_system_depth(flame, obj_player.depth + global.facing);
+        
+        // Scale flame with burnout
+        part_system_colour(flame, c_white, light.radius / light.base_radius);
+    }
 }

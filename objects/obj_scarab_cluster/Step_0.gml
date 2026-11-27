@@ -37,7 +37,7 @@ if (!triggered) {
 
         // Swap idle loop for the scatter sound
         audio_stop_sound(idle_snd);
-        scatter_snd = audio_play_sound_on(emitter, snd_skitter_away, false, 10, 1.25, random_range(0, 0.5), random_range(0.9, 1.1));
+        scatter_snd = audio_play_sound_on(emitter, snd_skitter_away, false, 10, 1.25*global.volume, random_range(0, 0.5), random_range(0.9, 1.1));
 
         scattered = true;
         visible   = false; // Stop drawing the idle bugs

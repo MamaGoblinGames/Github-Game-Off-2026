@@ -1,3 +1,5 @@
+if paused return;
+
 // inspect first item, but only if nothing is currently highlighted
 var _noneHighlighted = true;
 for (var i = 0; i < array_length(_interactable_objects); i++) {

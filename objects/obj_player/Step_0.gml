@@ -13,8 +13,8 @@ var _vy = 0;
 
 var dist = sqrt(power(_xinput, 2) + power(_yinput, 2));
 if dist != 0 {
-    _vx = _xinput / dist * move_speed;
-    _vy = _yinput / dist * move_speed;
+    _vx = _xinput / dist * MOVE_SPEED;
+    _vy = _yinput / dist * MOVE_SPEED;
     
     // Move and collide against the tilemap
     move_and_collide(_vx, _vy, _colliders);
@@ -55,7 +55,7 @@ if (!is_idle && !audio_is_playing(footstep_snd)) {
         _idx = (_idx + 1) % array_length(footstep_sounds);
     }
     last_footstep = _idx;
-    footstep_snd = audio_play_sound(footstep_sounds[_idx], 5, false, 1.25, 0.1, random_range(0.95, 1.05));
+    footstep_snd = audio_play_sound(footstep_sounds[_idx], 5, false, 1.3 *global.volume, 0.1, random_range(0.95, 1.05));
 }
 
 /* --- item interactions --- */

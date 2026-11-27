@@ -1,3 +1,4 @@
+global.volume = 3;
 
 tile_size = 16;
 room_chunk_size = 16;
@@ -54,7 +55,7 @@ layer_set_visible("TabletUILayer", true);
 
 instance_create_layer(0, 0, "Tiles_Wall_Edge", obj_wall_outliner);
 
-_target_music_gain = 0.25;
+_target_music_gain = global.volume * .1;
 _music_gain = 0; // start at 0, then fade in (in Step)
 _music_fade_time_seconds = 10;
 _music = audio_play_sound(snd_music_1, 1, true, _music_gain);
@@ -98,6 +99,7 @@ function set_lighting_graphics_level(level) {
 
 #macro LIGHT_SHADER shd_light_smooth
 #macro SHADOW_RANGE_MULT 7.6
+#macro SLIDER_SHADOW_MULT 1.6
 
 global.light_redraw = true
 global.walls_changed = false
