@@ -54,11 +54,11 @@
     {"name":"inst_57171626","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_59459611","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_1F43B5EA","path":"rooms/rm_floor1/rm_floor1.yy",},
-    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_6BE2075B","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_170B20F7","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_66EF2DD9","path":"rooms/rm_floor1/rm_floor1.yy",},
     {"name":"inst_37FC61A3","path":"rooms/rm_floor1/rm_floor1.yy",},
+    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

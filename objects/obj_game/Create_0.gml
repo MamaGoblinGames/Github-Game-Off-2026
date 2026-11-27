@@ -1,4 +1,39 @@
 
+tile_size = 16;
+room_chunk_size = 16;
+global.room_chunk_size_pixels = tile_size*room_chunk_size;
+//maze_width = 2;
+maze_width = floor(room_width/tile_size/room_chunk_size);
+//maze_height = 2;
+maze_height = floor((room_height/tile_size/room_chunk_size));
+global.maze_center_chunk = {
+    xPos: floor(maze_width/2),
+    yPos: floor(maze_height/2),
+    xPixels: floor(maze_width/2) * global.room_chunk_size_pixels,
+    yPixels: floor(maze_height/2) * global.room_chunk_size_pixels,
+};
+
+show_debug_message($"tile_size={tile_size}; room_chunk_size={room_chunk_size}; room_width={room_width}; room_height={room_height}; maze_width={maze_width}; maze_height={maze_height}");
+
+/* Maze generation */
+if (asset_has_tags(room, "dynamic-maze", asset_room)) {
+    var maze = ds_grid_create(maze_width, maze_height);
+    ds_grid_clear(maze, 0);
+    
+    var maze_fixed_rooms = ds_grid_create(maze_width, maze_height);
+    ds_grid_clear(maze, 0);
+    
+    maze[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = NORTH | SOUTH | EAST | WEST;
+    maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_NESW;
+    
+    generate_with_graph(maze);
+    put_maze_to_room_chunks(maze, maze_fixed_rooms); 
+    ds_grid_destroy(maze);
+    ds_grid_destroy(maze_fixed_rooms);
+    obj_player.x = global.maze_center_chunk.xPixels + tile_size*3;
+    obj_player.y = global.maze_center_chunk.yPixels + tile_size*3;
+}
+
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
 global.controls_text = {
@@ -151,23 +186,6 @@ part_type_direction(global.pt_bug, 0, 359, 0, 14);
 part_type_orientation(global.pt_bug, 0, 0, 0, 0, true);
 part_type_alpha3(global.pt_bug, 1, 1, 0);
 part_type_life(global.pt_bug, 35, 55);
-
-
-tile_size = 16;
-room_chunk_size = 16;
-maze_width = floor(room_width/tile_size/room_chunk_size);
-maze_height = floor((room_height/tile_size/room_chunk_size));
-
-show_debug_message($"tile_size={tile_size}; room_chunk_size={room_chunk_size}; room_width={room_width}; room_height={room_height}; maze_width={maze_width}; maze_height={maze_height}");
-
-/* Maze generation */
-//var start_time = get_timer()
-//var new_maze = GenerateMaze(maze_width, maze_height)
-//debug_print_grid(new_maze);
-//put_maze_to_tiles(new_maze, layer_tilemap_get_id("Tiles_Lighting"))
-//ds_grid_destroy(new_maze)
-//var end_time = get_timer()
-//show_debug_message(end_time - start_time)
 
 /* debugging */
 if debug_mode {
