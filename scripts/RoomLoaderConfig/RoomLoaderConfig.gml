@@ -24,14 +24,14 @@
 // If no matching layer exists, a new one will be created.
 // 
 // If false: a new layer is always created, even if a layer with the same name already exists.
-#macro ROOMLOADER_MERGE_LAYERS false
+#macro ROOMLOADER_MERGE_LAYERS true
 
 // Whether loaded tilemaps should be merged into existing tilemaps (true) or not (false).
 // • This triggers if an existing tilemap is present on a layer with the same name as the loaded layer.
 // • Merging is only possible if both tilemaps use the same tileset.
 // • When Loading full rooms via RoomLoader.Load(), ROOMLOADER_MERGE_LAYERS must be set to true for this to work.
 // • The existing tilemap will be repositioned and resized to fit the loaded tilemap.
-#macro ROOMLOADER_MERGE_TILEMAPS false
+#macro ROOMLOADER_MERGE_TILEMAPS true
 
 // If true, RoomLoader.Load() returns a RoomLoaderPayload instance containing the IDs of all loaded layers and their elements.
 // If false, no IDs are collected or returned, improving Loading performance.
