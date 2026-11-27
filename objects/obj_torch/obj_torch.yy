@@ -15,8 +15,8 @@
     "path":"folders/Torches+.yy",
   },
   "parentObjectId":{
-    "name":"obj_pausable_parent",
-    "path":"objects/obj_pausable_parent/obj_pausable_parent.yy",
+    "name":"obj_interactable",
+    "path":"objects/obj_interactable/obj_interactable.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
@@ -42,5 +42,5 @@
     "path":"sprites/spr_torch_wall_left/spr_torch_wall_left.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

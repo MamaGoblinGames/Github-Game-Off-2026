@@ -19,6 +19,7 @@ repeat (bug_count) {
 }
 
 emitter = audio_emitter_create();
+audio_falloff_set_model(audio_falloff_linear_distance)
 audio_emitter_falloff(emitter, 64, 240, 1);
 audio_emitter_position(emitter, x, y, 0);
 idle_snd = audio_play_sound_on(emitter, snd_skitter, true, 4, 0.5 *global.volume, 0, random_range(0.9, 1.1));
