@@ -4,7 +4,7 @@ if (other.light.radius > 0 and not paused)
     {
         if (!relighting and other.light.radius >= other.light.base_radius - 5)
         {
-            audio_play_sound(snd_torch_ignite, 1, false, 0.25, 0.5, 1.4); 
+            audio_play_sound(snd_torch_ignite, 1, false, 0.25*global.volume, 0.5, 1.4); 
             relighting = true;
         }
         

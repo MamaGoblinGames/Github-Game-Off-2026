@@ -21,5 +21,5 @@ repeat (bug_count) {
 emitter = audio_emitter_create();
 audio_emitter_falloff(emitter, 64, 240, 1);
 audio_emitter_position(emitter, x, y, 0);
-idle_snd = audio_play_sound_on(emitter, snd_skitter, true, 5, 0.5, 0, random_range(0.9, 1.1));
+idle_snd = audio_play_sound_on(emitter, snd_skitter, true, 5, 0.5 *global.volume, 0, random_range(0.9, 1.1));
 scatter_snd = -1;

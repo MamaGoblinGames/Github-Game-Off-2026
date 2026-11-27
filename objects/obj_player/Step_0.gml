@@ -55,7 +55,7 @@ if (!is_idle && !audio_is_playing(footstep_snd)) {
         _idx = (_idx + 1) % array_length(footstep_sounds);
     }
     last_footstep = _idx;
-    footstep_snd = audio_play_sound(footstep_sounds[_idx], 5, false, 1.25, 0.1, random_range(0.95, 1.05));
+    footstep_snd = audio_play_sound(footstep_sounds[_idx], 5, false, 1.25 *global.volume, 0.1, random_range(0.95, 1.05));
 }
 
 /* --- item interactions --- */

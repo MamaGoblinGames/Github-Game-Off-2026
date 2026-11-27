@@ -1,3 +1,4 @@
+global.volume = 1;
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
@@ -19,7 +20,7 @@ layer_set_visible("TabletUILayer", true);
 
 instance_create_layer(0, 0, "Tiles_Wall_Edge", obj_wall_outliner);
 
-_target_music_gain = 0.25;
+_target_music_gain = global.volume * .1;
 _music_gain = 0; // start at 0, then fade in (in Step)
 _music_fade_time_seconds = 10;
 _music = audio_play_sound(snd_music_1, 1, true, _music_gain);

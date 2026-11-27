@@ -40,14 +40,14 @@ function inspect() {
 function pickUp() {
     if (canPickup()) {
         _status = "picked up";
-        audio_play_sound(snd_tablet_pickup, 0.2, false, random_range(0.9, 1), 0.2, random_range(0.9, 1));
+        audio_play_sound(snd_tablet_pickup, 0.2, false, random_range(0.9, 1)*global.volume, 0.2, random_range(0.9, 1));
     }
 }
 
 function putDown() {
     if (_status == "picked up") {
         _status = "on ground";
-        audio_play_sound(snd_tablet_pickup, 0.2, false, random_range(0.25, 0.35), 0.25, random_range(0.7, 0.8));
+        audio_play_sound(snd_tablet_pickup, 0.2, false, random_range(0.25, 0.35)*global.volume, 0.25, random_range(0.7, 0.8));
         inventoryPos = -1;
     }
 }
@@ -55,6 +55,6 @@ function putDown() {
 function place(holder) {
     if (_status == "picked up") {
         _status = "placed";
-        audio_play_sound(snd_tablet_place, 0.2, false, random_range(0.9, 1), 0, random_range(0.8, 0.9));
+        audio_play_sound(snd_tablet_place, 0.2, false, random_range(0.9, 1)*global.volume, 0, random_range(0.8, 0.9));
     }
 }

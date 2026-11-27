@@ -12,6 +12,5 @@ light.radius = 0;
 light.do_burnout = true;
 light.burnout_rate_rate = 0.0002;
 light.image_blend = make_colour_rgb(255, 201, 133);
-relighting = false
-//light.cast_shadows = false;
+relighting = false;
 
