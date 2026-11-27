@@ -64,7 +64,7 @@ function set_lighting_graphics_level(level) {
 
 #macro LIGHT_SHADER shd_light_smooth
 #macro SHADOW_RANGE_MULT 7.6
-#macro SLIDER_SHADOW_MULT 1.5
+#macro SLIDER_SHADOW_MULT 1.6
 
 global.light_redraw = true
 global.walls_changed = false

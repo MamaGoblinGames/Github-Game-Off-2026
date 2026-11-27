@@ -31,23 +31,7 @@ if (!lit && !settled)
         vy *= -1;
         settled = true;
     }
-        
 }
-
-//if (dx != 0 || dy != 0 && !_moving) { // starting to move
-    //_moving = true;
-    //if (_playing_sound == noone && _moving_sound != noone) {
-        //// play the scraping sound
-        //_playing_sound = audio_play_sound(_moving_sound, 100, true, 3, 0, 0.7);
-    //}
-//}
-//else if (dx == 0 && dy == 0 && _moving) { // stopped moving
-    //_moving = false;
-    //if (_playing_sound != noone) {
-        //audio_stop_sound(_playing_sound);
-        //_playing_sound = noone;
-    //}
-//}
 
 with (obj_player)
 {
