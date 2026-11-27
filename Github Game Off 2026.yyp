@@ -212,8 +212,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"roomId":{"name":"rm_dynamic_floor","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},},
+    {"roomId":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"roomId":{"name":"rm_maze_test","path":"rooms/rm_maze_test/rm_maze_test.yy",},},
     {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"roomId":{"name":"rm_parent","path":"rooms/rm_parent/rm_parent.yy",},},

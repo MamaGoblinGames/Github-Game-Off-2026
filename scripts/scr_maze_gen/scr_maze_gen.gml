@@ -336,7 +336,7 @@ function put_maze_to_room_chunks(maze, fixed_rooms) {
             var val = maze[# _x, _y];
             var chunk = fixed_rooms[# _x, _y];
             var _i = val + 1;
-            if (!chunk) { // pick a random room of the right type
+            if (chunk == noone) { // pick a random room of the right type
                 var chunk_candidates = global.chunk_options[_i];
                 var chunk_candidates_length = array_length(chunk_candidates);
                 var random_chunk_i = irandom_range(0,chunk_candidates_length-1);

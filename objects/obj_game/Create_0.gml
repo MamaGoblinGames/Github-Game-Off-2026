@@ -18,21 +18,22 @@ show_debug_message($"tile_size={tile_size}; room_chunk_size={room_chunk_size}; r
 
 /* Maze generation */
 if (asset_has_tags(room, "dynamic-maze", asset_room)) {
+    show_debug_message("[MAZE GEN] generating maze");
     var maze = ds_grid_create(maze_width, maze_height);
     ds_grid_clear(maze, 0);
     
     var maze_fixed_rooms = ds_grid_create(maze_width, maze_height);
-    ds_grid_clear(maze, 0);
+    ds_grid_clear(maze_fixed_rooms, noone);
     
     maze[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = NORTH | SOUTH | EAST | WEST;
-    maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_NESW;
+    maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_centre;
     
     generate_with_graph(maze);
     put_maze_to_room_chunks(maze, maze_fixed_rooms); 
     ds_grid_destroy(maze);
     ds_grid_destroy(maze_fixed_rooms);
-    obj_player.x = global.maze_center_chunk.xPixels + tile_size*3;
-    obj_player.y = global.maze_center_chunk.yPixels + tile_size*3;
+    obj_player.x = global.maze_center_chunk.xPixels + tile_size*4;
+    obj_player.y = global.maze_center_chunk.yPixels + tile_size*4;
 }
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");

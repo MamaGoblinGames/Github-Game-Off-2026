@@ -113,5 +113,3 @@ var cam = view_get_camera(0)
 camera_set_view_pos(cam,
     lerp(camera_get_view_x(cam) + camera_get_view_width(cam)/2, x, CAMERA_SPEED_FACTOR) - camera_get_view_width(cam)/2,
     lerp(camera_get_view_y(cam) + camera_get_view_height(cam)/2, y, CAMERA_SPEED_FACTOR) - camera_get_view_height(cam)/2)
-
-show_debug_message($"room size: {room_width}x{room_height}");
