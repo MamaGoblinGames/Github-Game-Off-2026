@@ -9,8 +9,8 @@
   "name":"obj_wall_outliner",
   "overriddenProperties":[],
   "parent":{
-    "name":"Walls",
-    "path":"folders/Tiles/Walls.yy",
+    "name":"Util",
+    "path":"folders/Util.yy",
   },
   "parentObjectId":null,
   "persistent":false,
