@@ -21,6 +21,33 @@ var _new_w = base_w * current_zoom;
 var _new_h = base_h * current_zoom;
 camera_set_view_size(cam, _new_w, _new_h);
 
+cull_timer++;
+if (cull_timer >= cull_interval) {
+    cull_timer = 0;
+
+    var _cam = view_camera[0];
+    var _vx  = camera_get_view_x(_cam) - cull_padding;
+    var _vy  = camera_get_view_y(_cam) - cull_padding;
+    var _vw  = camera_get_view_width(_cam) + (cull_padding * 2);
+    var _vh  = camera_get_view_height(_cam) + (cull_padding * 2);
+
+    // 1. Deactivate everything except this controller ("true" = notme)
+    instance_deactivate_all(true);
+    // 2. Reactivate everything inside the padded camera view
+    instance_activate_region(_vx, _vy, _vw, _vh, true);
+    // 3. Reactivate essential managers/player even if outside the view
+    for (var i = 0; i < array_length(cull_always_active); i++) {
+        instance_activate_object(cull_always_active[i]);
+    }
+    
+    var _active = instance_count;
+    if (_active != cull_last_active) {
+        cull_last_active = _active;
+        var _culled = max(0, cull_total_instances - _active);
+        var _pct    = round((_culled / max(1, cull_total_instances)) * 100);
+    }
+}
+
 if (instance_exists(obj_player)) {
     // Find where the camera wants to be based on the player
     var _target_x = obj_player.x - (_new_w * 0.5);

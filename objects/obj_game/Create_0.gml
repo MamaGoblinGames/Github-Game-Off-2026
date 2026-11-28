@@ -29,6 +29,11 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_centre;
     
     generate_with_graph(maze);
+    
+    for (var i = 0; i < array_length(global.flattened_chunk_options); i++) {
+        RoomLoader.DataInit(global.flattened_chunk_options[i]);
+    }
+    
     put_maze_to_room_chunks(maze, maze_fixed_rooms); 
     ds_grid_destroy(maze);
     ds_grid_destroy(maze_fixed_rooms);
@@ -189,6 +194,15 @@ part_type_direction(global.pt_bug, 0, 359, 0, 14);
 part_type_orientation(global.pt_bug, 0, 0, 0, 0, true);
 part_type_alpha3(global.pt_bug, 1, 1, 0);
 part_type_life(global.pt_bug, 35, 55);
+
+/* Culling */
+cull_padding = 2*global.room_chunk_size_pixels; // extra pixels around the camera view
+cull_interval = 10; // run every X frames
+cull_timer = 0;
+cull_total_instances = instance_count;
+cull_last_active = -1;
+// objects that must stay active regardless of camera position
+cull_always_active = [obj_player, obj_cipher_wheel, obj_tablet_zoomed];
 
 /* debugging */
 if debug_mode {
