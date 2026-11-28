@@ -79,6 +79,7 @@
     {"id":{"name":"obj_tablet_zoomed","path":"objects/obj_tablet_zoomed/obj_tablet_zoomed.yy",},},
     {"id":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},},
     {"id":{"name":"obj_torch","path":"objects/obj_torch/obj_torch.yy",},},
+    {"id":{"name":"obj_wall_outliner_lines","path":"objects/obj_wall_outliner_lines/obj_wall_outliner_lines.yy",},},
     {"id":{"name":"obj_wall_outliner","path":"objects/obj_wall_outliner/obj_wall_outliner.yy",},},
     {"id":{"name":"par_flame_brazier","path":"particles/par_flame_brazier/par_flame_brazier.yy",},},
     {"id":{"name":"par_flame_torch_2","path":"particles/par_flame_torch_2/par_flame_torch_2.yy",},},
