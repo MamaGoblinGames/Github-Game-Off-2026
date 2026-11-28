@@ -29,6 +29,11 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_centre;
     
     generate_with_graph(maze);
+    
+    for (var i = 0; i < array_length(global.flattened_chunk_options); i++) {
+        RoomLoader.DataInit(global.flattened_chunk_options[i]);
+    }
+    
     put_maze_to_room_chunks(maze, maze_fixed_rooms); 
     ds_grid_destroy(maze);
     ds_grid_destroy(maze_fixed_rooms);

@@ -330,7 +330,10 @@ global.chunk_tag_to_type = {
     "chunk-nesw": NORTH | EAST | SOUTH | WEST,
 };
 
+global.flattened_chunk_options = script_execute_ext(array_concat, chunk_options);
+
 function put_maze_to_room_chunks(maze, fixed_rooms) {
+    RoomLoader.LayerBlacklistSet(["Background"]);
     for (var _x = 0; _x < ds_grid_width(maze); _x++) {
         for (var _y = 0; _y < ds_grid_height(maze); _y++) {
             var val = maze[# _x, _y];
@@ -342,7 +345,6 @@ function put_maze_to_room_chunks(maze, fixed_rooms) {
                 var random_chunk_i = irandom_range(0,chunk_candidates_length-1);
                 chunk = chunk_candidates[random_chunk_i];
             }
-            RoomLoader.DataInit(chunk);
             var _chunk_x = _x*global.room_chunk_size_pixels;
             var _chunk_y = _y*global.room_chunk_size_pixels;
             RoomLoader.TopLeft().Load(chunk, _chunk_x, _chunk_y);
