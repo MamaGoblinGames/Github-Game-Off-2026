@@ -108,6 +108,7 @@
     {"id":{"name":"rm_NW","path":"rooms/rm_NW/rm_NW.yy",},},
     {"id":{"name":"rm_parent","path":"rooms/rm_parent/rm_parent.yy",},},
     {"id":{"name":"rm_S","path":"rooms/rm_S/rm_S.yy",},},
+    {"id":{"name":"rm_shrine","path":"rooms/rm_shrine/rm_shrine.yy",},},
     {"id":{"name":"rm_SW","path":"rooms/rm_SW/rm_SW.yy",},},
     {"id":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"id":{"name":"rm_W","path":"rooms/rm_W/rm_W.yy",},},
@@ -239,6 +240,7 @@
     {"roomId":{"name":"rm_SW","path":"rooms/rm_SW/rm_SW.yy",},},
     {"roomId":{"name":"rm_none","path":"rooms/rm_none/rm_none.yy",},},
     {"roomId":{"name":"rm_centre","path":"rooms/rm_centre/rm_centre.yy",},},
+    {"roomId":{"name":"rm_shrine","path":"rooms/rm_shrine/rm_shrine.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

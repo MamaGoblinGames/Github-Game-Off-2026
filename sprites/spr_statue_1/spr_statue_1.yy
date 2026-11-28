@@ -64,7 +64,7 @@
     },
     "name":"spr_statue_1",
     "playback":1,
-    "playbackSpeed":0.2,
+    "playbackSpeed":0.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",

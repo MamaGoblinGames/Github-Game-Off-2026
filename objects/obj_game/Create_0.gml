@@ -28,6 +28,12 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     maze[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = NORTH | SOUTH | EAST | WEST;
     maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_centre;
     
+    // shrine 1
+    var shrine1_x = 0;
+    var shrine1_y = 0;
+    maze[# 0, 0] = SOUTH | EAST;
+    maze_fixed_rooms[# 0, 0] = rm_shrine;
+    
     generate_with_graph(maze);
     
     for (var i = 0; i < array_length(global.flattened_chunk_options); i++) {

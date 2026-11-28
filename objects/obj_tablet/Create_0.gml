@@ -28,8 +28,11 @@ function chooseRandomGlyph() {
 }
 
 _zoomed_sprite = spr_tablet_zoomed;
-image_index = chooseRandomGlyph();
-glyph_index = image_index;
+
+if (glyph_index < 0) {
+    image_index = chooseRandomGlyph();
+    glyph_index = image_index;
+}
 type = "glyph";
 
 function canInteract() {
