@@ -21,4 +21,9 @@ if debug_mode {
     draw_text(20, 100, "Lighting Frame: " + string(global.lighting_frame))
     draw_text(20, 120, "Lighting Redraw: " + string(global.light_redraw))
     draw_text(20, 140, "Graphics Level: " + global.selected_lighting_graphics_level)
+    
+    var _active = instance_count;
+    var _culled = max(0, cull_total_instances - _active);
+    var _pct    = round((_culled / max(1, cull_total_instances)) * 100);
+    draw_text(20, 180, $"Active: {_active}/{cull_total_instances} | Culled: {_pct}%");
 }
