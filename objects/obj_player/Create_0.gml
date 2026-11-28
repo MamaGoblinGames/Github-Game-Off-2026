@@ -19,9 +19,10 @@ _inventory = {
 }
 
 function _reindexTabletInventory() {
-    array_foreach(_inventory.tablets, function(_tablet, index) {
-        _tablet.inventoryPos = index;
-    });
+    var _tablets = _inventory.tablets
+    for (var i = 0; i < array_length(_tablets); i++) {
+        _tablets[i].inventoryPos = i
+    }
 }
 
 function addTabletToInventory(tablet_inst) {

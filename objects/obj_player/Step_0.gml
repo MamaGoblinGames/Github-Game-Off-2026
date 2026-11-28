@@ -71,6 +71,7 @@ var _shortest_dist = _interact_range;
 with (obj_interactable) {
     // Reset all interactable items
     is_highlighted = false;
+    if (abs(x - other.x) > _interact_range or abs(y - other.y) > _interact_range) continue;
 
     // Skip any item that can't be picked up
     if (!canInteract()) continue;
@@ -111,5 +112,5 @@ if instance_exists(ambient_light) {
 // Move camera
 var cam = view_get_camera(0)
 camera_set_view_pos(cam,
-    lerp(camera_get_view_x(cam) + camera_get_view_width(cam)/2, x, CAMERA_SPEED_FACTOR) - camera_get_view_width(cam)/2,
-    lerp(camera_get_view_y(cam) + camera_get_view_height(cam)/2, y, CAMERA_SPEED_FACTOR) - camera_get_view_height(cam)/2)
+    round(lerp(camera_get_view_x(cam) + camera_get_view_width(cam)/2, x, CAMERA_SPEED_FACTOR) - camera_get_view_width(cam)/2),
+    round(lerp(camera_get_view_y(cam) + camera_get_view_height(cam)/2, y, CAMERA_SPEED_FACTOR) - camera_get_view_height(cam)/2))

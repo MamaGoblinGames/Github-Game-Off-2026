@@ -55,6 +55,9 @@ function _place() {
         var _sand = part_system_create(par_sand_small); 
         part_system_position(_sand, x, y);
         part_system_layer(_sand,"Instances_Lit")
+        call_later(2, time_source_units_seconds, method({ ps: _sand }, function() {
+            if (part_system_exists(ps)) part_system_destroy(ps);
+        }));
         
         _tablet = tablet;
         if (_checkSolve()) {
