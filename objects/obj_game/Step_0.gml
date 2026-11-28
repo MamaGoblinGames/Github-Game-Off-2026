@@ -45,7 +45,6 @@ if (cull_timer >= cull_interval) {
         cull_last_active = _active;
         var _culled = max(0, cull_total_instances - _active);
         var _pct    = round((_culled / max(1, cull_total_instances)) * 100);
-        show_debug_message($"[CULL] Active: {_active} / {cull_total_instances} | Culled: {_culled} ({_pct}%) | FPS: {fps} (Real: {round(fps_real)})");
     }
 }
 

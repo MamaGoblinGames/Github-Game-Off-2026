@@ -196,17 +196,13 @@ part_type_alpha3(global.pt_bug, 1, 1, 0);
 part_type_life(global.pt_bug, 35, 55);
 
 /* Culling */
-cull_padding  = 256; // rxtra pixels around the camera view
-cull_interval = 10;  // run every X frames
-cull_timer    = 0;
+cull_padding = 2*global.room_chunk_size_pixels; // extra pixels around the camera view
+cull_interval = 10; // run every X frames
+cull_timer = 0;
 cull_total_instances = instance_count;
-cull_last_active     = -1;
+cull_last_active = -1;
 // objects that must stay active regardless of camera position
-cull_always_active = [
-    obj_player,
-    obj_cipher_wheel,
-    obj_tablet_zoomed
-];
+cull_always_active = [obj_player, obj_cipher_wheel, obj_tablet_zoomed];
 
 /* debugging */
 if debug_mode {
