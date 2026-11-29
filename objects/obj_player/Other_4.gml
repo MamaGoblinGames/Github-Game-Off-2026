@@ -19,3 +19,11 @@ _inventory.tablets = array_create(0)
 
 ambient_light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light, {
     radius:14, image_blend:make_colour_rgb(102, 102, 102), waver_noise:0, waver_amplitude:0, stops_walls:false})
+
+// Add vignette layer for later
+vignette = fx_create("_filter_vignette")
+vignette_layer = layer_create(-1000, "Vignette")
+v_params = fx_get_parameters(vignette)
+v_params.g_VignetteEdges = [1.2, 1.2]
+fx_set_parameters(vignette, v_params)
+layer_set_fx(vignette_layer, vignette)

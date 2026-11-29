@@ -126,13 +126,11 @@ with (obj_wall_outliner_lines) {
 
 // Update evil bugs of doom
 var bug_level = get_point_light_level(x, y) - 0.1
-if bug_level > 0.2 {
+if bug_level > 0.1 {
     if global.bug_anger > 20 audio_play_sound(snd_skitter_away, 10, false, 1.25*global.volume)
-    global.bug_anger = min(global.bug_anger, 10)
+    global.bug_anger -= 2
 }
 global.bug_anger = clamp(global.bug_anger - bug_level/2, 0, 100)
-show_debug_message(string("Bug anger: {0}", global.bug_anger))
-show_debug_message(string("Bug light level: {0}", bug_level))
 if not audio_is_playing(snd_skitter_player) {
     audio_play_sound(snd_skitter_player, 5, false, global.bug_anger * global.volume / 100)
 }
@@ -170,6 +168,9 @@ else if global.bug_anger > 20 {
     else {
         bug_timer++
     }
+    v_params.g_VignetteEdges = [1.4 - global.bug_anger/40, 1.4 - global.bug_anger/100]
+    fx_set_parameters(vignette, v_params)
+    layer_set_fx(vignette_layer, vignette)
 }
 else {
     part_system_depth(global.ps_bugs, layer_get_depth("Tiles_Ground") - 1)
