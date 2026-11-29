@@ -9,7 +9,7 @@ function WallEdge(_l, _t, _r, _b) constructor {
 }
 
 function draw_edge(edge) {
-    //draw_sprite_stretched(spr_wall_edge, -1, edge.l, edge.t, edge.r - edge.l, edge.b - edge.t)
+    draw_sprite_stretched(spr_wall_edge, -1, edge.l, edge.t, edge.r - edge.l, edge.b - edge.t)
 }
 
 function build_wall_borders(_layer_name, _out, _in = 0) {

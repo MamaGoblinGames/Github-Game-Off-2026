@@ -65,7 +65,7 @@ global.controls_text.reset();
 layer_set_visible("ControlsUILayer", true);
 layer_set_visible("TabletUILayer", true);
 
-instance_create_layer(0, 0, "Tiles_Wall_Edge", obj_wall_outliner);
+instance_create_layer(obj_player.x, obj_player.y, "Tiles_Wall_Edge", obj_wall_outliner_lines);
 
 _target_music_gain = global.volume * .1;
 _music_gain = 0; // start at 0, then fade in (in Step)
