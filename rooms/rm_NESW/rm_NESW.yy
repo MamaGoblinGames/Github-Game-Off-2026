@@ -53,8 +53,8 @@
   ],
   "name":"rm_NESW",
   "parent":{
-    "name":"Chunks",
-    "path":"folders/Rooms/Chunks.yy",
+    "name":"Generic",
+    "path":"folders/Rooms/Chunks/Generic.yy",
   },
   "parentRoom":{
     "name":"rm_parent",

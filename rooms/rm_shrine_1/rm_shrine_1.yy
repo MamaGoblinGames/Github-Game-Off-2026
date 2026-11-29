@@ -1,12 +1,12 @@
 {
   "$GMRoom":"v1",
-  "%Name":"rm_shrine",
+  "%Name":"rm_shrine_1",
   "creationCodeFile":"",
   "inheritCode":true,
   "inheritCreationOrder":true,
   "inheritLayers":true,
   "instanceCreationOrder":[
-    {"name":"inst_A08469D1","path":"rooms/rm_shrine/rm_shrine.yy",},
+    {"name":"inst_A08469D1","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -24,9 +24,9 @@
     {"$GMRTileLayer":"","%Name":"Tiles_Interact","depth":700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Interact","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[-256,0,],"TileDataFormat":1,},"tilesetId":{"name":"til_interact","path":"tilesets/til_interact/til_interact.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[
           -5,14,1,15,-4,1,1,13,-6,14,1,29,-3,22,1,23,-4,0,1,21,-3,22,6,31,14,14,15,1,1,-8,0,-2,1,5,13,14,14,15,
-          1,-10,0,5,1,13,14,14,15,-12,0,4,13,14,22,23,-12,0,3,21,22,1,-15,0,1,1,-15,0,1,1,-15,0,1,1,-15,0,2,6,
-          7,-12,0,4,5,6,14,15,-12,0,5,13,14,14,15,1,-10,0,7,1,13,14,14,15,1,1,-8,0,-2,1,4,13,14,14,45,-3,6,1,7,
-          -4,0,5,13,45,6,6,47,-6,14,1,15,-4,0,1,13,-5,14,
+          1,-10,0,5,1,13,14,14,15,-12,0,4,13,14,22,23,-12,0,3,21,22,1,-14,0,2,14,1,-14,0,2,14,1,-14,0,2,14,1,-14,
+          0,3,14,6,7,-12,0,4,5,14,14,15,-12,0,5,13,14,14,15,1,-10,0,7,1,13,14,14,15,1,1,-8,0,-2,1,4,13,14,14,45,
+          -3,6,1,7,-4,0,5,13,45,6,6,47,-6,14,1,15,-4,0,1,13,-5,14,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_top","path":"tilesets/til_wall_top/til_wall_top.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_3D6F6C45","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":1.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_3D6F6C45","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_statue_1","path":"sprites/spr_statue_1/spr_statue_1.yy",},"x":96.0,"y":96.0,},
@@ -38,7 +38,7 @@
         {"name":"g_ContrastBrightness","type":0,"value":"1",},
       ],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":true,"x":0,"y":0,},
   ],
-  "name":"rm_shrine",
+  "name":"rm_shrine_1",
   "parent":{
     "name":"Chunks",
     "path":"folders/Rooms/Chunks.yy",
@@ -65,7 +65,7 @@
   "sequenceId":null,
   "tags":[
     "chunk-shrine",
-    "chunk-shrine-es",
+    "chunk-shrine-s",
   ],
   "views":[
     {"hborder":240,"hport":720,"hspeed":-1,"hview":270,"inherit":false,"objectId":null,"vborder":135,"visible":true,"vspeed":-1,"wport":1280,"wview":480,"xport":0,"xview":0,"yport":0,"yview":0,},
