@@ -75,10 +75,9 @@ function putDown() {
     }
 }
 
-function place(holder) {
+function place() {
     if (_status == "picked up") {
         _status = "placed";
         audio_play_sound(snd_tablet_place, 2, false, random_range(0.4, 0.5)*global.volume, 0, random_range(0.8, 0.9));
     }
 }
-

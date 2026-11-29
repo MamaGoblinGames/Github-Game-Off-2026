@@ -4,10 +4,9 @@ event_inherited();
 _highlight_style = "box";
 _tablet = noone;
 _solved = false;
-image_index = irandom(sprite_get_number(spr_glyph)-1)
+image_index = preset_glyph > -1 ? preset_glyph : irandom(sprite_get_number(spr_glyph)-1);
 _isShown = false; // we draw it ourselves
 _decodedGlyphIndex = -1;
-
 
 function canInteract() {
     return !_solved;
@@ -31,7 +30,6 @@ function _checkFullSolve() {
 }
 
 function _checkSolve() {
-    _decodedGlyphIndex = (image_index + obj_cipher_key.image_index+1) % sprite_get_number(spr_glyph);
     show_debug_message($"shifted {_decodedGlyphIndex}; im_ind {image_index}; cipher_ind {obj_cipher_key.image_index}");
     return _tablet.type == "glyph"
         &&_tablet.glyph_index == _decodedGlyphIndex;
