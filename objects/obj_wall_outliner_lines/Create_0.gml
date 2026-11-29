@@ -1,5 +1,7 @@
 border_rects = [];
 depth = layer_get_depth("Tiles_Wall_Edge") - 1;
+outer_border = [];
+inner_border = [];
 
 function build_wall_borders(_layer_name, _out, _in = 0) {
     var _tm = layer_tilemap_get_id(_layer_name);
@@ -55,5 +57,7 @@ function draw_wall_borders(_rects, _color) {
     draw_set_color(c_white);
 }
 
-outer_border = build_wall_borders("Tiles_Wall", 5, 0);
-inner_border = build_wall_borders("Tiles_Wall", 4, 4);
+function build() {
+    outer_border = build_wall_borders("Tiles_Wall", 5, 0);
+    inner_border = build_wall_borders("Tiles_Wall", 4, 4);
+}
