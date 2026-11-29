@@ -4,7 +4,7 @@ if moved && !is_moving { // starting to move
     is_moving = true;
     if (_playing_sound == noone && _moving_sound != noone) {
         // play the scraping sound
-        _playing_sound = audio_play_sound(_moving_sound, 100, true, 0.5 * global.volume, 0, 0.7);
+        _playing_sound = audio_play_sound_on(emitter, _moving_sound, true, 100, 0.5 * global.volume, 0, 0.7);
     }
 }
 else if not moved && is_moving { // stopped moving
