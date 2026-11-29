@@ -15,4 +15,4 @@ array_push(_colliders, wall_tilemap, coll_tilemap);
 _inventory.tablets = array_create(0)
 
 ambient_light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light, {
-    radius:24, image_blend:make_colour_rgb(102, 102, 102), waver_noise:0, waver_amplitude:0, stops_walls:false})
+    radius:14, image_blend:make_colour_rgb(102, 102, 102), waver_noise:0, waver_amplitude:0, stops_walls:false})
