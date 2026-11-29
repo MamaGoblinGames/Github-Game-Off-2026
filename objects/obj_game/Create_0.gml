@@ -31,8 +31,8 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     // shrine 1
     var shrine1_x = 0;
     var shrine1_y = 0;
-    maze[# 0, 0] = SOUTH | EAST;
-    maze_fixed_rooms[# 0, 0] = rm_shrine;
+    maze[# 0, 0] = SOUTH;
+    maze_fixed_rooms[# 0, 0] = rm_shrine_1;
     
     generate_with_graph(maze);
     
