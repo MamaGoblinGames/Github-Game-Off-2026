@@ -162,6 +162,8 @@
     {"id":{"name":"snd_music_1","path":"sounds/snd_music_1/snd_music_1.yy",},},
     {"id":{"name":"snd_music_win","path":"sounds/snd_music_win/snd_music_win.yy",},},
     {"id":{"name":"snd_skitter_away","path":"sounds/snd_skitter_away/snd_skitter_away.yy",},},
+    {"id":{"name":"snd_skitter_player_layer2","path":"sounds/snd_skitter_player_layer2/snd_skitter_player_layer2.yy",},},
+    {"id":{"name":"snd_skitter_player","path":"sounds/snd_skitter_player/snd_skitter_player.yy",},},
     {"id":{"name":"snd_skitter","path":"sounds/snd_skitter/snd_skitter.yy",},},
     {"id":{"name":"snd_tablet_pickup","path":"sounds/snd_tablet_pickup/snd_tablet_pickup.yy",},},
     {"id":{"name":"snd_tablet_place","path":"sounds/snd_tablet_place/snd_tablet_place.yy",},},
