@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_til_deco",
   "bboxMode":0,
-  "bbox_bottom":95,
+  "bbox_bottom":94,
   "bbox_left":0,
   "bbox_right":127,
   "bbox_top":0,
@@ -19,7 +19,9 @@
   "height":96,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"447683ef-fa28-4525-a69f-8f1f53fc1752","blendMode":0,"displayName":"Layer 2","isLocked":false,"name":"447683ef-fa28-4525-a69f-8f1f53fc1752","opacity":50.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"7324c447-05c1-420f-9bb3-f7e81fedb19b","blendMode":0,"displayName":"default","isLocked":false,"name":"7324c447-05c1-420f-9bb3-f7e81fedb19b","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"44d34d9b-417c-456f-926c-5c24af8d98f1","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"44d34d9b-417c-456f-926c-5c24af8d98f1","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
   ],
   "name":"spr_til_deco",
   "nineSlice":null,

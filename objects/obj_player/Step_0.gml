@@ -12,7 +12,7 @@ var _vx = 0;
 var _vy = 0;
 
 var dist = sqrt(power(_xinput, 2) + power(_yinput, 2));
-if dist != 0 {
+if dist != 0 and global.bug_anger < 80{
     _vx = _xinput / dist * MOVE_SPEED;
     _vy = _yinput / dist * MOVE_SPEED;
     
@@ -122,4 +122,58 @@ with (obj_wall_outliner) {
 with (obj_wall_outliner_lines) {
     x = other.x;
     y = other.y;
+}
+
+// Update evil bugs of doom
+var bug_level = get_point_light_level(x, y) - 0.1
+if bug_level > 0.2 {
+    if global.bug_anger > 20 audio_play_sound(snd_skitter_away, 10, false, 1.25*global.volume)
+    global.bug_anger = min(global.bug_anger, 10)
+}
+global.bug_anger = clamp(global.bug_anger - bug_level/2, 0, 100)
+show_debug_message(string("Bug anger: {0}", global.bug_anger))
+show_debug_message(string("Bug light level: {0}", bug_level))
+if not audio_is_playing(snd_skitter_player) {
+    audio_play_sound(snd_skitter_player, 5, false, global.bug_anger * global.volume / 100)
+}
+if not audio_is_playing(snd_skitter_player_layer2) {
+    audio_play_sound(snd_skitter_player_layer2, 5, false, (global.bug_anger - 50) * global.volume / 100, 0.3)
+}
+if global.bug_anger >= 99 {
+    room_restart()
+}
+else if global.bug_anger > 20 {
+    if bug_timer > 1000/global.bug_anger {
+        bug_timer = 0
+        var bug_dir = random(2*pi)
+        var _x = cos(bug_dir) * 10
+        var _y = sin(bug_dir) * 10
+        part_type_direction(global.pt_bug, 0, 360, 0, 14);
+        if global.bug_anger < 70 {
+            part_type_speed(global.pt_bug, 1.5, 3.0, -0.02, 0.15);
+            part_system_depth(global.ps_bugs, layer_get_depth("Tiles_Ground") - 1)
+            part_particles_create(global.ps_bugs, x + _x, y + _y, global.pt_bug, 1)
+        }
+        else if global.bug_anger < 85 {
+            part_type_speed(global.pt_bug, 0.5, 2.0, -0.02, 0.15);
+            part_system_depth(global.ps_bugs, layer_get_depth("Instances_Lit") - 1)
+            part_particles_create(global.ps_bugs, x + _x, y + _y, global.pt_bug, 1)
+            bug_timer = 20
+        }
+        else {
+            part_type_speed(global.pt_bug, 0.5, 1.0, -0.02, 0.15);
+            part_system_depth(global.ps_bugs, layer_get_depth("Instances_Lit") - 1)
+            part_particles_create(global.ps_bugs, x + _x, y + _y, global.pt_bug, 10)
+            bug_timer = 1000
+        }
+    }
+    else {
+        bug_timer++
+    }
+}
+else {
+    part_system_depth(global.ps_bugs, layer_get_depth("Tiles_Ground") - 1)
+    part_type_speed(global.pt_bug, 1.5, 3.0, -0.02, 0.15);
+    audio_stop_sound(snd_skitter_player)
+    audio_stop_sound(snd_skitter_player_layer2)
 }

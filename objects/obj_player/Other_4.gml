@@ -1,3 +1,6 @@
+global.bug_anger = 0
+bug_timer = 0
+
 if (!instance_exists(obj_cipher_wheel)) {
     cipher_wheel = instance_create_depth(0, 0, 0, obj_cipher_wheel);
 } else {
