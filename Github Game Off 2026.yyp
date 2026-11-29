@@ -102,6 +102,8 @@
     {"id":{"name":"rm_ESW_1","path":"rooms/rm_ESW_1/rm_ESW_1.yy",},},
     {"id":{"name":"rm_ESW_2","path":"rooms/rm_ESW_2/rm_ESW_2.yy",},},
     {"id":{"name":"rm_ESW","path":"rooms/rm_ESW/rm_ESW.yy",},},
+    {"id":{"name":"rm_EW_1","path":"rooms/rm_EW_1/rm_EW_1.yy",},},
+    {"id":{"name":"rm_EW_2","path":"rooms/rm_EW_2/rm_EW_2.yy",},},
     {"id":{"name":"rm_EW","path":"rooms/rm_EW/rm_EW.yy",},},
     {"id":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"id":{"name":"rm_maze_test","path":"rooms/rm_maze_test/rm_maze_test.yy",},},
@@ -232,8 +234,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"roomId":{"name":"rm_dynamic_floor","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},},
+    {"roomId":{"name":"rm_floor1","path":"rooms/rm_floor1/rm_floor1.yy",},},
     {"roomId":{"name":"rm_maze_test","path":"rooms/rm_maze_test/rm_maze_test.yy",},},
     {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"roomId":{"name":"rm_parent","path":"rooms/rm_parent/rm_parent.yy",},},
@@ -267,6 +269,8 @@
     {"roomId":{"name":"rm_E_2","path":"rooms/rm_E_2/rm_E_2.yy",},},
     {"roomId":{"name":"rm_ESW_1","path":"rooms/rm_ESW_1/rm_ESW_1.yy",},},
     {"roomId":{"name":"rm_ESW_2","path":"rooms/rm_ESW_2/rm_ESW_2.yy",},},
+    {"roomId":{"name":"rm_EW_1","path":"rooms/rm_EW_1/rm_EW_1.yy",},},
+    {"roomId":{"name":"rm_EW_2","path":"rooms/rm_EW_2/rm_EW_2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
