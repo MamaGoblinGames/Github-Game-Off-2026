@@ -34,6 +34,11 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
         var half_point = floor(maze_width/2);
         var full_point = maze_width - 1;
         
+        /* Shrine positions:
+         * 0 1 2
+         * 4   3
+         * 5 6 7
+         */
         // shrine 0
         maze[# 0, 0] = EAST;
         maze_fixed_rooms[# 0, 0] = rm_shrine_0;
