@@ -26,11 +26,11 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"decor_to_place","filters":[],"listItems":[],"multiselect":false,"name":"decor_to_place","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"7","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"decor_to_place","filters":[],"listItems":[],"multiselect":false,"name":"decor_to_place","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"4","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"avoid_walls","filters":[],"listItems":[],"multiselect":false,"name":"avoid_walls","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"true","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"avoid_other_decor","filters":[],"listItems":[],"multiselect":false,"name":"avoid_other_decor","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"true","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"tile_options","filters":[],"listItems":[],"multiselect":false,"name":"tile_options","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"[1, 2, 3, 5, 7, 8, 9, 10, 17, 18, 21, 24, 25, 26, 27, 28, 29, 30]","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"start_cleared","filters":[],"listItems":[],"multiselect":false,"name":"start_cleared","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"start_cleared","filters":[],"listItems":[],"multiselect":false,"name":"start_cleared","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
