@@ -1,5 +1,7 @@
 border_rects = [];
 depth = layer_get_depth("Tiles_Wall_Edge") - 1;
+outer_border = [];
+inner_border = [];
 
 function WallEdge(_l, _t, _r, _b) constructor {
     l = _l
@@ -64,5 +66,7 @@ function draw_wall_borders(_rects, _color) {
     }
 }
 
-outer_border = build_wall_borders("Tiles_Wall", 5, 0);
-inner_border = build_wall_borders("Tiles_Wall", 4, 4);
+function build() {
+    outer_border = build_wall_borders("Tiles_Wall", 5, 0);
+    inner_border = build_wall_borders("Tiles_Wall", 4, 4);
+}

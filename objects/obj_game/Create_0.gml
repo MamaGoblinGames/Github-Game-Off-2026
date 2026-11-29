@@ -3,49 +3,18 @@ global.volume = 3;
 tile_size = 16;
 room_chunk_size = 16;
 global.room_chunk_size_pixels = tile_size*room_chunk_size;
-//maze_width = 2;
-maze_width = floor(room_width/tile_size/room_chunk_size);
-//maze_height = 2;
-maze_height = floor((room_height/tile_size/room_chunk_size));
-global.maze_center_chunk = {
-    xPos: floor(maze_width/2),
-    yPos: floor(maze_height/2),
-    xPixels: floor(maze_width/2) * global.room_chunk_size_pixels,
-    yPixels: floor(maze_height/2) * global.room_chunk_size_pixels,
-};
 
-show_debug_message($"tile_size={tile_size}; room_chunk_size={room_chunk_size}; room_width={room_width}; room_height={room_height}; maze_width={maze_width}; maze_height={maze_height}");
-
-/* Maze generation */
-if (asset_has_tags(room, "dynamic-maze", asset_room)) {
-    show_debug_message("[MAZE GEN] generating maze");
-    var maze = ds_grid_create(maze_width, maze_height);
-    ds_grid_clear(maze, 0);
-    
-    var maze_fixed_rooms = ds_grid_create(maze_width, maze_height);
-    ds_grid_clear(maze_fixed_rooms, noone);
-    
-    maze[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = NORTH | SOUTH | EAST | WEST;
-    maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_centre;
-    
-    // shrine 1
-    var shrine1_x = 0;
-    var shrine1_y = 0;
-    maze[# 0, 0] = SOUTH;
-    maze_fixed_rooms[# 0, 0] = rm_shrine_1;
-    
-    generate_with_graph(maze);
-    
-    for (var i = 0; i < array_length(global.flattened_chunk_options); i++) {
-        RoomLoader.DataInit(global.flattened_chunk_options[i]);
-    }
-    
-    put_maze_to_room_chunks(maze, maze_fixed_rooms); 
-    ds_grid_destroy(maze);
-    ds_grid_destroy(maze_fixed_rooms);
-    obj_player.x = global.maze_center_chunk.xPixels + tile_size*4;
-    obj_player.y = global.maze_center_chunk.yPixels + tile_size*4;
+level = 0;
+function increaseLevel() {
+    level++;
 }
+
+show_debug_message($"RAN CREATE!!!!")
+room_width = global.room_chunk_size_pixels;
+room_height = global.room_chunk_size_pixels;
+
+maze_width = floor(room_width/tile_size/room_chunk_size);
+maze_height = floor((room_height/tile_size/room_chunk_size));
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
@@ -61,7 +30,7 @@ global.controls_text = {
         layer_text_text(_get_text_id(), _standard_text);
     },
 };
-global.controls_text.reset();
+
 layer_set_visible("ControlsUILayer", true);
 layer_set_visible("TabletUILayer", true);
 
@@ -87,10 +56,12 @@ cam = view_camera[0];
 base_w = camera_get_view_width(cam);
 base_h = camera_get_view_height(cam);
 
-zoomed_out = false;
-current_zoom = 1;
+function resetCamera() {
+    zoomed_out = false;
+    current_zoom = 1;
+}
+resetCamera();
 target_zoom_multiplier = 5;
-
 
 function pause_all() {
     paused = true
@@ -185,9 +156,6 @@ shadow_color_id = 10
 global.shadow_color = shadow_colors[shadow_color_id]
 
 ShadowColour = shader_get_uniform(shd_add_color, "u_fShadowColour")
-
-global.shadow_casters = tag_get_asset_ids("shadow_caster", asset_object);
-array_push(global.shadow_casters, global.wall_tilemap);
 
 /* scarab particle system */
 global.ps_bugs = part_system_create();
