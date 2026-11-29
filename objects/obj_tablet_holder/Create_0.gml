@@ -4,7 +4,37 @@ event_inherited();
 _highlight_style = "box";
 _tablet = noone;
 _solved = false;
-image_index = preset_glyph > -1 ? preset_glyph : irandom(sprite_get_number(spr_glyph)-1);
+
+spr_count = sprite_get_number(spr_glyph);
+if (!variable_global_exists("available_holders")) {
+    global.available_holders = [];
+}
+function resetGlyphOptions() {
+    global.available_holders = array_create_ext(spr_count+1, function(_i) { return _i; });
+}
+function chooseRandomGlyph() {
+    var _len = array_length(global.available_holders);
+    show_debug_message($"available_holders1: {_len}");
+    if (_len == 0) {
+        global.available_holders = array_create_ext(spr_count, function(_i) { return _i; });
+        show_debug_message($"available_holders2: {array_length(global.available_holders)}");
+    }
+    _len = array_length(global.available_holders);
+
+    var _idx  = irandom(_len - 1);
+    var _item = global.available_holders[_idx];
+    array_delete(global.available_holders, _idx, 1);
+    return _item;
+}
+
+image_index = preset_glyph;
+if (image_index < 0) {
+    image_index = chooseRandomGlyph();
+}
+else {
+    array_delete(global.available_holders, image_index, 1);
+}
+
 _isShown = false; // we draw it ourselves
 _decodedGlyphIndex = -1;
 
