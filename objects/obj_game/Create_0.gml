@@ -1,4 +1,24 @@
-global.volume = 3;
+//sound shabang
+reverb = audio_effect_create(AudioEffectType.Reverb1);
+reverb.size = .5;
+reverb.damp = .4;
+reverb.mix = .5;
+
+delay = audio_effect_create(AudioEffectType.Delay);
+delay.time = .1;
+delay.feedback = .3;
+delay.mix = .25;
+
+lpf = audio_effect_create(AudioEffectType.LPF2);
+lpf.cutoff = 2000;
+
+
+audio_bus_main.effects[0] = reverb;
+audio_bus_main.effects[1] = delay;
+audio_bus_main.effects[2] = lpf;
+
+
+global.volume = 6;
 
 tile_size = 16;
 room_chunk_size = 16;
