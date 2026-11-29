@@ -46,6 +46,7 @@
     {"link":"io.gamemaker.gm_filter_tintfilter-1.0.0","name":"io.gamemaker.gm_filter_tintfilter-1.0.0","path":"io.gamemaker.gm_filter_tintfilter-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_screenshake-1.0.0","name":"io.gamemaker.gm_filter_screenshake-1.0.0","path":"io.gamemaker.gm_filter_screenshake-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_vignette-1.0.0","name":"io.gamemaker.gm_filter_vignette-1.0.0","path":"io.gamemaker.gm_filter_vignette-1.0.0.yyp",},
+    {"link":"io.gamemaker.gm_filter_greyscale-1.0.0","name":"io.gamemaker.gm_filter_greyscale-1.0.0","path":"io.gamemaker.gm_filter_greyscale-1.0.0.yyp",},
   ],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"GMRoomLoader License.txt","CopyToMask":-1,"filePath":"datafiles","name":"GMRoomLoader License.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
@@ -62,6 +63,7 @@
     {"id":{"name":"obj_brazier","path":"objects/obj_brazier/obj_brazier.yy",},},
     {"id":{"name":"obj_cipher_key","path":"objects/obj_cipher_key/obj_cipher_key.yy",},},
     {"id":{"name":"obj_cipher_wheel","path":"objects/obj_cipher_wheel/obj_cipher_wheel.yy",},},
+    {"id":{"name":"obj_deco","path":"objects/obj_deco/obj_deco.yy",},},
     {"id":{"name":"obj_exit_door","path":"objects/obj_exit_door/obj_exit_door.yy",},},
     {"id":{"name":"obj_exit","path":"objects/obj_exit/obj_exit.yy",},},
     {"id":{"name":"obj_follower_light","path":"objects/obj_follower_light/obj_follower_light.yy",},},
