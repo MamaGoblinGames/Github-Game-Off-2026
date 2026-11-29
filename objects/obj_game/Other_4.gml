@@ -78,8 +78,8 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     put_maze_to_room_chunks(maze, maze_fixed_rooms);
     ds_grid_destroy(maze);
     ds_grid_destroy(maze_fixed_rooms);
-    obj_player.x = global.maze_center_chunk.xPixels + tile_size*4;
-    obj_player.y = global.maze_center_chunk.yPixels + tile_size*4;
+    obj_player.x = global.maze_center_chunk.xPixels + tile_size*8;
+    obj_player.y = global.maze_center_chunk.yPixels + tile_size*5;
 }
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
