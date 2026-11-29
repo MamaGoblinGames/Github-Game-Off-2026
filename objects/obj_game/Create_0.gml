@@ -28,11 +28,31 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     maze[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = NORTH | SOUTH | EAST | WEST;
     maze_fixed_rooms[# global.maze_center_chunk.xPos, global.maze_center_chunk.yPos] = rm_centre;
     
+    // shrine 0
+    maze[# 0, 0] = EAST;
+    maze_fixed_rooms[# 0, 0] = rm_shrine_0;
     // shrine 1
-    var shrine1_x = 0;
-    var shrine1_y = 0;
-    maze[# 0, 0] = SOUTH;
-    maze_fixed_rooms[# 0, 0] = rm_shrine_2;
+    maze[# 2, 0] = SOUTH;
+    maze_fixed_rooms[# 2, 0] = rm_shrine_1;
+    // shrine 2
+    maze[# 4, 0] = SOUTH;
+    maze_fixed_rooms[# 4, 0] = rm_shrine_2;
+    // shrine 3
+    maze[# 4, 2] = WEST;
+    maze_fixed_rooms[# 4, 2] = rm_shrine_3;
+    // shrine 4
+    maze[# 0, 2] = EAST;
+    maze_fixed_rooms[# 0, 2] = rm_shrine_4;
+    // shrine 5
+    maze[# 0, 4] = NORTH;
+    maze_fixed_rooms[# 0, 4] = rm_shrine_5;
+    // shrine 6
+    maze[# 2, 4] = NORTH;
+    maze_fixed_rooms[# 2, 4] = rm_shrine_6;
+    // shrine 7
+    maze[# 4, 4] = WEST;
+    maze_fixed_rooms[# 4, 4] = rm_shrine_7;
+    
     
     generate_with_graph(maze);
     

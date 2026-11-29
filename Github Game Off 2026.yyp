@@ -116,6 +116,8 @@
     {"id":{"name":"rm_shrine_3","path":"rooms/rm_shrine_3/rm_shrine_3.yy",},},
     {"id":{"name":"rm_shrine_4","path":"rooms/rm_shrine_4/rm_shrine_4.yy",},},
     {"id":{"name":"rm_shrine_5","path":"rooms/rm_shrine_5/rm_shrine_5.yy",},},
+    {"id":{"name":"rm_shrine_6","path":"rooms/rm_shrine_6/rm_shrine_6.yy",},},
+    {"id":{"name":"rm_shrine_7","path":"rooms/rm_shrine_7/rm_shrine_7.yy",},},
     {"id":{"name":"rm_SW","path":"rooms/rm_SW/rm_SW.yy",},},
     {"id":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"id":{"name":"rm_W","path":"rooms/rm_W/rm_W.yy",},},
@@ -253,6 +255,8 @@
     {"roomId":{"name":"rm_shrine_3","path":"rooms/rm_shrine_3/rm_shrine_3.yy",},},
     {"roomId":{"name":"rm_shrine_5","path":"rooms/rm_shrine_5/rm_shrine_5.yy",},},
     {"roomId":{"name":"rm_shrine_4","path":"rooms/rm_shrine_4/rm_shrine_4.yy",},},
+    {"roomId":{"name":"rm_shrine_6","path":"rooms/rm_shrine_6/rm_shrine_6.yy",},},
+    {"roomId":{"name":"rm_shrine_7","path":"rooms/rm_shrine_7/rm_shrine_7.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
