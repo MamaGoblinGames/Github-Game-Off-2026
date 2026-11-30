@@ -161,14 +161,14 @@ else if global.bug_anger > 20 {
         else {
             part_type_speed(global.pt_bug, 0.5, 1.0, -0.02, 0.15);
             part_system_depth(global.ps_bugs, layer_get_depth("Instances_Lit") - 1)
-            part_particles_create(global.ps_bugs, x + _x, y + _y, global.pt_bug, 10)
+            part_particles_create(global.ps_bugs, x + _x, y + _y, global.pt_bug, 3)
             bug_timer = 1000
         }
     }
     else {
         bug_timer++
     }
-    v_params.g_VignetteEdges = [1.4 - global.bug_anger/40, 1.4 - global.bug_anger/100]
+    v_params.g_VignetteEdges = [1.4 - global.bug_anger/40, max(1.4 - global.bug_anger/100, 0.1)]
     fx_set_parameters(vignette, v_params)
     layer_set_fx(vignette_layer, vignette)
 }
