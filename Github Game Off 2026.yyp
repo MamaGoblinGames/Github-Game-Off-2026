@@ -61,8 +61,8 @@
   "resources":[
     {"id":{"name":"UIFont","path":"fonts/UIFont/UIFont.yy",},},
     {"id":{"name":"GMRoomLoader Info","path":"notes/GMRoomLoader Info/GMRoomLoader Info.yy",},},
-    {"id":{"name":"obj_artifact","path":"objects/obj_artifact/obj_artifact.yy",},},
     {"id":{"name":"obj_ambience_control","path":"objects/obj_ambience_control/obj_ambience_control.yy",},},
+    {"id":{"name":"obj_artifact","path":"objects/obj_artifact/obj_artifact.yy",},},
     {"id":{"name":"obj_brazier","path":"objects/obj_brazier/obj_brazier.yy",},},
     {"id":{"name":"obj_cipher_key","path":"objects/obj_cipher_key/obj_cipher_key.yy",},},
     {"id":{"name":"obj_cipher_wheel","path":"objects/obj_cipher_wheel/obj_cipher_wheel.yy",},},
