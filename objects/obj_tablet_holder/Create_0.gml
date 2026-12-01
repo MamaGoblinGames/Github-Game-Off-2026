@@ -59,6 +59,14 @@ function _checkFullSolve() {
     return fully_solved;
 }
 
+function _countSolved() {
+    var count = 0;
+    with (obj_tablet_holder) {
+        if _solved count++;
+    }
+    return count;
+}
+
 function _checkSolve() {
     show_debug_message($"shifted {_decodedGlyphIndex}; im_ind {image_index}; cipher_ind {obj_cipher_key.image_index}");
     return _tablet.type == "glyph"
@@ -87,6 +95,13 @@ function _place() {
         _tablet = tablet;
         if (_checkSolve()) {
             _solved = true;
+            _numSolved = _countSolved()
+            if _numSolved == 1
+                audio_play_sound(snd_chime_1, 10, false, .05 * global.volume);
+            if _numSolved == 2
+                audio_play_sound(snd_chime_2, 10, false, .05 * global.volume);
+            if _numSolved == 3
+                audio_play_sound(snd_chime_3, 10, false, .05 * global.volume);
             if (_checkFullSolve()) {
                with (obj_exit_door) {
                    open();

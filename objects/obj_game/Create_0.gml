@@ -56,7 +56,7 @@ layer_set_visible("TabletUILayer", true);
 
 instance_create_layer(obj_player.x, obj_player.y, "Tiles_Wall_Edge", obj_wall_outliner_lines);
 
-_target_music_gain = global.volume * .1;
+_target_music_gain = global.volume * .05;
 _music_gain = 0; // start at 0, then fade in (in Step)
 _music_fade_time_seconds = 10;
 _music = audio_play_sound(snd_music_1, 1, true, _music_gain);
