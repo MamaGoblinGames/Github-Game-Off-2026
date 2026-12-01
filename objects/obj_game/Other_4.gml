@@ -70,6 +70,7 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
         maze[# 0, 0] = FIXED;
         maze_fixed_rooms[# 0, 0] = rm_centre_starter;
     }
+    global.pause_player_controls = false;
     
     for (var i = 0; i < array_length(global.flattened_chunk_options); i++) {
         RoomLoader.DataInit(global.flattened_chunk_options[i]);
@@ -79,12 +80,25 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     ds_grid_destroy(maze);
     ds_grid_destroy(maze_fixed_rooms);
     obj_player.x = global.maze_center_chunk.xPixels + tile_size*8;
-    obj_player.y = global.maze_center_chunk.yPixels + tile_size*5;
+    obj_player.y = global.maze_center_chunk.yPixels + tile_size*4;
+    global.player_initial_pos = {
+        x: obj_player.x,
+        y: obj_player.y,
+        set: true,
+    };
 }
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
-global.controls_text.reset();
+if level == 0 {
+    global.tutorials_text.set("use [wasd] to walk around");
+    global.controls_status.setAll(false);
+    global.controls_status.move = true;
+}
+else {
+    global.controls_text.reset();
+    global.controls_status.setAll(true);
+}
 
 resetCamera();
 obj_wall_outliner_lines.build();

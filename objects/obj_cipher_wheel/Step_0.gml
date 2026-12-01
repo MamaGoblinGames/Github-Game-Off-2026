@@ -3,7 +3,7 @@ var _target_y = is_open ? cy_shown : cy_hidden;
 cy = lerp(cy, _target_y, 0.2); // Increase for faster snap, decrease for slower slide
 
 // Only allow rotating while the wheel is open
-if (is_open) {
+if (is_open && !global.pause_player_controls) {
     var _dir = keyboard_check(ord("A")) - keyboard_check(ord("D"));
 
     if (_dir != 0) {

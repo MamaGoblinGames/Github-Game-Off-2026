@@ -1,4 +1,4 @@
-if paused return;
+if paused || global.pause_player_controls return;
 
 // inspect first item, but only if nothing is currently highlighted
 var _noneHighlighted = true;

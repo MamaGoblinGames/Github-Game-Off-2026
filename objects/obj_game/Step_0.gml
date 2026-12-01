@@ -10,7 +10,7 @@ if (_music_gain < _target_music_gain && audio_is_playing(_music)) {
 
 if paused exit;
 
-if (keyboard_check_pressed(ord("M"))) {
+if (keyboard_check_pressed(ord("M")) && global.controls_status.map) {
     zoomed_out = !zoomed_out;
 }
 
