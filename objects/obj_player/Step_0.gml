@@ -128,15 +128,18 @@ with (obj_wall_outliner_lines) {
 // Update evil bugs of doom
 var bug_level = get_point_light_level(x, y) - 0.1
 if bug_level > 0.2 && global.level > 0 {
-    if global.bug_anger > 20 audio_play_sound(snd_skitter_away, 10, false, 1.25*global.volume)
+    if (global.bug_anger > 20){
+        if not audio_is_playing(snd_skitter_away)
+            audio_play_sound(snd_skitter_away, 10, false, 1.25*global.volume, random_range(0, 0.5), random_range(0.9, 1.1));
+    } 
     global.bug_anger -= 2
 }
 global.bug_anger = clamp(global.bug_anger - bug_level/2, 0, 100)
 if not audio_is_playing(snd_skitter_player) {
-    audio_play_sound(snd_skitter_player, 5, false, global.bug_anger * global.volume / 100)
+    audio_play_sound(snd_skitter_player, 5, false, global.bug_anger * global.volume / 100, random_range(0, 0.5), random_range(0.9, 1.1))
 }
 if not audio_is_playing(snd_skitter_player_layer2) {
-    audio_play_sound(snd_skitter_player_layer2, 5, false, (global.bug_anger - 50) * global.volume / 100, 0.3)
+    audio_play_sound(snd_skitter_player_layer2, 5, false, (global.bug_anger - 50) * global.volume / 100, random_range(0.3, 0.8), random_range(0.9, 1.1))
 }
 if global.bug_anger >= 99 {
     room_restart()
