@@ -219,7 +219,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "You've solved your first shift cipher code. Use [e] to decend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Forgotten Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
+        message: "You've solved your first shift cipher code. Use [e] to descend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Forgotten Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
         complete: function() {
             global.controls_status.setAll(true);
         },
