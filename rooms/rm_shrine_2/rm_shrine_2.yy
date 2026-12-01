@@ -10,6 +10,7 @@
     {"name":"inst_692768D9","path":"rooms/rm_shrine_2/rm_shrine_2.yy",},
     {"name":"inst_3246685C","path":"rooms/rm_shrine_2/rm_shrine_2.yy",},
     {"name":"inst_6CBC856B","path":"rooms/rm_shrine_2/rm_shrine_2.yy",},
+    {"name":"inst_C780719","path":"rooms/rm_shrine_2/rm_shrine_2.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -26,6 +27,12 @@
         {"$GMRInstance":"v4","%Name":"inst_3246685C","colour":4289265644,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3246685C","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"128",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":50.0,"y":105.0,},
+        {"$GMRInstance":"v4","%Name":"inst_C780719","colour":4281502207,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_C780719","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"70",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"flicker_color_1","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"$FF65C1FF",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"flicker_color_2","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"$FF07FFE6",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"do_flicker","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":128.0,},
       ],"layers":[],"name":"Instances_Lighting","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances_Lit","depth":500,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_A08469D1_2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":1,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_A08469D1_2","objectId":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},"properties":[
