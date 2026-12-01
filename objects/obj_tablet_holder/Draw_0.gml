@@ -12,7 +12,7 @@ draw_sprite_ext(
     image_angle,
     // semi-transparent black
     c_black,
-    0.25
+    0.4
 );
 
 if (_solved && _decodedGlyphIndex >= 0) {
