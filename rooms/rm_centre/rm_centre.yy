@@ -15,8 +15,6 @@
     {"name":"inst_B9C0697","path":"rooms/rm_centre/rm_centre.yy",},
     {"name":"inst_57C43FA2","path":"rooms/rm_centre/rm_centre.yy",},
     {"name":"inst_4D3530B9","path":"rooms/rm_centre/rm_centre.yy",},
-    {"name":"inst_4AC592BC","path":"rooms/rm_centre/rm_centre.yy",},
-    {"name":"inst_6CBC856B","path":"rooms/rm_centre/rm_centre.yy",},
     {"name":"inst_7B12F591","path":"rooms/rm_centre/rm_centre.yy",},
     {"name":"inst_6983A1B0","path":"rooms/rm_centre/rm_centre.yy",},
     {"name":"inst_21BE8ED1","path":"rooms/rm_centre/rm_centre.yy",},
