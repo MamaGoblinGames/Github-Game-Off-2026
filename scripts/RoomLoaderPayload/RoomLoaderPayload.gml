@@ -156,7 +156,7 @@ function RoomLoaderPayload(_room) constructor {
 	static GetInstances = function(_obj = undefined) {
 		static _closure = {};
 		static _Filter = method(_closure, function(_inst) {
-			return (_inst.object_index == __object);
+			return (instance_exists(_inst) && _inst.object_index == __object);
 		});
 		
 		_closure.__object = _obj;
