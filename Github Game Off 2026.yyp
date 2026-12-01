@@ -204,6 +204,7 @@
     {"id":{"name":"snd_metal_scrape_long","path":"sounds/snd_metal_scrape_long/snd_metal_scrape_long.yy",},},
     {"id":{"name":"snd_music_1","path":"sounds/snd_music_1/snd_music_1.yy",},},
     {"id":{"name":"snd_music_win","path":"sounds/snd_music_win/snd_music_win.yy",},},
+    {"id":{"name":"snd_respawn","path":"sounds/snd_respawn/snd_respawn.yy",},},
     {"id":{"name":"snd_skitter_away","path":"sounds/snd_skitter_away/snd_skitter_away.yy",},},
     {"id":{"name":"snd_skitter_player_layer2","path":"sounds/snd_skitter_player_layer2/snd_skitter_player_layer2.yy",},},
     {"id":{"name":"snd_skitter_player","path":"sounds/snd_skitter_player/snd_skitter_player.yy",},},
