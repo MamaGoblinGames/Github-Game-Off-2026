@@ -67,12 +67,16 @@ title_screen = {
 
 global.tutorial_info = {
     player: obj_player,
+    wall_torch: obj_torch,
+    player_torch: obj_item_torch,
     initial_pos: global.player_initial_pos,
     title_screen: title_screen,
     waiting_for_shift: false,
     shift_pressed: false,
     esc_pressed: false,
     waiting_for_esc: false,
+    waiting_for_space: false,
+    space_pressed: false,
     last_tablet_count: 0,
 };
 
@@ -110,7 +114,7 @@ tutorial_steps = [
             return false;
         },
     }, {
-        message: "walk to a glyph tablet (tan).\nHit [r] to inspect or [e] to pick up.\ntry picking one up.",
+        message: "walk to a tan glyph tablet.\nhit [r] to inspect or [e] to pick up.\ntry picking one up.",
         complete: function() {},
         checkCompleted: function(tutorial_info) {
             var tablet_count = array_length(tutorial_info.player._inventory.tablets);
@@ -122,7 +126,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "pick up another glyph tablet using [e]. you can hold up to 3 items.",
+        message: "pick up another glyph tablet using [e].\nyou can hold up to 3 items.",
         complete: function() {
             global.controls_status.put_down = true;
         },
@@ -162,12 +166,41 @@ tutorial_steps = [
     {
         message: "press [a] and [d] to rotate your shift cipher wheel. [esc] to close.",
         complete: function() {
-            global.controls_status.setAll(true);
+            // can already interact, so don't need to do anything
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.esc_pressed;
         },
-    }
+    },
+    {
+        message: "light your torch by touching it to a lit flame.\ngo light it on one of the braziers.",
+        complete: function() {
+            global.controls_status.torch = true;
+            global.tutorial_info.waiting_for_space = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.player_torch.light.radius > 0;
+        },
+    },
+    {
+        message: "try using [e] to light a torch on the wall.\nyou can use [e] on a lit wall torch to put it out.\nwall torches burn out slowly on their own.",
+        complete: function() {
+            global.controls_status.torch = true;
+            global.tutorial_info.waiting_for_space = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.wall_torch.light.radius > 0;
+        },
+    },
+    {
+        message: "parts of the maze can shift in the dark.\nthere might be times when you want this to happen.\nhide your torch by holding [space].",
+        complete: function() {
+            global.controls_status.setAll(true);
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.space_pressed;
+        },
+    },
 ];
 current_tutorial_step_i = 0;
 current_tutorial_step = tutorial_steps[current_tutorial_step_i];
