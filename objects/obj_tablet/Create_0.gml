@@ -64,6 +64,12 @@ function pickUp() {
     if (canPickup()) {
         _status = "picked up";
         audio_play_sound(snd_tablet_pickup, 2, false, random_range(0.4, 0.5)*global.volume, 0.2, random_range(0.9, 1));
+        if instance_exists(light) {
+            light.burnout_rate = -5
+            light.burnout_rate_rate = 0.5
+            light.do_burnout = true
+            light = noone
+        }
     }
 }
 

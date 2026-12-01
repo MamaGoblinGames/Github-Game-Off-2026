@@ -5,3 +5,6 @@ if random(1.0) < danger_chance {
     bad_statue.image_index = image_index
     instance_destroy()
 }
+else {
+    depth += 40
+}
