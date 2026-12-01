@@ -326,11 +326,13 @@ target_zoom_multiplier = 5;
 function pause_all() {
     paused = true
     with obj_pausable_parent pause()
+    layer_set_visible("PauseUILayer", true)
 }
 
 function unpause_all() {
     paused = false
     with obj_pausable_parent unpause()
+    layer_set_visible("PauseUILayer", false)
 }
 
 function set_lighting_graphics_level(level) {
