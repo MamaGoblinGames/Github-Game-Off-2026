@@ -19,6 +19,7 @@
 
 
 global.volume = 3;
+global.torch_delete_chance = -1
 
 tile_size = 16;
 room_chunk_size = 16;

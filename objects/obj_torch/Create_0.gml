@@ -6,6 +6,13 @@ flame = part_system_create(par_flame_torch);
 sparks = part_system_create(par_flame_torch_relight);
 particles = [flame, sparks]
 
+// Occasionally deletes itself to decrease torch presence
+if random(1.0) < global.torch_delete_chance {
+    show_debug_message("Removing torch")
+    tilemap_set(layer_tilemap_get_id("Tiles_Interact"), 0, x, y)
+    instance_destroy()
+}
+
 light = instance_create_layer(x, y, "Instances_Lighting", obj_point_light);
 light.base_radius = 96;
 light.radius = 0;
