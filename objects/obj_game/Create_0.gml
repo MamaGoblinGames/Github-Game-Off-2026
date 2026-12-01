@@ -79,6 +79,8 @@ global.tutorial_info = {
     waiting_for_esc: false,
     waiting_for_space: false,
     space_pressed: false,
+    waiting_for_m: false,
+    m_pressed: 0,
     last_tablet_count: 0,
 };
 
@@ -157,28 +159,9 @@ tutorial_steps = [
         },
     },
     {
-        message: "Press [shift] to view your shift cipher wheel.",
-        complete: function() {
-            global.tutorial_info.waiting_for_esc = true;
-        },
-        checkCompleted: function(tutorial_info) {
-            return tutorial_info.shift_pressed;
-        },
-    },
-    {
-        message: "Press [a] and [d] to rotate your shift cipher wheel. [esc] to close.\nYou'll learn more about this soon.",
-        complete: function() {
-            // can already interact, so don't need to do anything
-        },
-        checkCompleted: function(tutorial_info) {
-            return tutorial_info.esc_pressed;
-        },
-    },
-    {
         message: "You can light your torch by touching it to a lit flame.\nGo light it on one of the braziers.\nYour torch burns out, so you'll need to relight it often.",
         complete: function() {
             global.controls_status.torch = true;
-            global.tutorial_info.waiting_for_space = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.player_torch.light.radius > 0;
@@ -204,13 +187,42 @@ tutorial_steps = [
         message: "Parts of the maze can shift in the dark.\nThere might be times when you want this to happen.\nHide your torch by holding [space].",
         complete: function() {
             global.controls_status.setAll(true);
+            global.tutorial_info.waiting_for_m = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.space_pressed;
         },
     },
     {
-        message: "To enter the next level of the maze, you'll need to place the correct\nGlyphs on the pedestals. It's not as simple as matching the glyphs.\nYou'll need the cypher key to know how many times to turn your\ncipher wheel. Inspect the gray cipher key tablet to determine the number\nof turns or use an already solved glyph pair to determine it.",
+        message: "Hit [m] to zoom out, then hit [m] again to zoom back in.",
+        complete: function() {
+            global.controls_status.setAll(true);
+            global.tutorial_info.waiting_for_space = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.m_pressed >= 2;
+        },
+    },
+    {
+        message: "Press [shift] to view your shift cipher wheel.",
+        complete: function() {
+            global.tutorial_info.waiting_for_esc = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.shift_pressed;
+        },
+    },
+    {
+        message: "Press [a] and [d] to rotate your shift cipher wheel. [esc] to close.",
+        complete: function() {
+            global.controls_status.setAll(true);
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.esc_pressed;
+        },
+    },
+    {
+        message: "To enter the next level of the maze, you'll need to place the correct\nGlyphs on the pedestals. It's not as simple as matching the glyphs.\nYou'll need the cypher key to know how many times to turn your\ncipher wheel. Inspect the gray cipher key tablet to determine the number\nof turns or use an already solved glyph pair to determine it.\nUse [e] to place or remove a tablet from a pedestal.",
         complete: function() {
             global.controls_status.setAll(true);
         },
@@ -219,7 +231,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "You've solved your first shift cipher code. Use [e] to decend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Forgotten Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
+        message: "You've solved your first shift cipher code. Use [e] to descend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Forgotten Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
         complete: function() {
             global.controls_status.setAll(true);
         },

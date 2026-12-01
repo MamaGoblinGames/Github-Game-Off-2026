@@ -33,8 +33,8 @@
         {"name":"g_Intensity","type":0,"value":"1",},
       ],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":{"name":"til_deco","path":"tilesets/til_deco/til_deco.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[
-          -5,14,1,15,-4,1,1,13,-69,14,1,22,-15,14,1,1,-15,0,1,1,-15,0,1,1,-15,0,1,1,-15,0,1,6,-84,14,1,15,-4,14,
-          1,13,-5,14,
+          -5,14,1,15,-4,1,1,13,-69,14,1,22,-15,14,1,1,-5,0,-5,1,-5,0,1,1,-15,0,1,1,-15,0,1,1,-5,0,-5,1,-5,0,1,
+          6,-7,14,1,1,-76,14,1,15,-4,14,1,13,-5,14,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_top","path":"tilesets/til_wall_top/til_wall_top.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_3D6F6C45_1_1_1","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":4.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_3D6F6C45_1_1_1","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_statue_1","path":"sprites/spr_statue_1/spr_statue_1.yy",},"x":16.0,"y":96.0,},

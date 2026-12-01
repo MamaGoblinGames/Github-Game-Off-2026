@@ -142,6 +142,8 @@ if level == 0 {
 else {
     global.controls_text.reset();
     global.controls_status.setAll(true);
+    layer_set_visible("TutorialUILayer", false);
+    layer_set_visible("ControlsUILayer", true);
 }
 
 resetCamera();
