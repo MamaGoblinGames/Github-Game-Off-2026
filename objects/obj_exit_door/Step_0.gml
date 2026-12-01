@@ -19,3 +19,18 @@ if (is_moving) {
         }
     }
 }
+
+with (obj_player)
+{
+    if (place_meeting(x, y, other))
+    {
+        move_and_collide(other.vx,other.vy, wall_tilemap)
+    }
+}
+with (obj_item_torch) 
+{
+    if (place_meeting(x, y, other))
+    {
+        move_and_collide(other.vx,other.vy, wall_tilemap)
+    }
+}

@@ -1,4 +1,6 @@
 event_inherited();
+vx = 5;
+vy = 0;
 
 _moving_sound = snd_exit_door_scrape;
 _playing_sound = noone;
