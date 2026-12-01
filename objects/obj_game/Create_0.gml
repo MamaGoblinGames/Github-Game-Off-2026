@@ -79,6 +79,8 @@ global.tutorial_info = {
     waiting_for_esc: false,
     waiting_for_space: false,
     space_pressed: false,
+    waiting_for_m: false,
+    m_pressed: 0,
     last_tablet_count: 0,
 };
 
@@ -204,9 +206,19 @@ tutorial_steps = [
         message: "Parts of the maze can shift in the dark.\nThere might be times when you want this to happen.\nHide your torch by holding [space].",
         complete: function() {
             global.controls_status.setAll(true);
+            global.tutorial_info.waiting_for_m = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.space_pressed;
+        },
+    },
+    {
+        message: "Hit [m] to zoom out, then hit [m] again to zoom back in.",
+        complete: function() {
+            global.controls_status.setAll(true);
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.m_pressed >= 2;
         },
     },
     {
@@ -219,7 +231,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "You've solved your first shift cipher code. Use [e] to decend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Forgotten Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
+        message: "You've solved your first shift cipher code. Use [e] to descend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Forgotten Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
         complete: function() {
             global.controls_status.setAll(true);
         },
