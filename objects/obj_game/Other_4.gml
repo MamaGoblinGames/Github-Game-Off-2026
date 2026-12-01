@@ -3,6 +3,7 @@ room_width = global.room_chunk_size_pixels * maze_rooms_across;
 room_height = room_width;
 
 if debug_mode show_debug_message($"level={level}; rooms_across={maze_rooms_across}");
+instance_create_layer(0,0, "Lighting_Comp", obj_screen_fader);
 
 global.shadow_casters = tag_get_asset_ids("shadow_caster", asset_object);
 array_push(global.shadow_casters, global.wall_tilemap);
