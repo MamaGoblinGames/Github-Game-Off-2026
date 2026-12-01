@@ -9,6 +9,10 @@
     {"name":"inst_A08469D1","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
     {"name":"inst_192DE79C","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
     {"name":"inst_6CBC856B","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
+    {"name":"inst_2D2C087A","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
+    {"name":"inst_5E295644","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
+    {"name":"inst_19CC88B1","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
+    {"name":"inst_70436584","path":"rooms/rm_shrine_1/rm_shrine_1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -21,7 +25,19 @@
     {"$GMRInstanceLayer":"","%Name":"Instances_Lighting","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_192DE79C","colour":4282351423,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_192DE79C","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"160",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":32.0,},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":22.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2D2C087A","colour":4282351423,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2D2C087A","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"160",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":53.0,"y":66.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5E295644","colour":4282351423,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5E295644","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"160",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":185.0,"y":69.0,},
+        {"$GMRInstance":"v4","%Name":"inst_19CC88B1","colour":4282351423,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_19CC88B1","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"160",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":223.0,"y":98.0,},
+        {"$GMRInstance":"v4","%Name":"inst_70436584","colour":4282351423,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_70436584","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_point_light","path":"objects/obj_point_light/obj_point_light.yy",},"propertyId":{"name":"radius","path":"objects/obj_point_light/obj_point_light.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"160",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":24.0,"y":101.0,},
       ],"layers":[],"name":"Instances_Lighting","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances_Lit","depth":500,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_A08469D1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_A08469D1","objectId":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},"properties":[
@@ -33,10 +49,11 @@
         {"name":"g_Intensity","type":0,"value":"1",},
       ],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":{"name":"til_deco","path":"tilesets/til_deco/til_deco.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[
-          -5,14,1,15,-4,1,1,13,-6,14,1,29,-3,22,1,23,-4,0,1,21,-3,22,6,31,14,14,15,1,1,-8,0,-2,1,5,13,14,14,15,
-          1,-10,0,5,1,13,14,14,15,-12,0,4,13,14,22,23,-12,0,3,21,22,1,-14,0,2,14,1,-14,0,2,14,1,-14,0,2,14,1,-14,
-          0,3,14,6,7,-12,0,4,5,14,14,15,-12,0,5,13,14,14,15,1,-10,0,7,1,13,14,14,15,1,1,-8,0,-2,1,4,13,14,14,45,
-          -3,6,1,7,-4,0,5,13,45,6,6,47,-6,14,1,15,-4,0,1,13,-5,14,
+          -5,14,1,15,-4,1,1,13,-6,14,1,29,-3,22,1,23,-4,0,1,21,-3,22,4,31,14,14,15,-4,1,-5,0,-3,1,8,13,14,14,15,
+          1,0,1,1,-4,0,-4,1,4,13,14,14,15,-3,0,1,1,-4,0,12,1,0,1,1,13,14,22,23,1,0,0,1,-6,0,10,1,0,21,22,1,0,1,
+          0,0,1,-6,0,7,1,0,0,14,1,0,1,-9,0,5,1,0,0,14,1,-14,0,2,14,1,-14,0,3,14,6,7,-12,0,4,5,14,14,15,-12,0,5,
+          13,14,14,15,1,-10,0,7,1,13,14,14,15,1,1,-8,0,-2,1,4,13,14,14,45,-3,6,1,7,-4,0,5,13,45,6,6,47,-6,14,1,
+          15,-4,0,1,13,-5,14,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_top","path":"tilesets/til_wall_top/til_wall_top.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_3D6F6C45","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":1.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_3D6F6C45","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_statue_1","path":"sprites/spr_statue_1/spr_statue_1.yy",},"x":96.0,"y":96.0,},
