@@ -17,6 +17,32 @@
 //audio_bus_main.effects[1] = delay;
 //audio_bus_main.effects[2] = lpf;
 
+global.controls_status = {
+    cipher: false,
+    move: false,
+    torch: false,
+    inspect: false,
+    interact: false,
+    put_down: false,
+    pick_up: false,
+    map: false,
+    setAll: function(enable = true) {
+        global.controls_status.cipher = enable;
+        global.controls_status.move = enable;
+        global.controls_status.torch = enable;
+        global.controls_status.inspect = enable;
+        global.controls_status.interact = enable;
+        global.controls_status.put_down = enable;
+        global.controls_status.pick_up = enable;
+        global.controls_status.map = true;
+    }
+};
+
+global.player_initial_pos = {
+    x: obj_player.x,
+    y: obj_player.y,
+    set: false,
+};
 
 global.volume = 3;
 
@@ -25,11 +51,139 @@ room_chunk_size = 16;
 global.room_chunk_size_pixels = tile_size*room_chunk_size;
 
 level = 0;
+global.level = level;
 function increaseLevel() {
     level++;
+    global.level = level;
 }
 
-show_debug_message($"RAN CREATE!!!!")
+var _title_layer = layer_get_id("TitleScreen");
+title_screen = {
+    title_layer: _title_layer,
+    title_text: layer_text_get_id(_title_layer, "GameTitleText"),
+    title_alpha: 1,
+    fading_title_out: false,
+};
+
+global.tutorial_info = {
+    player: obj_player,
+    initial_pos: global.player_initial_pos,
+    title_screen: title_screen,
+    waiting_for_shift: false,
+    shift_pressed: false,
+    esc_pressed: false,
+    waiting_for_esc: false,
+    last_tablet_count: 0,
+};
+
+tutorial_steps = [
+    {
+        message: "use [w a s d] to walk around",
+        complete: function() {
+            global.controls_status.inspect = true;
+            global.controls_status.pick_up = true;
+            global.controls_status.interact = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            var player = tutorial_info.player;
+            var initial_pos = tutorial_info.initial_pos;
+            var title_screen = tutorial_info.title_screen;
+            // check if they've walked at least 2 tiles in each directiond
+            if (!instance_exists(player) || !initial_pos.set) return false;
+            if (!title_screen.fading_title_out) {
+                var walked_far_enough = point_distance(player.x, player.y, initial_pos.x, initial_pos.y) > 16;
+                if (walked_far_enough) {
+                    title_screen.fading_title_out = true;
+                }
+            }
+            else if (title_screen.title_alpha > 0) {
+                // fade out
+                title_screen.title_alpha = max(0, title_screen.title_alpha - 0.025);
+                layer_text_alpha(title_screen.title_text, title_screen.title_alpha);
+            
+                if (title_screen.title_alpha <= 0) {
+                    layer_set_visible(title_screen.title_layer, false);
+                    title_screen.fading_title_out = false;
+                    return true;
+                }
+            }
+            return false;
+        },
+    }, {
+        message: "walk to a glyph tablet (tan).\nHit [r] to inspect or [e] to pick up.\ntry picking one up.",
+        complete: function() {},
+        checkCompleted: function(tutorial_info) {
+            var tablet_count = array_length(tutorial_info.player._inventory.tablets);
+            if (tablet_count > 0) {
+                //tutorial_info.last_tablet_count = tablet_count;
+                return true;
+            }
+            return false;
+        },
+    },
+    {
+        message: "pick up another glyph tablet using [e]. you can hold up to 3 items.",
+        complete: function() {
+            global.controls_status.put_down = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            var tablet_count = array_length(tutorial_info.player._inventory.tablets);
+            if (tablet_count > 1) {
+                //tutorial_info.last_tablet_count = tablet_count;
+                return true;
+            }
+            return false;
+        },
+    },
+    {
+        message: "put down a tablet by hitting [q]. this drops the first one.",
+        complete: function() {
+            global.controls_status.cipher = true;
+            global.tutorial_info.waiting_for_shift = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            var tablet_count = array_length(tutorial_info.player._inventory.tablets);
+            if (tablet_count < 2) {
+                //tutorial_info.last_tablet_count = tablet_count;
+                return true;
+            }
+            return false;
+        },
+    },
+    {
+        message: "press [shift] to view your shift cipher wheel",
+        complete: function() {
+            global.tutorial_info.waiting_for_esc = true;
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.shift_pressed;
+        },
+    },
+    {
+        message: "press [a] and [d] to rotate your shift cipher wheel. [esc] to close.",
+        complete: function() {
+            global.controls_status.setAll(true);
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.esc_pressed;
+        },
+    }
+];
+current_tutorial_step_i = 0;
+current_tutorial_step = tutorial_steps[current_tutorial_step_i];
+tutorial_complete = false;
+function next_tutorial_step() {
+    current_tutorial_step_i++;
+    if (current_tutorial_step_i >= array_length(tutorial_steps)) {
+        tutorial_complete = true;
+        layer_set_visible("ControlsUILayer", true);
+        layer_set_visible("TutorialUILayer", false);
+    } else {
+        current_tutorial_step = tutorial_steps[current_tutorial_step_i];
+        global.tutorials_text.set(current_tutorial_step.message);
+    }
+}
+
 room_width = global.room_chunk_size_pixels;
 room_height = global.room_chunk_size_pixels;
 
@@ -51,8 +205,23 @@ global.controls_text = {
     },
 };
 
-layer_set_visible("ControlsUILayer", true);
+global.tutorials_text = {
+    _standard_text: "",
+    _get_text_id: function () { // function instead of storing the value directly in case it changes
+        return layer_text_get_id("TutorialUILayer", "TutorialText");
+    },
+    set: function(str) {
+        layer_text_text(_get_text_id(), str);
+    },
+    reset: function() {
+        layer_text_text(_get_text_id(), _standard_text);
+    },
+};
+
+layer_set_visible("ControlsUILayer", false);
 layer_set_visible("TabletUILayer", true);
+layer_set_visible("TitleScreen", true);
+layer_set_visible("TutorialUILayer", true);
 
 instance_create_layer(obj_player.x, obj_player.y, "Tiles_Wall_Edge", obj_wall_outliner_lines);
 
