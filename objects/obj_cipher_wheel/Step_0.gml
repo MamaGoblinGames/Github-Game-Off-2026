@@ -7,8 +7,8 @@ if (is_open && !global.pause_player_controls) {
     var _dir = keyboard_check(ord("A")) - keyboard_check(ord("D"));
 
     if (_dir != 0) {
+        audio_play_sound(snd_metal_scrape_long, 1, false, random_range(0.2, 0.3), random_range(0.2, 0.5), _dir == 1 ? random_range(1.47, 1.5) : random_range(1.43, 1.47));
         if (key_hold_timer == 0) {
-            audio_play_sound(snd_metal_scrape_long, 1, false, global.volume * random_range(1.0, 1.3), random_range(1.1, 1.3), _dir == 1 ? random_range(1.07, 1.1) : random_range(0.93, 1.07));
             // First press
             target_angle += _dir * angle_step;
             key_hold_timer = key_initial_delay;
@@ -16,14 +16,13 @@ if (is_open && !global.pause_player_controls) {
         } else {
             key_hold_timer--;
             if (key_hold_timer == 0) {
-                audio_play_sound(snd_metal_scrape_long, 1, false, global.volume * random_range(0.7, 0.9), random_range(1.2, 1.3), _dir == 1 ? random_range(1.07, 1.1) : random_range(0.93, 1.07));
                 target_angle += _dir * angle_step;
                 key_hold_timer = key_repeat_rate;
             }
         }
     } else {
         key_hold_timer = 0;
-        //audio_stop_sound(snd_metal_scrape_long);
+        audio_stop_sound(snd_metal_scrape_long);
     }
     
     // Smoothly ease into the new notch
