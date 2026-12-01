@@ -44,7 +44,7 @@ global.player_initial_pos = {
     set: false,
 };
 
-global.volume = 3;
+global.volume = 10;
 global.torch_delete_chance = -1
 
 tile_size = 16;
@@ -296,7 +296,7 @@ layer_set_visible("TutorialUILayer", true);
 
 instance_create_layer(obj_player.x, obj_player.y, "Tiles_Wall_Edge", obj_wall_outliner_lines);
 
-_target_music_gain = global.volume * .05;
+_target_music_gain = global.volume * .10;
 _music_gain = 0; // start at 0, then fade in (in Step)
 _music_fade_time_seconds = 10;
 _music = audio_play_sound(snd_music_1, 1, true, _music_gain);
