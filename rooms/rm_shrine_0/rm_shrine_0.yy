@@ -36,8 +36,9 @@
         {"name":"g_Intensity","type":0,"value":"1",},
       ],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":{"name":"til_deco","path":"tilesets/til_deco/til_deco.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[
-          -5,14,1,15,-4,1,1,13,-23,14,-3,0,-12,14,-7,0,-9,14,-9,0,-6,14,1,22,-12,0,-2,14,2,22,1,-15,0,1,1,-15,
-          0,1,1,-15,0,1,1,-15,0,1,6,-12,0,-4,14,-9,0,-7,14,-7,0,-10,14,-3,0,-32,14,1,15,-4,14,1,13,-5,14,
+          -5,14,1,15,-4,1,1,13,-23,14,-3,0,-12,14,-2,0,1,1,-4,0,-9,14,-4,0,1,1,-4,0,-6,14,3,22,0,1,-10,0,-2,14,
+          2,22,1,-15,0,1,1,-15,0,1,1,-15,0,1,1,-8,0,1,1,-6,0,1,6,-6,0,1,1,-3,0,2,1,0,-4,14,-9,0,-7,14,-7,0,-10,
+          14,-3,0,-32,14,1,15,-4,14,1,13,-5,14,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_top","path":"tilesets/til_wall_top/til_wall_top.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_3D6F6C45_1","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_3D6F6C45_1","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_statue_1","path":"sprites/spr_statue_1/spr_statue_1.yy",},"x":16.0,"y":96.0,},
