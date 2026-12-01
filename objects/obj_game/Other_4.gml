@@ -82,6 +82,38 @@ if (asset_has_tags(room, "dynamic-maze", asset_room)) {
     obj_player.y = global.maze_center_chunk.yPixels + tile_size*5;
 }
 
+// Loot distribution
+pickup_spots = array_create(0)
+with obj_pickup_location {
+    array_push(other.pickup_spots, get_spot())
+    instance_destroy()
+}
+var to_fill = array_length(pickup_spots)
+
+if to_fill > 0 {
+    array_shuffle(pickup_spots)
+    
+    // Put key
+    var key_spot = array_pop(pickup_spots)
+    var key = instance_create_layer(key_spot.x, key_spot.y, "Instances_Lit", obj_cipher_key, {
+        x: key_spot.x,
+        y: key_spot.y
+    })
+    to_fill--
+    
+    // Fill the remaining spots
+    while to_fill > 0 {
+        to_fill--
+        var spot = array_pop(pickup_spots)
+        if random(1.0) < spot.chance {
+            instance_create_layer(spot.x, spot.y, "Instances_Lit", obj_artifact, {
+                x: spot.x,
+                y: spot.y
+            })
+        }
+    }
+}
+
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
 global.controls_text.reset();

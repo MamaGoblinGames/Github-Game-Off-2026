@@ -7,3 +7,4 @@ if (glyph_index == -1) {
 }
 image_index = glyph_index;
 type = "key";
+placed = false;
