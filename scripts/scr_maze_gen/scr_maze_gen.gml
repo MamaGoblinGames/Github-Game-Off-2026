@@ -348,15 +348,17 @@ function put_maze_to_room_chunks(maze, fixed_rooms) {
             var _chunk_x = _x*global.room_chunk_size_pixels;
             var _chunk_y = _y*global.room_chunk_size_pixels;
             var _payload = RoomLoader.TopLeft().Load(chunk, _chunk_x, _chunk_y);
-            var _tablets = _payload.GetInstances(obj_tablet)
-            if array_length(_tablets) > 0 {
-                var _tablet = _tablets[0]
-                if _tablet.has_light {
-                   var _tablet_light = _payload.GetInstances(obj_point_light)[0]
-                   if instance_exists(_tablet) and instance_exists(_tablet_light)
-                       _tablet.light = _tablet_light
-                }
-            }
+            
+            // COMMENT OUT: was crashing on level 2
+            //var _tablets = _payload.GetInstances(obj_tablet)
+            //if array_length(_tablets) > 0 {
+                //var _tablet = _tablets[0]
+                //if _tablet.has_light {
+                   //var _tablet_light = _payload.GetInstances(obj_point_light)[0]
+                   //if instance_exists(_tablet) and instance_exists(_tablet_light)
+                       //_tablet.light = _tablet_light
+                //}
+            //}
         }
     }
 }
