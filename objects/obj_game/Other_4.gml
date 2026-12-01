@@ -101,9 +101,28 @@ if to_fill > 0 {
     array_shuffle(pickup_spots)
     
     // Put key
+    var keys_to_place = 3 * global.level
     var key_spot = array_pop(pickup_spots)
     var key = instance_create_layer(key_spot.x, key_spot.y, "Instances_Lit", obj_cipher_key)
+    var key_id = key.glyph_index
     to_fill--
+    keys_to_place--
+    
+    // Put out additional keys depending on level
+    while to_fill > 0 and keys_to_place > 0 {
+        to_fill--
+        key_spot = array_pop(pickup_spots)
+        key = instance_create_layer(key_spot.x, key_spot.y, "Instances_Lit", obj_cipher_key, {
+            glyph_index: key_id
+        })
+    }
+    
+    // Add extra if some didn't get placed
+    if keys_to_place > 0 {
+        key = instance_create_layer(obj_player.x - 48, obj_player.y - 36, "Instances_Lit", obj_cipher_key, {
+            glyph_index: key_id
+        })
+    }
     
     // Fill the remaining spots
     while to_fill > 0 {
@@ -115,7 +134,7 @@ if to_fill > 0 {
     }
 }
 else if not instance_exists(obj_cipher_key){
-    instance_create_layer(obj_player.x - 48, obj_player.y - 48, "Instances_Lit", obj_cipher_key)
+    instance_create_layer(obj_player.x - 48, obj_player.y - 36, "Instances_Lit", obj_cipher_key)
 }
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
