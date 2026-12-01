@@ -60,6 +60,7 @@
   "resources":[
     {"id":{"name":"UIFont","path":"fonts/UIFont/UIFont.yy",},},
     {"id":{"name":"GMRoomLoader Info","path":"notes/GMRoomLoader Info/GMRoomLoader Info.yy",},},
+    {"id":{"name":"obj_ambience_control","path":"objects/obj_ambience_control/obj_ambience_control.yy",},},
     {"id":{"name":"obj_brazier","path":"objects/obj_brazier/obj_brazier.yy",},},
     {"id":{"name":"obj_cipher_key","path":"objects/obj_cipher_key/obj_cipher_key.yy",},},
     {"id":{"name":"obj_cipher_wheel","path":"objects/obj_cipher_wheel/obj_cipher_wheel.yy",},},
@@ -184,6 +185,7 @@
     {"id":{"name":"shd_light_smooth","path":"shaders/shd_light_smooth/shd_light_smooth.yy",},},
     {"id":{"name":"shd_light_squared_smooth","path":"shaders/shd_light_squared_smooth/shd_light_squared_smooth.yy",},},
     {"id":{"name":"shd_light_squared","path":"shaders/shd_light_squared/shd_light_squared.yy",},},
+    {"id":{"name":"snd_ambience_1","path":"sounds/snd_ambience_1/snd_ambience_1.yy",},},
     {"id":{"name":"snd_chime_1","path":"sounds/snd_chime_1/snd_chime_1.yy",},},
     {"id":{"name":"snd_chime_2","path":"sounds/snd_chime_2/snd_chime_2.yy",},},
     {"id":{"name":"snd_chime_3","path":"sounds/snd_chime_3/snd_chime_3.yy",},},
