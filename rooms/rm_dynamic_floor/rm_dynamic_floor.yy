@@ -12,8 +12,8 @@
     {"name":"inst_7729BEC7_1_1","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
     {"name":"inst_3568D334","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
     {"name":"inst_6DC14C8","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
-    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_74B4C3AB","path":"rooms/rm_dynamic_floor/rm_dynamic_floor.yy",},
+    {"name":"TabletZoomed","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

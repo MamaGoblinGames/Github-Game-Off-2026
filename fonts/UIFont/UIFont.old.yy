@@ -119,8 +119,8 @@
   "maintainGms1Font":false,
   "name":"UIFont",
   "parent":{
-    "name":"Tablets",
-    "path":"folders/Tablets.yy",
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
   },
   "pointRounding":0,
   "ranges":[
