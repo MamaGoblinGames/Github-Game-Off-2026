@@ -146,7 +146,6 @@ tutorial_steps = [
     {
         message: "Put down a tablet by hitting [q]. This drops the first one.",
         complete: function() {
-            global.controls_status.cipher = true;
             global.tutorial_info.waiting_for_shift = true;
         },
         checkCompleted: function(tutorial_info) {
@@ -198,6 +197,7 @@ tutorial_steps = [
         complete: function() {
             global.controls_status.setAll(true);
             global.tutorial_info.waiting_for_space = true;
+            global.controls_status.cipher = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.m_pressed >= 2;
