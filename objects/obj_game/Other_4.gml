@@ -2,7 +2,7 @@ var maze_rooms_across = level == 0 ? 1 : (3 + 2*level);
 room_width = global.room_chunk_size_pixels * maze_rooms_across;
 room_height = room_width;
 
-show_debug_message($"level={level}; rooms_across={maze_rooms_across}");
+if debug_mode show_debug_message($"level={level}; rooms_across={maze_rooms_across}");
 
 global.shadow_casters = tag_get_asset_ids("shadow_caster", asset_object);
 array_push(global.shadow_casters, global.wall_tilemap);
@@ -16,11 +16,11 @@ global.maze_center_chunk = {
     yPixels: floor(maze_height/2) * global.room_chunk_size_pixels,
 };
 
-show_debug_message($"tile_size={tile_size}; room_chunk_size={room_chunk_size}; room_width={room_width}; room_height={room_height}; maze_width={maze_width}; maze_height={maze_height}");
+if debug_mode show_debug_message($"tile_size={tile_size}; room_chunk_size={room_chunk_size}; room_width={room_width}; room_height={room_height}; maze_width={maze_width}; maze_height={maze_height}");
 
 /* Maze generation */
 if (asset_has_tags(room, "dynamic-maze", asset_room)) {
-    show_debug_message("[MAZE GEN] generating maze");
+    if debug_mode show_debug_message("[MAZE GEN] generating maze");
     var maze = ds_grid_create(maze_width, maze_height);
     ds_grid_clear(maze, 0);
     

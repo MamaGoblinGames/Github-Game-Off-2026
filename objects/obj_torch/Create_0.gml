@@ -8,7 +8,7 @@ particles = [flame, sparks]
 
 // Occasionally deletes itself to decrease torch presence
 if random(1.0) < global.torch_delete_chance {
-    show_debug_message("Removing torch")
+    if debug_mode show_debug_message("Removing torch")
     tilemap_set(layer_tilemap_get_id("Tiles_Interact"), 0, x, y)
     instance_destroy()
 }

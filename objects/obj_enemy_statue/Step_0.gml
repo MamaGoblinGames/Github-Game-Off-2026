@@ -41,8 +41,6 @@ if not paused {
             break
     }
     
-    show_debug_message(anger)
-    
     // Act on state
     if not lit or far_away {
         switch state {

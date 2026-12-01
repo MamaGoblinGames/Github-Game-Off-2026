@@ -6,7 +6,7 @@ if (scattered) {
 
     // Clean up once the sound finishes
     if (!audio_is_playing(scatter_snd)) {
-        show_debug_message($"destroying myself: idle_playing={audio_is_playing(idle_snd)}");
+        if debug_mode show_debug_message($"destroying myself: idle_playing={audio_is_playing(idle_snd)}");
         instance_destroy();
     }
     exit;
