@@ -127,14 +127,14 @@ with (obj_wall_outliner_lines) {
 
 // Update evil bugs of doom
 var bug_level = get_point_light_level(x, y) - 0.1
-if bug_level > 0.2 && global.level > 0 {
+if bug_level > 0.2 {
     if (global.bug_anger > 20){
         if not audio_is_playing(snd_skitter_away)
             audio_play_sound(snd_skitter_away, 10, false, 1.25*global.volume, random_range(0, 0.5), random_range(0.9, 1.1));
     } 
     global.bug_anger -= 2
 }
-global.bug_anger = clamp(global.bug_anger - bug_level/2, 0, 100)
+if global.level > 0 global.bug_anger = clamp(global.bug_anger - bug_level/2, 0, 100)
 if not audio_is_playing(snd_skitter_player) {
     audio_play_sound(snd_skitter_player, 5, false, global.bug_anger * global.volume / 100, random_range(0, 0.5), random_range(0.9, 1.1))
 }

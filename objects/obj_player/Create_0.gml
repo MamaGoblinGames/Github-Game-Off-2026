@@ -31,10 +31,10 @@ function addTabletToInventory(tablet_inst) {
         array_push(_inventory.tablets, tablet_inst);
         tablet_inst.pickUp();
         _reindexTabletInventory();
-        show_debug_message($"added tablet to inventory: {tablet_inst}")
+        if debug_mode show_debug_message($"added tablet to inventory: {tablet_inst}")
         return true;
     } else {
-        show_debug_message("could not add to inventory")
+        if debug_mode show_debug_message("could not add to inventory")
         return false;
     }
 }

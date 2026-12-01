@@ -28,7 +28,7 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":200.0,"y":200.0,},
         {"$GMRInstance":"v4","%Name":"inst_46656ED9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_46656ED9","objectId":{"name":"obj_slider","path":"objects/obj_slider/obj_slider.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_slider","path":"objects/obj_slider/obj_slider.yy",},"propertyId":{"name":"vy","path":"objects/obj_slider/obj_slider.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":1.0,"x":120.0,"y":72.0,},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":1.0,"x":120.0,"y":88.0,},
         {"$GMRInstance":"v4","%Name":"inst_41D59370","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_41D59370","objectId":{"name":"obj_torch","path":"objects/obj_torch/obj_torch.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_torch","path":"objects/obj_torch/obj_torch.yy",},"propertyId":{"name":"offset","path":"objects/obj_torch/obj_torch.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"-1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":-1.0,"scaleY":1.0,"x":60.0,"y":114.0,},
@@ -43,9 +43,9 @@
       ],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":{"name":"til_deco","path":"tilesets/til_deco/til_deco.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[
           -6,14,-4,0,-9,14,3,29,22,22,-4,0,-2,22,1,31,-5,14,-8,0,-2,14,1,13,-5,14,-8,0,-2,14,1,13,-5,14,-2,0,-2,
-          14,-3,0,-3,14,1,13,-3,14,6,22,14,0,0,14,14,-3,0,-2,14,-3,0,2,14,22,-4,0,-2,14,-3,0,-2,14,-9,0,-2,14,
-          -3,0,-2,14,-9,0,-2,14,-3,0,-2,14,-9,0,-2,14,-3,0,-2,14,-5,0,-2,6,-4,14,-3,0,-2,14,-3,0,-2,6,-6,14,-8,
-          0,-8,14,-8,0,-8,14,-8,0,-8,14,-3,0,-23,14,
+          14,3,1,0,0,-3,14,1,13,-3,14,6,22,14,0,0,14,14,-3,0,-2,14,-3,0,2,14,22,-4,0,-2,14,-3,0,-2,14,-9,0,-2,
+          14,-3,0,-2,14,-9,0,-2,14,-3,0,-2,14,-9,0,-2,14,-3,0,-2,14,-5,0,-2,6,-4,14,-3,0,-2,14,-3,0,-2,6,-6,14,
+          -8,0,-8,14,-8,0,-8,14,-8,0,-8,14,-3,0,-23,14,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_top","path":"tilesets/til_wall_top/til_wall_top.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[],"depth":900,"effectEnabled":true,"effectType":"none","gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_Lit","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall_Edge","depth":1000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall_Edge","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[-256,0,],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_lit","path":"tilesets/til_wall_lit/til_wall_lit.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},

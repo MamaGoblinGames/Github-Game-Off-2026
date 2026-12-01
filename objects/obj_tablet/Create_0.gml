@@ -14,10 +14,10 @@ function resetGlyphOptions() {
 }
 function chooseRandomGlyph() {
     var _len = array_length(global.available_glyphs);
-    show_debug_message($"available_glyphs1: {_len}");
+    if debug_mode show_debug_message($"available_glyphs1: {_len}");
     if (_len == 0) {
         global.available_glyphs = array_create_ext(spr_count, function(_i) { return _i; });
-        show_debug_message($"available_glyphs2: {array_length(global.available_glyphs)}");
+        if debug_mode show_debug_message($"available_glyphs2: {array_length(global.available_glyphs)}");
     }
     _len = array_length(global.available_glyphs);
 
