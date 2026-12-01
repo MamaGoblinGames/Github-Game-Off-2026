@@ -2,7 +2,7 @@
 
 function __RoomLoaderNoop() {}
 function __RoomLoaderLogBase(_message) {
-	show_debug_message($"[{__ROOMLOADER_NAME}] {_message}.");
+	if debug_mode show_debug_message($"[{__ROOMLOADER_NAME}] {_message}.");
 }
 function __RoomLoaderLog(_message) {
 	if (not ROOMLOADER_ENABLE_DEBUG) return;

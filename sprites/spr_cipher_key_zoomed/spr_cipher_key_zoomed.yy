@@ -30,7 +30,7 @@
   "height":200,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"c388f046-406b-46b0-a22d-18e8c0feb1ed","blendMode":3,"displayName":"Layer 2","isLocked":false,"name":"c388f046-406b-46b0-a22d-18e8c0feb1ed","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"ead98849-8847-45b8-8969-123ddb7ef2dc","blendMode":3,"displayName":"Layer 2","isLocked":false,"name":"ead98849-8847-45b8-8969-123ddb7ef2dc","opacity":50.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"9a508103-b10f-4cea-8b7e-c1d12b90a6bd","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"9a508103-b10f-4cea-8b7e-c1d12b90a6bd","opacity":85.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"3670e587-28fb-4d79-bdb2-861bd3748846","blendMode":0,"displayName":"default","isLocked":false,"name":"3670e587-28fb-4d79-bdb2-861bd3748846","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],

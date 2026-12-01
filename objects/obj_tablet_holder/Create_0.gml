@@ -14,10 +14,10 @@ function resetGlyphOptions() {
 }
 function chooseRandomGlyph() {
     var _len = array_length(global.available_holders);
-    show_debug_message($"available_holders1: {_len}");
+    if debug_mode show_debug_message($"available_holders1: {_len}");
     if (_len == 0) {
         global.available_holders = array_create_ext(spr_count, function(_i) { return _i; });
-        show_debug_message($"available_holders2: {array_length(global.available_holders)}");
+        if debug_mode show_debug_message($"available_holders2: {array_length(global.available_holders)}");
     }
     _len = array_length(global.available_holders);
 
@@ -68,7 +68,7 @@ function _countSolved() {
 }
 
 function _checkSolve() {
-    show_debug_message($"shifted {_decodedGlyphIndex}; im_ind {image_index}; cipher_ind {obj_cipher_key.image_index}");
+    if debug_mode show_debug_message($"shifted {_decodedGlyphIndex}; im_ind {image_index}; cipher_ind {obj_cipher_key.image_index}");
     return _tablet.type == "glyph"
         &&_tablet.glyph_index == _decodedGlyphIndex;
 }
