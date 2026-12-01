@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_enemy_statue",
-    "path":"sprites/spr_enemy_statue/spr_enemy_statue.yy",
+    "name":"spr_statue_ruined",
+    "path":"sprites/spr_statue_ruined/spr_statue_ruined.yy",
   },
   "spriteMaskId":null,
   "visible":true,

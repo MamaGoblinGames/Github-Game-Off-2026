@@ -244,6 +244,7 @@
     {"id":{"name":"spr_scarab","path":"sprites/spr_scarab/spr_scarab.yy",},},
     {"id":{"name":"spr_slider","path":"sprites/spr_slider/spr_slider.yy",},},
     {"id":{"name":"spr_statue_1","path":"sprites/spr_statue_1/spr_statue_1.yy",},},
+    {"id":{"name":"spr_statue_ruined","path":"sprites/spr_statue_ruined/spr_statue_ruined.yy",},},
     {"id":{"name":"spr_tablet_zoomed","path":"sprites/spr_tablet_zoomed/spr_tablet_zoomed.yy",},},
     {"id":{"name":"spr_tablet","path":"sprites/spr_tablet/spr_tablet.yy",},},
     {"id":{"name":"spr_til_deco","path":"sprites/spr_til_deco/spr_til_deco.yy",},},
