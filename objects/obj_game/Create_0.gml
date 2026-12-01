@@ -69,6 +69,7 @@ global.tutorial_info = {
     player: obj_player,
     wall_torch: obj_torch,
     player_torch: obj_item_torch,
+    exit_door: obj_exit_door,
     initial_pos: global.player_initial_pos,
     title_screen: title_screen,
     waiting_for_shift: false,
@@ -82,7 +83,7 @@ global.tutorial_info = {
 
 tutorial_steps = [
     {
-        message: "use [w a s d] to walk around",
+        message: "Use [w a s d] to walk around.",
         complete: function() {
             global.controls_status.inspect = true;
             global.controls_status.pick_up = true;
@@ -114,7 +115,7 @@ tutorial_steps = [
             return false;
         },
     }, {
-        message: "walk to a tan glyph tablet.\nhit [r] to inspect or [e] to pick up.\ntry picking one up.",
+        message: "Walk to a tan glyph tablet.\nHit [r] to inspect or [e] to pick up.\nTry picking one up.",
         complete: function() {},
         checkCompleted: function(tutorial_info) {
             var tablet_count = array_length(tutorial_info.player._inventory.tablets);
@@ -126,7 +127,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "pick up another glyph tablet using [e].\nyou can hold up to 3 items.",
+        message: "Pick up another glyph tablet using [e].\nYou can hold up to 3 items.",
         complete: function() {
             global.controls_status.put_down = true;
         },
@@ -140,7 +141,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "put down a tablet by hitting [q]. this drops the first one.",
+        message: "Put down a tablet by hitting [q]. This drops the first one.",
         complete: function() {
             global.controls_status.cipher = true;
             global.tutorial_info.waiting_for_shift = true;
@@ -155,7 +156,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "press [shift] to view your shift cipher wheel",
+        message: "Press [shift] to view your shift cipher wheel.",
         complete: function() {
             global.tutorial_info.waiting_for_esc = true;
         },
@@ -164,7 +165,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "press [a] and [d] to rotate your shift cipher wheel. [esc] to close.",
+        message: "Press [a] and [d] to rotate your shift cipher wheel. [esc] to close.\nYou'll learn more about this soon.",
         complete: function() {
             // can already interact, so don't need to do anything
         },
@@ -173,7 +174,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "light your torch by touching it to a lit flame.\ngo light it on one of the braziers.",
+        message: "You can light your torch by touching it to a lit flame.\nGo light it on one of the braziers.\nYour torch burns out, so you'll need to relight it often.",
         complete: function() {
             global.controls_status.torch = true;
             global.tutorial_info.waiting_for_space = true;
@@ -183,22 +184,46 @@ tutorial_steps = [
         },
     },
     {
-        message: "try using [e] to light a torch on the wall.\nyou can use [e] on a lit wall torch to put it out.\nwall torches burn out slowly on their own.",
+        message: "Try using [e] to light one of the wall torches.\nYou can also use [e] on a lit wall torch to put it out.\nWall torches burn out slowly on their own.",
         complete: function() {
             global.controls_status.torch = true;
             global.tutorial_info.waiting_for_space = true;
         },
         checkCompleted: function(tutorial_info) {
-            return tutorial_info.wall_torch.light.radius > 0;
+            var lit = false;
+            with tutorial_info.wall_torch {
+                if (light.radius > 0) {
+                    lit = true;
+                }
+            }
+            return lit;
         },
     },
     {
-        message: "parts of the maze can shift in the dark.\nthere might be times when you want this to happen.\nhide your torch by holding [space].",
+        message: "Parts of the maze can shift in the dark.\nThere might be times when you want this to happen.\nHide your torch by holding [space].",
         complete: function() {
             global.controls_status.setAll(true);
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.space_pressed;
+        },
+    },
+    {
+        message: "To enter the next level of the maze, you'll need to place the correct\nGlyphs on the pedestals. It's not as simple as matching the glyphs.\nYou'll need the cypher key to know how many times to turn your\ncipher wheel. Inspect the gray cipher key tablet to determine the number\nof turns or use an already solved glyph pair to determine it.",
+        complete: function() {
+            global.controls_status.setAll(true);
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.exit_door.moved;
+        },
+    },
+    {
+        message: "You've solved your first shift cipher code. Use [e] to decend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Forgotten Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
+        complete: function() {
+            global.controls_status.setAll(true);
+        },
+        checkCompleted: function(tutorial_info) {
+            return false;
         },
     },
 ];
