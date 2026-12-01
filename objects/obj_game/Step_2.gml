@@ -1,0 +1,13 @@
+if (level == 0 && !tutorial_complete) {
+    global.tutorial_info.player = obj_player;
+    global.tutorial_info.wall_torch = obj_torch;
+    global.tutorial_info.player_torch = obj_item_torch;
+    global.tutorial_info.initial_pos = global.player_initial_pos;
+    global.tutorial_info.title_screen = title_screen;
+    
+    show_debug_message($"info={global.tutorial_info}")
+    if (current_tutorial_step.checkCompleted(global.tutorial_info)) {
+        current_tutorial_step.complete();
+        next_tutorial_step();
+    }
+}

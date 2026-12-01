@@ -4,6 +4,8 @@
 // Inherit the parent event
 event_inherited();
 
+global.pause_player_controls = true;
+
 global.facing = 1;
 
 footstep_sounds = [

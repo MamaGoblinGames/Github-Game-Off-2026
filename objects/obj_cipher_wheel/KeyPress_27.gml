@@ -1,4 +1,4 @@
-if is_open {
+if is_open and !global.pause_player_controls and global.controls_status.cipher {
     is_open = false
     global.controls_text.reset();
     audio_stop_sound(snd_cipher_close);

@@ -26,5 +26,5 @@ if (_solved && _decodedGlyphIndex >= 0) {
         image_angle,
         c_white,
         1
-   );
+    );
 }
