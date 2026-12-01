@@ -62,6 +62,7 @@
   },
   "name":"Github Game Off 2026",
   "resources":[
+    {"id":{"name":"HoverFont","path":"fonts/HoverFont/HoverFont.yy",},},
     {"id":{"name":"TitleFont","path":"fonts/TitleFont/TitleFont.yy",},},
     {"id":{"name":"UIFont","path":"fonts/UIFont/UIFont.yy",},},
     {"id":{"name":"GMRoomLoader Info","path":"notes/GMRoomLoader Info/GMRoomLoader Info.yy",},},

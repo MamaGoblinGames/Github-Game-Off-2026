@@ -4,6 +4,9 @@ event_inherited();
 is_highlighted = false;
 _highlight_style = "trace";
 _isShown = true;
+prompt_alpha = 0;
+_interact_text = "interact";
+_inspect_text = "inspect";
 
 function canInteract() {
     return true;

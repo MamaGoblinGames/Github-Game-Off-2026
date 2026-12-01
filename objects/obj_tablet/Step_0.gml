@@ -1,3 +1,5 @@
+event_inherited();
+
 if _status == "picked up" {
     var this_follow_speed = follow_speed/(inventoryPos+1);
     var this_x_offset = (inventoryPos) * 6 * -global.facing - 5 * global.facing;

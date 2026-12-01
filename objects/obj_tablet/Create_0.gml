@@ -1,6 +1,9 @@
 // Inherit the parent event
 event_inherited();
 
+_interact_text = "pick up";
+_inspect_text = "view";
+
 follow_speed = 0.1;
 _status = "on ground";
 inventoryPos = -1;

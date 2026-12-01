@@ -42,6 +42,10 @@ function canInteract() {
     return !_solved;
 }
 
+function canInspect() {
+    return false;
+}
+
 function interact() {
     if (_tablet == noone) {
         _place();

@@ -167,7 +167,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "Try using [e] to light one of the wall torches.\nYou can also use [e] on a lit wall torch to put it out.\nWall torches burn out slowly on their own.",
+        message: "Try using [e] to light one of the wall torches.\nYou can also use [r] on a lit wall torch to put it out.\nWall torches burn out slowly on their own.",
         complete: function() {
             global.controls_status.torch = true;
             global.tutorial_info.waiting_for_space = true;

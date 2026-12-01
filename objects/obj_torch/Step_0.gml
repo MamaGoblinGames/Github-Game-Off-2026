@@ -1,3 +1,5 @@
+event_inherited();
+
 if not paused {
     part_system_position(flame, x+ offset, y+3);
     
