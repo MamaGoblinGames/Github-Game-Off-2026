@@ -9,6 +9,7 @@
     {"name":"inst_A08469D1_1_1_1","path":"rooms/rm_shrine_4/rm_shrine_4.yy",},
     {"name":"inst_D11855","path":"rooms/rm_shrine_4/rm_shrine_4.yy",},
     {"name":"inst_6CBC856B","path":"rooms/rm_shrine_4/rm_shrine_4.yy",},
+    {"name":"inst_4F0CEC5E","path":"rooms/rm_shrine_4/rm_shrine_4.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -24,6 +25,7 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":68.0,"y":120.0,},
       ],"layers":[],"name":"Instances_Lighting","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances_Lit","depth":500,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
+        {"$GMRInstance":"v4","%Name":"inst_4F0CEC5E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":4,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4F0CEC5E","objectId":{"name":"obj_statue","path":"objects/obj_statue/obj_statue.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":45.0,"y":128.0,},
         {"$GMRInstance":"v4","%Name":"inst_A08469D1_1_1_1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":6,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_A08469D1_1_1_1","objectId":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},"propertyId":{"name":"glyph_index","path":"objects/obj_tablet/obj_tablet.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"6",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":68.0,"y":120.0,},
@@ -36,9 +38,7 @@
           -5,14,1,15,-4,1,1,13,-69,14,1,22,-15,14,1,1,-5,0,-5,1,-5,0,1,1,-15,0,1,1,-15,0,1,1,-5,0,-5,1,-5,0,1,
           6,-7,14,1,1,-76,14,1,15,-4,14,1,13,-5,14,
         ],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_top","path":"tilesets/til_wall_top/til_wall_top.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[
-        {"$GMRSpriteGraphic":"v1","%Name":"graphic_3D6F6C45_1_1_1","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":4.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_3D6F6C45_1_1_1","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_statue_1","path":"sprites/spr_statue_1/spr_statue_1.yy",},"x":16.0,"y":96.0,},
-      ],"depth":900,"effectEnabled":true,"effectType":"none","gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_Lit","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRAssetLayer":"","%Name":"Assets_Lit","assets":[],"depth":900,"effectEnabled":true,"effectType":"none","gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_Lit","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Wall_Edge","depth":1000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Wall_Edge","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":16,"SerialiseWidth":16,"TileCompressedData":[-256,0,],"TileDataFormat":1,},"tilesetId":{"name":"til_wall_lit","path":"tilesets/til_wall_lit/til_wall_lit.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_Ground","depth":1100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Ground","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":null,"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4292079103,"depth":1200,"effectEnabled":true,"effectType":"_filter_contrast","gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":true,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[

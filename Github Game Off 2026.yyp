@@ -10,7 +10,6 @@
   },
   "defaultScriptType":1,
   "Folders":[
-    {"$GMFolder":"","%Name":"Enemies","folderPath":"folders/Enemies.yy","name":"Enemies","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"GMRoomLoader","folderPath":"folders/GMRoomLoader.yy","name":"GMRoomLoader","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"(System)","folderPath":"folders/GMRoomLoader/(System).yy","name":"(System)","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -20,6 +19,7 @@
     {"$GMFolder":"","%Name":"Debug View","folderPath":"folders/GMRoomLoader/(System)/Debug View.yy","name":"Debug View","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Interactables","folderPath":"folders/Interactables.yy","name":"Interactables","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Statues","folderPath":"folders/Interactables/Statues.yy","name":"Statues","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Enemies","folderPath":"folders/Interactables/Statues/Enemies.yy","name":"Enemies","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Tablets","folderPath":"folders/Interactables/Tablets.yy","name":"Tablets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Lighting","folderPath":"folders/Lighting.yy","name":"Lighting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Basics","folderPath":"folders/Lighting/Basics.yy","name":"Basics","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -89,6 +89,7 @@
     {"id":{"name":"obj_screen_fader","path":"objects/obj_screen_fader/obj_screen_fader.yy",},},
     {"id":{"name":"obj_shadow_caster_parent","path":"objects/obj_shadow_caster_parent/obj_shadow_caster_parent.yy",},},
     {"id":{"name":"obj_slider","path":"objects/obj_slider/obj_slider.yy",},},
+    {"id":{"name":"obj_statue","path":"objects/obj_statue/obj_statue.yy",},},
     {"id":{"name":"obj_tablet_holder","path":"objects/obj_tablet_holder/obj_tablet_holder.yy",},},
     {"id":{"name":"obj_tablet_zoomed","path":"objects/obj_tablet_zoomed/obj_tablet_zoomed.yy",},},
     {"id":{"name":"obj_tablet","path":"objects/obj_tablet/obj_tablet.yy",},},

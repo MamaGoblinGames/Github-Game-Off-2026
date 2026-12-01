@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Enemies",
-    "path":"folders/Enemies.yy",
+    "path":"folders/Interactables/Statues/Enemies.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
