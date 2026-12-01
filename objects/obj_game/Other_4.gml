@@ -95,10 +95,7 @@ if to_fill > 0 {
     
     // Put key
     var key_spot = array_pop(pickup_spots)
-    var key = instance_create_layer(key_spot.x, key_spot.y, "Instances_Lit", obj_cipher_key, {
-        x: key_spot.x,
-        y: key_spot.y
-    })
+    var key = instance_create_layer(key_spot.x, key_spot.y, "Instances_Lit", obj_cipher_key)
     to_fill--
     
     // Fill the remaining spots
@@ -106,15 +103,29 @@ if to_fill > 0 {
         to_fill--
         var spot = array_pop(pickup_spots)
         if random(1.0) < spot.chance {
-            instance_create_layer(spot.x, spot.y, "Instances_Lit", obj_artifact, {
-                x: spot.x,
-                y: spot.y
-            })
+            instance_create_layer(spot.x, spot.y, "Instances_Lit", obj_artifact)
         }
     }
 }
+else if not instance_exists(obj_cipher_key){
+    instance_create_layer(obj_player.x - 48, obj_player.y - 48, "Instances_Lit", obj_cipher_key)
+}
 
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
+
+// Pathfinding stuff
+var _tile_w = tilemap_get_tile_width(global.wall_tilemap)
+var _tile_h = tilemap_get_tile_height(global.wall_tilemap)
+var _map_w = tilemap_get_width(global.wall_tilemap)
+var _map_h = tilemap_get_height(global.wall_tilemap)
+global.pathfinding_grid = mp_grid_create(0, 0, _map_w, _map_h, _tile_w, _tile_h)
+for (var _map_x = 0; _map_x < _map_w; _map_x++) {
+    for (var _map_y = 0; _map_y < _map_h; _map_y++) {
+        if (tile_get_index(tilemap_get(global.wall_tilemap, _map_x, _map_y)) > 0) {
+            mp_grid_add_cell(global.pathfinding_grid, _map_x, _map_y)
+        }
+    }
+}
 
 global.controls_text.reset();
 
