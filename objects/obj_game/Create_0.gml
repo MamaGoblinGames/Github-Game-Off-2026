@@ -1,21 +1,21 @@
 //sound shabang
-reverb = audio_effect_create(AudioEffectType.Reverb1);
-reverb.size = .5;
-reverb.damp = .4;
-reverb.mix = .5;
-
-delay = audio_effect_create(AudioEffectType.Delay);
-delay.time = .1;
-delay.feedback = .3;
-delay.mix = .25;
-
-lpf = audio_effect_create(AudioEffectType.LPF2);
-lpf.cutoff = 2000;
-
-
-audio_bus_main.effects[0] = reverb;
-audio_bus_main.effects[1] = delay;
-audio_bus_main.effects[2] = lpf;
+//reverb = audio_effect_create(AudioEffectType.Reverb1);
+//reverb.size = .5;
+//reverb.damp = .4;
+//reverb.mix = .5;
+//
+//delay = audio_effect_create(AudioEffectType.Delay);
+//delay.time = .1;
+//delay.feedback = .3;
+//delay.mix = .25;
+//
+//lpf = audio_effect_create(AudioEffectType.LPF2);
+//lpf.cutoff = 2000;
+//
+//
+//audio_bus_main.effects[0] = reverb;
+//audio_bus_main.effects[1] = delay;
+//audio_bus_main.effects[2] = lpf;
 
 global.controls_status = {
     cipher: false,
@@ -44,7 +44,7 @@ global.player_initial_pos = {
     set: false,
 };
 
-global.volume = 6;
+global.volume = 3;
 
 tile_size = 16;
 room_chunk_size = 16;
@@ -225,7 +225,7 @@ layer_set_visible("TutorialUILayer", true);
 
 instance_create_layer(obj_player.x, obj_player.y, "Tiles_Wall_Edge", obj_wall_outliner_lines);
 
-_target_music_gain = global.volume * .1;
+_target_music_gain = global.volume * .05;
 _music_gain = 0; // start at 0, then fade in (in Step)
 _music_fade_time_seconds = 10;
 _music = audio_play_sound(snd_music_1, 1, true, _music_gain);
