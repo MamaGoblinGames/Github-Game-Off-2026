@@ -26,6 +26,7 @@ global.controls_status = {
     put_down: false,
     pick_up: false,
     map: false,
+    hints: false,
     setAll: function(enable = true) {
         global.controls_status.cipher = enable;
         global.controls_status.move = enable;
@@ -34,7 +35,8 @@ global.controls_status = {
         global.controls_status.interact = enable;
         global.controls_status.put_down = enable;
         global.controls_status.pick_up = enable;
-        global.controls_status.map = true;
+        global.controls_status.map = enable;
+        global.controls_status.hints = enable;
     }
 };
 
@@ -256,7 +258,7 @@ maze_height = floor((room_height/tile_size/room_chunk_size));
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
 global.controls_text = {
-    _standard_text: "[WASD] move  |  [Q] drop item  |  [M] map  |  [SHIFT] cipher wheel  |  [SPACE] hide torch",
+    _standard_text: "[WASD] move  |  [Q] drop item  |  [M] map  |  [SHIFT] cipher wheel  |  [SPACE] hide torch  |  [H] hints",
     _get_text_id: function () { // function instead of storing the value directly in case it changes
         return layer_text_get_id("ControlsUILayer", "ControlsHelpUI");
     },
