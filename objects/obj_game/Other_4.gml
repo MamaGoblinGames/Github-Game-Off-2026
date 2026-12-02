@@ -154,7 +154,7 @@ for (var _map_x = 0; _map_x < _map_w; _map_x++) {
 }
 
 if level == 0 {
-    global.tutorials_text.set("use [wasd] to walk around");
+    global.tutorials_text.set(tutorial_steps[0].message);
     global.controls_status.setAll(false);
     global.controls_status.move = true;
 }

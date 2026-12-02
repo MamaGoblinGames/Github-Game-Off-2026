@@ -86,7 +86,7 @@ global.tutorial_info = {
 
 tutorial_steps = [
     {
-        message: "Use [w a s d] to walk around.",
+        message: "While lost in a sand storm, you stumble across an ancient\nstructure, revealed by the shifting sands in the storm.\nYou take shelter in what looks like just the tip\nof something much larger, buried and lost to time.\n\nUse [w a s d] to walk around.",
         complete: function() {
             global.controls_status.inspect = true;
             global.controls_status.pick_up = true;
