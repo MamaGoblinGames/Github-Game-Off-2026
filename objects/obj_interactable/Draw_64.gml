@@ -1,5 +1,5 @@
 // In the interactable object's Draw GUI event
-if (prompt_alpha <= 0) exit;
+if (prompt_alpha <= 0 || paused || global.tutorial_info.hide_hover_text) exit;
     
 var _controls = [];
 if (canInteract()) {

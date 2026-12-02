@@ -82,6 +82,7 @@ global.tutorial_info = {
     waiting_for_m: false,
     m_pressed: 0,
     last_tablet_count: 0,
+    hide_hover_text: true,
 };
 
 tutorial_steps = [
@@ -216,6 +217,8 @@ tutorial_steps = [
         message: "Press [a] and [d] to rotate your shift cipher wheel. [esc] to close.",
         complete: function() {
             global.controls_status.setAll(true);
+            global.tutorial_info.hide_hover_text = false;
+            layer_set_visible("ControlsUILayer", true);
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.esc_pressed;
