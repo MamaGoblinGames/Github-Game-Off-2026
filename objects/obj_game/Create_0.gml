@@ -87,7 +87,7 @@ global.tutorial_info = {
 
 tutorial_steps = [
     {
-        message: "While lost in a sand storm, you stumble across an ancient\nstructure, revealed by the shifting sands in the storm.\nYou take shelter in what looks like just the tip\nof something much larger, buried and lost to time.\n\nUse [w a s d] to walk around.",
+        message: "While lost in a sand storm, you stumble across an ancient\nstructure, revealed by the shifting sands in the storm.\nYou take shelter in what looks like just the tip\nof something much larger, buried and lost to time.\n\nUse [W A S D] to walk around.",
         complete: function() {
             global.controls_status.inspect = true;
             global.controls_status.pick_up = true;
@@ -119,47 +119,36 @@ tutorial_steps = [
             return false;
         },
     }, {
-        message: "Walk to a tan glyph tablet.\nHit [r] to inspect or [e] to pick up.\nTry picking one up.",
-        complete: function() {},
-        checkCompleted: function(tutorial_info) {
-            var tablet_count = array_length(tutorial_info.player._inventory.tablets);
-            if (tablet_count > 0) {
-                //tutorial_info.last_tablet_count = tablet_count;
-                return true;
-            }
-            return false;
-        },
-    },
-    {
-        message: "Pick up another glyph tablet using [e].\nYou can hold up to 3 items.",
+        message: "Walk to a tan glyph tablet.\nHit [R] to view (then [ESC] to close) or [E] to pick up.\n\nTry picking one as many tablets as you can.",
         complete: function() {
+            global.controls_status.pick_up = false;
+            global.controls_status.interact = false;
             global.controls_status.put_down = true;
         },
         checkCompleted: function(tutorial_info) {
             var tablet_count = array_length(tutorial_info.player._inventory.tablets);
-            if (tablet_count > 1) {
-                //tutorial_info.last_tablet_count = tablet_count;
+            if (tablet_count == tutorial_info.player._inventory.maxTablets) {
                 return true;
             }
             return false;
         },
     },
     {
-        message: "Put down a tablet by hitting [q]. This drops the first one.",
+        message: "You can only hold 3 items at a time.\nUse [Q] to drop the first item you're holding.\n\nNow drop all 3 tablets.",
         complete: function() {
-            global.tutorial_info.waiting_for_shift = true;
+            global.controls_status.pick_up = true;
+            global.controls_status.interact = true;
         },
         checkCompleted: function(tutorial_info) {
             var tablet_count = array_length(tutorial_info.player._inventory.tablets);
-            if (tablet_count < 2) {
-                //tutorial_info.last_tablet_count = tablet_count;
+            if (tablet_count == 0) {
                 return true;
             }
             return false;
         },
     },
     {
-        message: "You can light your torch by touching it to a lit flame.\nGo light it on one of the braziers.\nYour torch burns out, so you'll need to relight it often.",
+        message: "You can light your torch by touching it to a lit flame.\nYour torch burns out, so you'll need to relight it often.\n\nGo light it on one of the braziers.",
         complete: function() {
             global.controls_status.torch = true;
         },
@@ -168,7 +157,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "Try using [e] to light one of the wall torches.\nYou can also use [r] on a lit wall torch to put it out.\nWall torches burn out slowly on their own.",
+        message: "Try using [E] to light one of the wall torches.\nYou can also use [R] on a lit wall torch to put it out.\nWall torches burn out slowly on their own.",
         complete: function() {
             global.controls_status.torch = true;
             global.tutorial_info.waiting_for_space = true;
@@ -184,7 +173,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "Parts of the maze can shift in the dark.\nThere might be times when you want this to happen.\nHide your torch by holding [space].",
+        message: "Parts of the maze can shift in the dark.\nThere might be times when you want this to happen.\nHide your torch by holding [SPACE].",
         complete: function() {
             global.controls_status.setAll(true);
             global.tutorial_info.waiting_for_m = true;
@@ -194,18 +183,18 @@ tutorial_steps = [
         },
     },
     {
-        message: "Hit [m] to zoom out, then hit [m] again to zoom back in.",
+        message: "Hit [M] to zoom out, then hit [M] again to zoom back in.",
         complete: function() {
             global.controls_status.setAll(true);
-            global.tutorial_info.waiting_for_space = true;
-            global.controls_status.cipher = true;
+            global.controls_status.cipher = true; 
+            global.tutorial_info.waiting_for_shift = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.m_pressed >= 2;
         },
     },
     {
-        message: "Press [shift] to view your shift cipher wheel.",
+        message: "Press [SHIFT] to view your shift cipher wheel.",
         complete: function() {
             global.tutorial_info.waiting_for_esc = true;
         },
@@ -214,7 +203,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "Press [a] and [d] to rotate your shift cipher wheel. [esc] to close.",
+        message: "Press [A] and [D] to rotate your shift cipher wheel. [ESC] to close.",
         complete: function() {
             global.controls_status.setAll(true);
             global.tutorial_info.hide_hover_text = false;
@@ -225,7 +214,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "To enter the next level of the maze, you'll need to place the correct\nGlyphs on the pedestals. It's not as simple as matching the glyphs.\nYou'll need the cypher key to know how many times to turn your\ncipher wheel. Inspect the gray cipher key tablet to determine the number\nof turns or use an already solved glyph pair to determine it.\nUse [e] to place or remove a tablet from a pedestal.",
+        message: "To enter the next level of the maze, you'll need to place the correct\nglyphs on the pedestals. It's not as simple as matching the glyphs.\nYou'll need the cypher key to know how many times to turn your\ncipher wheel. Inspect the gray cipher key tablet to determine the number\nof turns or use an already solved glyph pair to determine it.\nUse [E] to place or remove a tablet from a pedestal.",
         complete: function() {
             global.controls_status.setAll(true);
         },
@@ -234,7 +223,7 @@ tutorial_steps = [
         },
     },
     {
-        message: "You've solved your first shift cipher code. Use [e] to descend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Old Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
+        message: "You've solved your first shift cipher code. Use [E] to descend the stairs\ndeeper into the Shifting Pantheon and discover the Crypt of the Old Gods.\n\nBeware of what lurks in the dark.\nBeware of the shifting maze.\nEach floor's maze is larger than the last.",
         complete: function() {
             global.controls_status.setAll(true);
         },
@@ -267,7 +256,7 @@ maze_height = floor((room_height/tile_size/room_chunk_size));
 global.wall_tilemap = layer_tilemap_get_id("Tiles_Wall");
 
 global.controls_text = {
-    _standard_text: "[wasd] move  |  [q] drop item  |  [m] map  |  [shift] cipher wheel  |  [space] hide torch",
+    _standard_text: "[WASD] move  |  [Q] drop item  |  [M] map  |  [SHIFT] cipher wheel  |  [SPACE] hide torch",
     _get_text_id: function () { // function instead of storing the value directly in case it changes
         return layer_text_get_id("ControlsUILayer", "ControlsHelpUI");
     },

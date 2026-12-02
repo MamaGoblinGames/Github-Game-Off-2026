@@ -3,10 +3,10 @@ if (prompt_alpha <= 0 || paused || global.tutorial_info.hide_hover_text) exit;
     
 var _controls = [];
 if (canInteract()) {
-    array_push(_controls, $"[e] {_interact_text}");
+    array_push(_controls, $"[E] {_interact_text}");
 }
 if (canInspect()) {
-    array_push(_controls, $"[r] {_inspect_text}");
+    array_push(_controls, $"[R] {_inspect_text}");
 }
 var _text = string_join_ext(" | ", _controls);
 if _text == "" exit;

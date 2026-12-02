@@ -28,13 +28,13 @@ function _open(_new_sel_tablet) {
     y_offset = slide_distance
     obj_game.pause_all()
     if (selected_tablet.canPickup()) {
-        global.controls_text.set("[e] pick up  |  [esc] close");
+        global.controls_text.set("[E] pick up  |  [ESC] close");
     }
     else if (selected_tablet.isPickedUp()) {
-        global.controls_text.set("[q] drop  |  [esc] close");
+        global.controls_text.set("[Q] drop  |  [ESC] close");
     }
     else {
-        global.controls_text.set("[esc] close");
+        global.controls_text.set("[ESC] close");
     }
 }
 function _close() {
