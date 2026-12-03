@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_brazier",
   "bboxMode":2,
-  "bbox_bottom":15,
+  "bbox_bottom":18,
   "bbox_left":0,
   "bbox_right":15,
   "bbox_top":-8,
