@@ -94,6 +94,7 @@ tutorial_steps = [
             global.controls_status.inspect = true;
             global.controls_status.pick_up = true;
             global.controls_status.interact = true;
+            global.controls_status.hints = true;
         },
         checkCompleted: function(tutorial_info) {
             var player = tutorial_info.player;
@@ -121,7 +122,7 @@ tutorial_steps = [
             return false;
         },
     }, {
-        message: "Walk to a tan glyph tablet.\nHit [R] to view (then [ESC] to close) or [E] to pick up.\n\nTry picking one as many tablets as you can.",
+        message: "Walk over to the glyph tablets laying on the floor to the right.\nHit [R] to view (then [ESC] to close) or [E] to pick up.\n\nTry picking one as many tablets as you can.",
         complete: function() {
             global.controls_status.pick_up = false;
             global.controls_status.interact = false;
@@ -287,6 +288,7 @@ layer_set_visible("ControlsUILayer", false);
 layer_set_visible("TabletUILayer", true);
 layer_set_visible("TitleScreen", true);
 layer_set_visible("TutorialUILayer", true);
+layer_set_visible("HintsUILayer", false);
 
 instance_create_layer(obj_player.x, obj_player.y, "Tiles_Wall_Edge", obj_wall_outliner_lines);
 
@@ -320,7 +322,6 @@ target_zoom_multiplier = 5;
 function pause_all() {
     paused = true
     with obj_pausable_parent pause()
-    layer_set_visible("PauseUILayer", true)
 }
 
 function unpause_all() {
@@ -433,6 +434,92 @@ cull_total_instances = instance_count;
 cull_last_active = -1;
 // objects that must stay active regardless of camera position
 cull_always_active = [obj_player, obj_cipher_wheel, obj_tablet_zoomed];
+
+hints_ui = {
+    _layer: "HintsUILayer",
+    _label: "hint_label",
+    _title: "hint_title",
+    _body: "hint_body",
+    is_revealed: false,
+    is_shown: false,
+    _i: 0,
+    _body_text: "",
+    _hints: [
+        {
+            title: "How is each floor created? Is it the same each time?",
+            body: "Each floor of the maze has a central chamber, where the stairs and ever-burning braziers are, and 8 sanctuaries spread at the edges of the maze (top, top right, right, bottom right, bottom, bottom left, left, top left). All of the winding paths and that make up the rest of the maze are 100% dynamically generated each time you start a level, so no two plays are the same. Each time you descend to the next floor, the maze grows and those sanctuaries remain at the edges as described - farther from the central chamber.",
+        },
+        {
+            title: "I can't pick up any more tablets, what's up with that?",
+            body: "You adventurer can only carry 3 items at a time. If you're already holding 3 items, hit [Q] to drop the first item in the list or use [E] when near a pedestal to place an item on it. Managing what you're carrying is an important skill within the maze.",
+        },
+        {
+            title: "When and how do the walls in the maze shift?",
+            body: "You can spot shifting walls because they are all black. If one of this is lit up, then goes into darkness, the wall will move until it hits light, another wall, or you. Lighting a wall with your torch, then using [SPACE] to hide your torch can be an effective way to intentionally manipulate shifting walls. Try going up to a all-black wall with your torch, then hiding it to make the wall move. You can even pin one in place using a wall torch.",
+        },
+        {
+            title: "What happens if I'm in the dark too long?",
+            body: "If you find yourself intentionally or unintentionally in the dark for too long, scarabs that hide in the shadows will start to swarm you. You can scare them off with any light. Get to a lit area or use your torch to scare them off. If you don't before long you'll completely consumed by the swarm and you'll restart at the begging of the current floor. Other things may pursue you in the dark too, so manage your light wisely.",
+        },
+        {
+            title: "Where do I find the glyph tablets?",
+            body: "After the intro level, the glyph tablets are spread throughout the maze. Each glyph is associated with one of the old gods and can be found in the sanctuary for that god. You might notice that there are glyphs etched on the floor of the central chamber. Those glyphs show you the direction of that sanctuary within the maze. For example, the spiral tablet is in the sanctuary that is at the bottom, center room of the maze. That tells you where the sanctuary room and its tablet is, but since it is a maze, that doesn't necessarily mean the way to that room is through the bottom door of the central chamber. That way could be a dead end, so you might need to go out the left door and work your way down.",
+        },
+        {
+            title: "How do I read the cipher key tablets (the gray tablets)?",
+            body: @" To view one, hit [R] while it is highlighted.  You can also view the first item you are carrying by hitting [R] when you have nothing else highlighted.
+The civilization that made this structure used a numbering system that used connected lines to indicate a quantities up to three. So:
+1: |
+2: |¯
+3: |¯| 
+4: |¯| |
+5: |¯| |¯
+6: |¯| |¯|
+and so on. This will tell you how many time to turn the cipher wheel to the right, from its starting position (where all the glyphs are matched up).",
+        },
+        {
+            title: "How do I read the cipher wheel to solve the glyph puzzle?",
+            body: @"There are two ways you can use your cipher wheel to decode the glyphs you need to place on the pedestals. Once you find the right position for the rings, keeping it in that position lets you decode any glyph shown on the pedestals.
+1. The cipher key (from the gray tablets). If you have a key that says 3, for example. That means you should open your cipher wheel, make sure it's in the starting position - all glyphs are matched up, with the sprout glyph (Y-shaped symbol) at the top. Then turn it 3 times clockwise using [D]. On the outer ring, find the glyph that's in front of the pedestal you're trying to solve. The glyph on the inner ring that is aligned with that glyph is the answer. As an example, if you have a cipher key of 5 and the pedestal is requesting the eye glyph, you know the answer is the star glyph.
+2. An already solved pedestal. If you don't already know the cipher key, but you have one pedestal solved already, that too will tell you how to turn your wheel. Using the example from above, if the eye pedestal was solved (has the star glyph on it and it's glowing) then you know you should line up the outer eye with the inner star. Now any other glyph you need to solve for, just find that glyph on the outer ring and look at the glyph on the inner ring.",
+        },
+    ],
+    _set_hint: function() {
+        is_revealed = false;
+        var new_hint = _hints[_i];
+        layer_text_text(layer_text_get_id(_layer, _label), $"HINT #{_i+1}");
+        layer_text_text(layer_text_get_id(_layer, _title), new_hint.title);
+        layer_text_text(layer_text_get_id(_layer, _body), "hit [SPACE] to reveal");
+        _body_text = new_hint.body;
+    },
+    show: function() {
+        _set_hint(_i);
+        layer_set_visible(_layer, true);
+        is_shown = true;
+    },
+    hide: function() {
+        layer_set_visible(_layer, false);
+        is_revealed = false;
+        is_shown = false;
+    },
+    reveal_hint: function() {
+        layer_text_text(layer_text_get_id(_layer, _body), _body_text);
+        is_revealed = true;
+    },
+    previous: function() {
+        if (_i == 0) {
+            _i = array_length(_hints) - 1;
+        } else {
+            _i = (_i - 1) % array_length(_hints);
+        }
+        _set_hint();
+    },
+    next: function() {
+        _i = (_i + 1) % array_length(_hints);
+        show_debug_message($"_i={_i}");
+        _set_hint();
+    }
+};
 
 /* debugging */
 if debug_mode {

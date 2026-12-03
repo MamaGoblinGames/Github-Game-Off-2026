@@ -1,7 +1,7 @@
 {
   "$GMFont":"",
   "%Name":"TitleFont",
-  "AntiAlias":0,
+  "AntiAlias":1,
   "applyKerning":0,
   "ascender":57,
   "ascenderOffset":0,
