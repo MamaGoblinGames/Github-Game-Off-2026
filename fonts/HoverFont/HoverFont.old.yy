@@ -110,7 +110,7 @@
     "9647":{"character":9647,"h":32,"offset":3,"shift":16,"w":26,"x":292,"y":138,},
   },
   "hinting":0,
-  "includeTTF":false,
+  "includeTTF":true,
   "interpreter":0,
   "italic":false,
   "kerningPairs":[],
@@ -138,6 +138,6 @@
     "name":"Default",
     "path":"texturegroups/Default",
   },
-  "TTFName":"",
+  "TTFName":"C:\\Users\\eddie\\dev\\Github-Game-Off-2026\\fonts\\HoverFont\\Tiny5-Regular.ttf",
   "usesSDF":true,
 }
