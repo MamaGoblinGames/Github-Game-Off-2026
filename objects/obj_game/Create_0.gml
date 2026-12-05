@@ -64,6 +64,8 @@ var _title_layer = layer_get_id("TitleScreen");
 title_screen = {
     title_layer: _title_layer,
     title_text: layer_text_get_id(_title_layer, "GameTitleText"),
+    title_image: layer_sprite_get_id(_title_layer, "title_graphic"),
+    title_image_crisp: layer_sprite_get_id(_title_layer, "title_grahic_crisp"),
     title_alpha: 1,
     fading_title_out: false,
 };
@@ -111,6 +113,8 @@ tutorial_steps = [
             else if (title_screen.title_alpha > 0) {
                 // fade out
                 title_screen.title_alpha = max(0, title_screen.title_alpha - 0.025);
+                layer_sprite_alpha(title_screen.title_image, title_screen.title_alpha);
+                layer_sprite_alpha(title_screen.title_image_crisp, title_screen.title_alpha);
                 layer_text_alpha(title_screen.title_text, title_screen.title_alpha);
             
                 if (title_screen.title_alpha <= 0) {

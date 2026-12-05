@@ -1,3 +1,9 @@
+pause_cache = {
+    vspeed: 0,
+    hspeed: 0,
+    image_speed: 0,
+    path_speed: 0
+}
 function pause() {
     paused = true
     pause_cache = {
