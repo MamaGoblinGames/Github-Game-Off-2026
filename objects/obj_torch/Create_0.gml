@@ -1,6 +1,8 @@
 // Inherit the parent event
 event_inherited();
 
+offset = image_xscale
+
 _interact_text = "light";
 _inspect_text = "put out";
 
@@ -25,6 +27,7 @@ light.image_blend = make_colour_rgb(255, 201, 133);
 relighting = false;
 
 function canInteract() {
+    if !instance_exists(obj_item_torch) return false
     return obj_item_torch.light.radius > 0 && light.radius <= light.base_radius;
 }
 function interact(){

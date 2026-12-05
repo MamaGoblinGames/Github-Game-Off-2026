@@ -47,4 +47,22 @@ else {
     }
 }
 
+//spawn ambient objects
+if (irandom(2) == 0){
+    repeat (20) {
+        var scarab_x = x + irandom(255);
+        var scarab_y = y + irandom(255);
+        var cell_x = tilemap_get_cell_x_at_pixel(wall_tilemap, scarab_x, scarab_y);
+        var cell_y = tilemap_get_cell_y_at_pixel(wall_tilemap, scarab_x, scarab_y);
+        
+        if (tilemap_get(wall_tilemap, cell_x, cell_y) <= 0) {
+            instance_create_layer(scarab_x, scarab_y, "Instances_Lit", obj_scarab_cluster);
+            break;
+        }
+    }
+}
+
+
+
+
 instance_destroy()
