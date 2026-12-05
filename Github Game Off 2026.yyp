@@ -237,6 +237,8 @@
     {"id":{"name":"snd_tablet_pickup","path":"sounds/snd_tablet_pickup/snd_tablet_pickup.yy",},},
     {"id":{"name":"snd_tablet_place","path":"sounds/snd_tablet_place/snd_tablet_place.yy",},},
     {"id":{"name":"snd_torch_ignite","path":"sounds/snd_torch_ignite/snd_torch_ignite.yy",},},
+    {"id":{"name":"shifting_pantheon__title_text_transparent_bg_pixelated","path":"sprites/shifting_pantheon__title_text_transparent_bg_pixelated/shifting_pantheon__title_text_transparent_bg_pixelated.yy",},},
+    {"id":{"name":"shifting_pantheon__title_text_transparent_bg","path":"sprites/shifting_pantheon__title_text_transparent_bg/shifting_pantheon__title_text_transparent_bg.yy",},},
     {"id":{"name":"spr_artifact_zoomed","path":"sprites/spr_artifact_zoomed/spr_artifact_zoomed.yy",},},
     {"id":{"name":"spr_artifact","path":"sprites/spr_artifact/spr_artifact.yy",},},
     {"id":{"name":"spr_bg","path":"sprites/spr_bg/spr_bg.yy",},},
