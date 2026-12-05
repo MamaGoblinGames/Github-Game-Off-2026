@@ -115,9 +115,10 @@ if to_fill > 0 {
         key = instance_create_layer(key_spot.x, key_spot.y, "Instances_Lit", obj_cipher_key, {
             glyph_index: key_id
         })
+        keys_to_place--
     }
     
-    // Add extra if some didn't get placed
+    // Add an extra one near the player if some didn't get placed
     if keys_to_place > 0 {
         key = instance_create_layer(obj_player.x - 48, obj_player.y - 36, "Instances_Lit", obj_cipher_key, {
             glyph_index: key_id

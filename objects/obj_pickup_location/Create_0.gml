@@ -6,5 +6,6 @@ function PickUpSpot(_x, _y, _rarity, _chance) constructor {
 }
 
 function get_spot() {
-    return new PickUpSpot(x, y, rarity, chance)
+    // add offset to center the object in the right spot
+    return new PickUpSpot(x+7, y+7, rarity, chance)
 }
