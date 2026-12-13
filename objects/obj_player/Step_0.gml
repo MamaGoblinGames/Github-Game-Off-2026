@@ -86,7 +86,7 @@ with (obj_interactable) {
 if (_nearest_item != noone && !global.pause_player_controls) {
     _nearest_item.is_highlighted = true;
     
-    if (keyboard_check_pressed(ord("E")) && global.controls_status.interact) {
+    if (keyboard_check_pressed(ord("E")) && _nearest_item.canInteract()) {
         //_nearest_item.is_highlighted = false;
         switch (_nearest_item.object_index) {
             default:
@@ -94,7 +94,7 @@ if (_nearest_item != noone && !global.pause_player_controls) {
                 break;
         }
     }
-    else if (keyboard_check_pressed(ord("R")) && global.controls_status.inspect) {
+    else if (keyboard_check_pressed(ord("R")) && _nearest_item.canInspect()) {
         switch (_nearest_item.object_index) {
             default:
                 _nearest_item.inspect();

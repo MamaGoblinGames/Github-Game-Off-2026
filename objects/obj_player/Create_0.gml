@@ -40,7 +40,7 @@ function addTabletToInventory(tablet_inst) {
 }
 
 function removeFirstTabletFromInventory() {
-    if(array_length(_inventory.tablets) > 0) { 
+    if(array_length(_inventory.tablets) > 0 && global.controls_status.put_down) { 
         var tablet = array_shift(_inventory.tablets);
         _reindexTabletInventory();
         return tablet;
@@ -49,9 +49,11 @@ function removeFirstTabletFromInventory() {
 }
 
 function inspectFirstTabletInInventory() {
-    if(array_length(_inventory.tablets) > 0) {
+    if(array_length(_inventory.tablets) > 0 && global.controls_status.inspect) {
         var firstTablet = array_first(_inventory.tablets);
-        firstTablet.inspect();
+        if (firstTablet.canInspect()) {
+            firstTablet.inspect();
+        }
     }
     return noone;
 }

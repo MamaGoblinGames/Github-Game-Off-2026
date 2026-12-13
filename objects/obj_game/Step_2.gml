@@ -8,7 +8,9 @@ if (level == 0 && !tutorial_complete) {
     
     if debug_mode show_debug_message($"info={global.tutorial_info}")
     if (current_tutorial_step.checkCompleted(global.tutorial_info)) {
-        current_tutorial_step.complete();
+        if (struct_exists(current_tutorial_step, "complete")) {
+            current_tutorial_step.complete();
+        }
         next_tutorial_step();
     }
 }

@@ -25,6 +25,7 @@ global.controls_status = {
     interact: false,
     put_down: false,
     pick_up: false,
+    place: false,
     map: false,
     hints: false,
     setAll: function(enable = true) {
@@ -35,6 +36,7 @@ global.controls_status = {
         global.controls_status.interact = enable;
         global.controls_status.put_down = enable;
         global.controls_status.pick_up = enable;
+        global.controls_status.place = enable;
         global.controls_status.map = enable;
         global.controls_status.hints = enable;
     }
@@ -93,9 +95,6 @@ tutorial_steps = [
     {
         message: "While lost in a sand storm, you stumble across an ancient\nstructure, revealed by the shifting sands in the storm.\nYou take shelter in what looks like just the tip\nof something much larger, buried and lost to time.\n\nUse [W A S D] to walk around.",
         complete: function() {
-            global.controls_status.inspect = true;
-            global.controls_status.pick_up = true;
-            global.controls_status.interact = true;
             global.controls_status.hints = true;
         },
         checkCompleted: function(tutorial_info) {
@@ -127,10 +126,9 @@ tutorial_steps = [
         },
     }, {
         message: "Walk over to the glyph tablets laying on the floor to the right.\nHit [R] to view (then [ESC] to close) or [E] to pick up.\n\nTry picking one as many tablets as you can.",
-        complete: function() {
-            global.controls_status.pick_up = false;
-            global.controls_status.interact = false;
-            global.controls_status.put_down = true;
+        setup: function() {
+            global.controls_status.inspect = true;
+            global.controls_status.pick_up = true;
         },
         checkCompleted: function(tutorial_info) {
             var tablet_count = array_length(tutorial_info.player._inventory.tablets);
@@ -141,7 +139,11 @@ tutorial_steps = [
         },
     },
     {
-        message: "You can only hold 3 items at a time.\nUse [Q] to drop the first item you're holding.\n\nNow drop all 3 tablets.",
+        message: "You can only hold 3 items at a time.\nPressing [Q] will drop the first item you're holding.\n\n Drop all 3 tablets before we move on.",
+        setup: function() {
+            global.controls_status.put_down = true;
+            global.controls_status.pick_up = false;
+        },
         complete: function() {
             global.controls_status.pick_up = true;
             global.controls_status.interact = true;
@@ -156,8 +158,8 @@ tutorial_steps = [
     },
     {
         message: "You can light your torch by touching it to a lit flame.\nYour torch burns out, so you'll need to relight it often.\n\nGo light it on one of the braziers.",
+        
         complete: function() {
-            global.controls_status.torch = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.player_torch.light.radius > 0;
@@ -165,9 +167,8 @@ tutorial_steps = [
     },
     {
         message: "Try using [E] to light one of the wall torches.\nYou can also use [R] on a lit wall torch to put it out.\nWall torches burn out slowly on their own.",
-        complete: function() {
+        setup: function() {
             global.controls_status.torch = true;
-            global.tutorial_info.waiting_for_space = true;
         },
         checkCompleted: function(tutorial_info) {
             var lit = false;
@@ -181,40 +182,37 @@ tutorial_steps = [
     },
     {
         message: "Parts of the maze can shift in the dark.\nThere might be times when you want this to happen.\nHide your torch by holding [SPACE].",
-        complete: function() {
-            global.controls_status.setAll(true);
-            global.tutorial_info.waiting_for_m = true;
+        setup: function() {
+            global.tutorial_info.waiting_for_space = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.space_pressed;
         },
     },
     {
-        message: "Hit [M] to zoom out, then hit [M] again to zoom back in.",
-        complete: function() {
-            global.controls_status.setAll(true);
-            global.controls_status.cipher = true; 
-            global.tutorial_info.waiting_for_shift = true;
+        message: "Hit [M] to switch to the map view.\nThe map will let you see lit areas,\nincluding any torches you've lit along the path.\n\nHit [M] again to zoom back in",
+        setup: function() {
+            global.controls_status.map = true;
+            global.tutorial_info.waiting_for_m = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.m_pressed >= 2;
         },
     },
     {
-        message: "Press [SHIFT] to view your shift cipher wheel.",
-        complete: function() {
-            global.tutorial_info.waiting_for_esc = true;
+        message: "Press [SHIFT] to view your shift cipher wheel.\nPress [A] and [D] to rotate your shift cipher wheel.",
+        setup: function() {
+            global.controls_status.cipher = true; 
+            global.tutorial_info.waiting_for_shift = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.shift_pressed;
         },
     },
     {
-        message: "Press [A] and [D] to rotate your shift cipher wheel. [ESC] to close.",
-        complete: function() {
-            global.controls_status.setAll(true);
-            global.tutorial_info.hide_hover_text = false;
-            layer_set_visible("ControlsUILayer", true);
+        message: "You'll learn more about using your wheel later. Press [ESC] to close.",
+        setup: function() {
+            global.tutorial_info.waiting_for_esc = true;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.esc_pressed;
@@ -222,8 +220,10 @@ tutorial_steps = [
     },
     {
         message: "To enter the next level of the maze, you'll need to place the correct\nglyphs on the pedestals. It's not as simple as matching the glyphs.\nYou'll need the cypher key to know how many times to turn your\ncipher wheel. Inspect the gray cipher key tablet to determine the number\nof turns or use an already solved glyph pair to determine it.\nUse [E] to place or remove a tablet from a pedestal.",
-        complete: function() {
+        setup: function() {
             global.controls_status.setAll(true);
+            global.tutorial_info.hide_hover_text = false;
+            layer_set_visible("ControlsUILayer", true);
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.exit_door.moved;
@@ -251,6 +251,9 @@ function next_tutorial_step() {
     } else {
         current_tutorial_step = tutorial_steps[current_tutorial_step_i];
         global.tutorials_text.set(current_tutorial_step.message);
+        if (struct_exists(current_tutorial_step, "setup")) {
+            current_tutorial_step.setup();
+        }
     }
 }
 

@@ -9,10 +9,10 @@ _interact_text = "interact";
 _inspect_text = "inspect";
 
 function canInteract() {
-    return true;
+    return global.controls_status.interact;
 }
 function canInspect() {
-    return true;
+    return global.controls_status.inspect;
 }
 function isSelected() {
     return is_highlighted;

@@ -39,13 +39,13 @@ if (glyph_index < 0) {
 type = "glyph";
 
 function canInteract() {
-    return _status == "on ground";
+    return _status == "on ground" && global.controls_status.pick_up;
 }
 function canPickup () {
-    return _status == "on ground" || _status == "placed";
+    return ((_status == "on ground" || _status == "placed") && global.controls_status.pick_up);
 }
 function canInspect() {
-    return _status == "on ground" || _status == "picked up";
+    return ((_status == "on ground" || _status == "picked up") && global.controls_status.inspect);
 }
 function isPickedUp() {
     return _status == "picked up";
@@ -55,6 +55,7 @@ function interact() {
     with obj_player {
         if (addTabletToInventory(other)) {
             other.pickUp();
+            //TODO: I Think I can remove this because it's called in player
         }
     }
 }

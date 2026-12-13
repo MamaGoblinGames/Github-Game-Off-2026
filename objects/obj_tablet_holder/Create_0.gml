@@ -39,7 +39,7 @@ _isShown = false; // we draw it ourselves
 _decodedGlyphIndex = -1;
 
 function canInteract() {
-    return !_solved;
+    return !_solved && global.controls_status.place;
 }
 
 function canInspect() {
