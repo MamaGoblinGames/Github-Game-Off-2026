@@ -154,18 +154,5 @@ for (var _map_x = 0; _map_x < _map_w; _map_x++) {
     }
 }
 
-if level == 0 {
-    global.tutorials_text.set(tutorial_steps[0].message);
-    global.controls_status.setAll(false);
-    global.controls_status.move = true;
-}
-else {
-    global.controls_text.reset();
-    global.controls_status.setAll(true);
-    layer_set_visible("TutorialUILayer", false);
-    layer_set_visible("ControlsUILayer", true);
-    global.tutorial_info.hide_hover_text = false;
-}
-
 resetCamera();
 obj_wall_outliner_lines.build();
