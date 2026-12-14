@@ -1,6 +1,10 @@
 tutorial_steps = [
     {
         message: "While lost in a sand storm, you stumble across an ancient\nstructure, revealed by the shifting sands in the storm.\nYou take shelter in what looks like just the tip\nof something much larger, buried and lost to time.\n\nUse [W A S D] to walk around.",
+        setup: function() {
+            global.controls_status.setAll(false);
+            global.controls_status.move = true;
+        },
         complete: function() {
             global.controls_status.hints = true;
         },
@@ -65,9 +69,6 @@ tutorial_steps = [
     },
     {
         message: "You can light your torch by touching it to a lit flame.\nYour torch burns out, so you'll need to relight it often.\n\nGo light it on one of the braziers.",
-        
-        complete: function() {
-        },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.player_torch.light.radius > 0;
         },
@@ -92,18 +93,11 @@ tutorial_steps = [
         setup: function() {
             global.tutorial_info.waiting_for_space = true;
         },
+        complete: function() {
+            global.tutorial_info.waiting_for_space = false;
+        },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.space_pressed;
-        },
-    },
-    {
-        message: "Hit [M] to switch to the map view.\nThe map will let you see lit areas,\nincluding any torches you've lit along the path.\n\nHit [M] again to zoom back in",
-        setup: function() {
-            global.controls_status.map = true;
-            global.tutorial_info.waiting_for_m = true;
-        },
-        checkCompleted: function(tutorial_info) {
-            return tutorial_info.m_pressed >= 2;
         },
     },
     {
@@ -111,6 +105,9 @@ tutorial_steps = [
         setup: function() {
             global.controls_status.cipher = true; 
             global.tutorial_info.waiting_for_shift = true;
+        },
+        complete: function() {
+            global.tutorial_info.waiting_for_shift = false;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.shift_pressed;
@@ -120,6 +117,9 @@ tutorial_steps = [
         message: "You'll learn more about using your wheel later. Press [ESC] to close.",
         setup: function() {
             global.tutorial_info.waiting_for_esc = true;
+        },
+        complete: function() {
+            global.tutorial_info.waiting_for_esc = false;
         },
         checkCompleted: function(tutorial_info) {
             return tutorial_info.esc_pressed;
@@ -145,9 +145,36 @@ tutorial_steps = [
             return global.level > 0;
         },
     },
+    {
+        checkCompleted: function(tutorial_info) {
+            var player = tutorial_info.player;
+            var initial_pos = tutorial_info.initial_pos;
+            // check if they've walked at least 2 tiles in each directiond
+            if (!instance_exists(player) || !initial_pos.set) return false;
+            var walked_far_enough = point_distance(player.x, player.y, initial_pos.x, initial_pos.y) > 80;
+            show_debug_message($"walked enough: {walked_far_enough}")
+            if (walked_far_enough) {
+                return true;
+            }
+            return false;
+        }
+    },
+    {
+        message: "Hit [M] to switch to the map view.\nThe map will let you see lit areas,\nincluding any torches you've lit along the path.\n\nHit [M] again to zoom back in",
+        setup: function() {
+            global.controls_status.map = true;
+            global.tutorial_info.waiting_for_m = true;
+        },
+        complete: function() {
+            global.tutorial_info.waiting_for_m = false;
+        },
+        checkCompleted: function(tutorial_info) {
+            return tutorial_info.m_pressed >= 2;
+        },
+    },
 ];
-current_tutorial_step_i = 0;
-current_tutorial_step = tutorial_steps[current_tutorial_step_i];
+current_tutorial_step_i = -1;
+current_tutorial_step = tutorial_steps[0];
 tutorial_complete = false;
 function next_tutorial_step() {
     current_tutorial_step_i++;
@@ -157,9 +184,18 @@ function next_tutorial_step() {
         layer_set_visible("TutorialUILayer", false);
     } else {
         current_tutorial_step = tutorial_steps[current_tutorial_step_i];
-        global.tutorials_text.set(current_tutorial_step.message);
+        
         if (struct_exists(current_tutorial_step, "setup")) {
             current_tutorial_step.setup();
+        }
+        
+        if (struct_exists(current_tutorial_step, "message") && current_tutorial_step.message != "") {
+            layer_set_visible("TutorialUILayer", true);
+            global.tutorials_text.set(current_tutorial_step.message);
+        }
+        else { // for "steps" that wait for a trigger
+            layer_set_visible("TutorialUILayer", false);
+            global.tutorials_text.set("");
         }
     }
 }
@@ -180,4 +216,3 @@ global.tutorials_text = {
 layer_set_visible("ControlsUILayer", false);
 layer_set_visible("TutorialUILayer", true);
 layer_set_visible("HintsUILayer", false);
-

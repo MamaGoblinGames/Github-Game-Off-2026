@@ -1,4 +1,4 @@
-if (global.level == 0 && !tutorial_complete) {
+if (!tutorial_complete) {
     global.tutorial_info.player = obj_player;
     global.tutorial_info.wall_torch = obj_torch;
     global.tutorial_info.player_torch = obj_item_torch;

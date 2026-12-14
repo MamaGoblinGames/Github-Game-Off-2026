@@ -1,7 +1,5 @@
 if global.level == 0 {
-    global.tutorials_text.set(tutorial_steps[0].message);
-    global.controls_status.setAll(false);
-    global.controls_status.move = true;
+    next_tutorial_step();
 }
 else {
     global.controls_text.reset();
