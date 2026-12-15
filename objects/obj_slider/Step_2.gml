@@ -2,6 +2,7 @@ event_inherited()
 
 if moved && !is_moving { // starting to move
     is_moving = true;
+    layer_set_visible(layer_get_id("Camera_Shake_Small"), true);
     if (_playing_sound == noone && _moving_sound != noone) {
         // play the scraping sound
         audio_emitter_position(emitter, x, y, 0);
@@ -10,6 +11,7 @@ if moved && !is_moving { // starting to move
 }
 else if not moved && is_moving { // stopped moving
     is_moving = false;
+    layer_set_visible(layer_get_id("Camera_Shake_Small"), false);
     if (_playing_sound != noone) {
         audio_stop_sound(_playing_sound);
         _playing_sound = noone;
