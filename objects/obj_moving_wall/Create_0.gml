@@ -4,7 +4,7 @@ is_moving = false;
 moved = false;
 old_x = x;
 old_y = y;
-layer = layer_get_id("Tiles_Wall");
+depth = layer_get_depth("Tiles_Wall_Edge") - 2;
 
 inner_size = 4;
 edge_size = inner_size + 1;
