@@ -70,9 +70,9 @@ function SignTest() {
     return ((_Bx - _Ax) * (_Ly - _Ay) - (_By - _Ay) * (_Lx - _Ax));
 }
 
-function get_point_light_level(_x, _y, _casters = global.shadow_casters) {
-    var _total = 0;
-    
+function get_lights_affecting_pos(_x, _y, _casters = global.shadow_casters, end_early = false) {
+    var _nearest = noone;
+    var _total_level = 0;
     with (obj_point_light) {
         if (radius <= 0 or not stops_walls or not shown) continue;
 
@@ -83,12 +83,30 @@ function get_point_light_level(_x, _y, _casters = global.shadow_casters) {
         if (collision_line(_x, _y, x, y, _casters, false, true) != noone) continue;
 
         var _attenuation = 1 - (_dist / radius);
-        _total += _attenuation * _attenuation;
-
-        if (_total >= 1) return 1;
+        var _level = _attenuation * _attenuation
+        _total_level += _level;
+        if (_nearest == noone || _nearest.dist < _dist) {
+            _nearest = {
+                dist: _dist,
+                level: _level,
+                id: id,
+                x: x,
+                y: y,
+            };
+        }
+        if (end_early && _total_level >= 1) {
+            break;
+        }
     }
+    
+    return {
+        neareast: _nearest,
+        level: clamp(_total_level, 0, 1),
+    };
+}
 
-    return clamp(_total, 0, 1);
+function get_point_light_level(_x, _y, _casters = global.shadow_casters) {
+    return get_lights_affecting_pos(_x, _y, _casters, true).level;
 }
 
 /*

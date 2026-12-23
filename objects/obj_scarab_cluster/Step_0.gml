@@ -6,7 +6,7 @@ if (scattered) {
 
     // Clean up once the sound finishes
     if (!audio_is_playing(scatter_snd)) {
-        if debug_mode show_debug_message($"destroying myself: idle_playing={audio_is_playing(idle_snd)}");
+        if debug_mode show_debug_message($"destroying myself: idle_playing={audio_is_playing(scatter_snd)}");
         instance_destroy();
     }
     exit;
@@ -15,20 +15,19 @@ if (scattered) {
 if (!triggered) {
     for (var i = 0; i < array_length(bugs); i++) {
         var _b = bugs[i];
-        if (get_point_light_level(x + _b.ox, y + _b.oy) >= light_threshold) {
+        var light_info = get_lights_affecting_pos(x + _b.ox, y + _b.oy);
+        if (light_info.level >= light_threshold) {
             triggered = true;
+            affecting_light = light_info.neareast;
             break;
         }
     }
 } else {
     scatter_delay -= min(delta_time / 1000000, 0.1);
 
-    if (scatter_delay <= 0) {
-        var _light = instance_nearest(x, y, obj_point_light);
-        if (instance_exists(_light)) {
-            flee_dir = point_direction(_light.x, _light.y, x, y);
-            part_type_direction(global.pt_bug, flee_dir - 65, flee_dir + 65, 0, 14);
-        }
+    if (scatter_delay <= 0 && affecting_light != noone) {
+        flee_dir = point_direction(affecting_light.x, affecting_light.y, x, y);
+        part_type_direction(global.pt_bug, flee_dir - 65, flee_dir + 65, 0, 14);
 
         for (var i = 0; i < array_length(bugs); i++) {
             var _b = bugs[i];
