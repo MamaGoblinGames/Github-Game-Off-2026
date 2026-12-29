@@ -8,8 +8,8 @@ if (flicker_active) {
         flicker_show_bad = !flicker_show_bad;
 
         visible = !flicker_show_bad;
-        if (instance_exists(bad_inst)) {
-            bad_inst.visible = flicker_show_bad;
+        if (instance_exists(enemy)) {
+            enemy.visible = flicker_show_bad;
         }
 
         flicker_interval = max(flicker_min_int, flicker_interval * flicker_accel);
@@ -17,10 +17,10 @@ if (flicker_active) {
     }
 
     if (flicker_elapsed >= flicker_total_time) {
-        if (instance_exists(bad_inst)) {
-            bad_inst.visible = true;
+        if (instance_exists(enemy)) {
+            enemy.visible = true;
         }
-        instance_destroy();
         global.pause_player_controls = false;
+        instance_destroy();
     }
 }
