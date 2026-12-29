@@ -1,0 +1,1 @@
+obj_tutorial.skip_to_step(array_length(obj_tutorial.tutorial_steps));

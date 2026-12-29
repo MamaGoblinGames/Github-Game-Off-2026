@@ -74,6 +74,11 @@ function pickUp() {
             light.do_burnout = true
             light = noone
         }
+        array_foreach(gods, function(god) {
+            if (instance_exists(god)) {
+                god.trigger();
+            }
+        });
     }
 }
 

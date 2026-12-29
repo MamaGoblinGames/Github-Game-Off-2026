@@ -357,6 +357,7 @@ function put_maze_to_room_chunks(maze, fixed_rooms) {
                    if instance_exists(_tablet) and instance_exists(_tablet_light)
                        _tablet.light = _tablet_light
                 }
+                _tablet.gods = _payload.GetInstances(obj_statue)
             }
         }
     }

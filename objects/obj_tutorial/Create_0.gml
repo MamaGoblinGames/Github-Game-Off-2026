@@ -175,13 +175,14 @@ tutorial_steps = [
 ];
 current_tutorial_step_i = -1;
 current_tutorial_step = tutorial_steps[0];
-tutorial_complete = false;
+tutorial_complete = global.level > 0;
 function next_tutorial_step() {
     current_tutorial_step_i++;
     if (current_tutorial_step_i >= array_length(tutorial_steps)) {
         tutorial_complete = true;
         layer_set_visible("ControlsUILayer", true);
         layer_set_visible("TutorialUILayer", false);
+        layer_set_visible("TitleScreen", false);
     } else {
         current_tutorial_step = tutorial_steps[current_tutorial_step_i];
         
@@ -197,6 +198,12 @@ function next_tutorial_step() {
             layer_set_visible("TutorialUILayer", false);
             global.tutorials_text.set("");
         }
+    }
+}
+
+function skip_to_step(i) {
+    while(i > current_tutorial_step_i) {
+        next_tutorial_step();
     }
 }
 
