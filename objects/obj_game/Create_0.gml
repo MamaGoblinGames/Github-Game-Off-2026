@@ -55,7 +55,7 @@ tile_size = 16;
 room_chunk_size = 16;
 global.room_chunk_size_pixels = tile_size*room_chunk_size;
 
-level = 0;
+level = debug_mode ? 1 : 0;
 global.level = level;
 function increaseLevel() {
     level++;
