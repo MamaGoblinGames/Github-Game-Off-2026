@@ -23,13 +23,13 @@ if (dark_phase != 0 && dark_radius > 0) {
     
     draw_primitive_begin(pr_trianglelist);
     // Triangle 1
-    draw_vertex_texture_color(_x1, _y1, 0, 0, c_black, dark_alpha);
-    draw_vertex_texture_color(_x2, _y1, 1, 0, c_black, dark_alpha);
-    draw_vertex_texture_color(_x1, _y2, 0, 1, c_black, dark_alpha);
+    draw_vertex_texture_color(_x1, _y1, 0, 0, dark_color, dark_alpha);
+    draw_vertex_texture_color(_x2, _y1, 1, 0, dark_color, dark_alpha);
+    draw_vertex_texture_color(_x1, _y2, 0, 1, dark_color, dark_alpha);
     // Triangle 2
-    draw_vertex_texture_color(_x2, _y1, 1, 0, c_black, dark_alpha);
-    draw_vertex_texture_color(_x2, _y2, 1, 1, c_black, dark_alpha);
-    draw_vertex_texture_color(_x1, _y2, 0, 1, c_black, dark_alpha);
+    draw_vertex_texture_color(_x2, _y1, 1, 0, dark_color, dark_alpha);
+    draw_vertex_texture_color(_x2, _y2, 1, 1, dark_color, dark_alpha);
+    draw_vertex_texture_color(_x1, _y2, 0, 1, dark_color, dark_alpha);
     draw_primitive_end();
     
     shader_reset();

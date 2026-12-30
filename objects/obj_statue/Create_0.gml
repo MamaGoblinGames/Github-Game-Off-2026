@@ -20,14 +20,11 @@ flicker_total_time = 0.4;  // Total transition length in seconds
 flicker_elapsed = 0;
 flicker_show_bad = false;
 
-
-// Cache shader uniforms
-u_dark_radius   = shader_get_uniform(shd_dark_radiate, "u_radius");
+u_dark_radius = shader_get_uniform(shd_dark_radiate, "u_radius");
 u_dark_softness = shader_get_uniform(shd_dark_radiate, "u_softness");
-u_dark_time     = shader_get_uniform(shd_dark_radiate, "u_time");
+u_dark_time = shader_get_uniform(shd_dark_radiate, "u_time");
 
-dark_active     = false;
-
+dark_active = false;
 dark_phase = 0;    // 0 = idle, 1 = expanding, 2 = shrinking
 dark_radius = 0.0;
 dark_target = 1.15;
@@ -35,6 +32,7 @@ dark_grow_duration = 1.5;  // Seconds to expand out
 dark_shrink_duration = 0.25; // Seconds to snap back in (fast!)
 dark_elapsed = 0.0;
 dark_alpha = 1.0; // Max opacity (1.0 = pitch black)
+dark_color = c_black;
 
 function trigger() {
     if _triggered return;

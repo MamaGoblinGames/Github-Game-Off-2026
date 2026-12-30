@@ -30,5 +30,6 @@ void main() {
     float d = dist - (n - 0.5) * 0.25;
 
     float alpha = 1.0 - smoothstep(u_radius - u_softness, u_radius, d);
-    gl_FragColor = vec4(0.0, 0.0, 0.0, alpha * v_vColour.a);
+    gl_FragColor = v_vColour;
+    gl_FragColor.a = gl_FragColor.a * alpha;
 }
