@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_dark_radiate",
+  "name":"shd_dark_radiate",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Lighting/Shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
