@@ -27,9 +27,9 @@ u_dark_time = shader_get_uniform(shd_dark_radiate, "u_time");
 dark_active = false;
 dark_phase = 0;    // 0 = idle, 1 = expanding, 2 = shrinking
 dark_radius = 0.0;
-dark_target = 1.15;
-dark_grow_duration = 1.5;  // Seconds to expand out
-dark_shrink_duration = 0.25; // Seconds to snap back in (fast!)
+dark_target = 0.85;
+dark_grow_duration = 1.8;  // Seconds to expand out
+dark_shrink_duration = 0.6; // Seconds to snap back in
 dark_elapsed = 0.0;
 dark_alpha = 1.0; // Max opacity (1.0 = pitch black)
 dark_color = c_black;
@@ -47,6 +47,6 @@ function trigger() {
         dark_active = true
         dark_phase = 1;
         dark_elapsed = 0.0;
-        depth = layer_get_depth("Instances_Lighting");
+        depth = layer_get_depth("Tiles_Collision") - 1;
     }
 }
