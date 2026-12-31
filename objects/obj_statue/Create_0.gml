@@ -31,8 +31,10 @@ dark_target = 0.85;
 dark_grow_duration = 1.8;  // Seconds to expand out
 dark_shrink_duration = 1.0; // Seconds to snap back in
 dark_elapsed = 0.0;
-dark_alpha = 1.0; // Max opacity (1.0 = pitch black)
+dark_alpha = 0.975; // Max opacity (1.0 = pitch black)
 dark_color = c_black;
+
+skitter_snd = -1;
 
 function trigger(lights) {
     if _triggered return;
@@ -53,5 +55,6 @@ function trigger(lights) {
             light.burnout_rate_rate = 1.5
             light.do_burnout = true
         });
+        skitter_snd = audio_play_sound(snd_skitter, 5, true, 0.5*global.volume, 0, random_range(0.9, 1.1))
     }
 }
