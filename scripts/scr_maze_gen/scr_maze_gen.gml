@@ -358,6 +358,7 @@ function put_maze_to_room_chunks(maze, fixed_rooms) {
                        _tablet.light = _tablet_light
                 }
                 _tablet.gods = _payload.GetInstances(obj_statue)
+                _tablet.lights = _payload.GetInstances(obj_point_light)
             }
         }
     }

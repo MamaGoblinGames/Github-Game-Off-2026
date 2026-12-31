@@ -25,16 +25,16 @@ u_dark_softness = shader_get_uniform(shd_dark_radiate, "u_softness");
 u_dark_time = shader_get_uniform(shd_dark_radiate, "u_time");
 
 dark_active = false;
-dark_phase = 0;    // 0 = idle, 1 = expanding, 2 = shrinking
+dark_phase = 0; // 0 = idle, 1 = expanding, 2 = shrinking
 dark_radius = 0.0;
 dark_target = 0.85;
 dark_grow_duration = 1.8;  // Seconds to expand out
-dark_shrink_duration = 0.6; // Seconds to snap back in
+dark_shrink_duration = 1.0; // Seconds to snap back in
 dark_elapsed = 0.0;
 dark_alpha = 1.0; // Max opacity (1.0 = pitch black)
 dark_color = c_black;
 
-function trigger() {
+function trigger(lights) {
     if _triggered return;
     _triggered = true;
     
@@ -48,5 +48,10 @@ function trigger() {
         dark_phase = 1;
         dark_elapsed = 0.0;
         depth = layer_get_depth("Tiles_Collision") - 1;
+        array_foreach(lights, function(light) {
+            light.burnout_rate = -20
+            light.burnout_rate_rate = 1.5
+            light.do_burnout = true
+        });
     }
 }

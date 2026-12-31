@@ -41,7 +41,6 @@ if (dark_phase != 0) {
             // switch to enemy when in full darkness
             if (instance_exists(enemy)) {
                 enemy.visible = true;
-                visible = false;
             }
         }
     } else if (dark_phase == 2) {
